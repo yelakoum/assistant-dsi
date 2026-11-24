@@ -12,6 +12,7 @@
     "build:series": "remotion render Ep1LogisticRegression out/ep1-regression-logistique.mp4 && remotion render Ep2Knn out/ep2-knn.mp4 && remotion render Ep3DecisionTree out/ep3-arbre-de-decision.mp4",
     "build:entropie": "remotion render Entropie out/entropie-explication.mp4",
     "build:svm": "remotion render SVM out/svm-explication.mp4",
+    "build:semaine": "remotion render W1KernelTrick out/semaine-1-kernel-trick.mp4 && remotion render W2Overfitting out/semaine-2-overfitting.mp4 && remotion render W3Kmeans out/semaine-3-kmeans.mp4 && remotion render W4Neuron out/semaine-4-neurone.mp4",
     "upgrade": "remotion upgrade",
     "lint": "tsc --noEmit"
   },

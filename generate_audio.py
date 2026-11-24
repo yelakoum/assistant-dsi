@@ -198,6 +198,86 @@ VIDEOS: dict[str, dict] = {
             "Petit défi : si on double w, que devient la marge ? Réponds en commentaire, et abonne-toi !",
         ],
     },
+    # ---- Week of 4 viral Reels (~1 min each, each standalone, teaser for the next) ----
+    "kernel-trick": {
+        "voice": "fr-FR-HenriNeural",
+        "rate": "+12%",
+        "segments": [
+            "Ces points sont impossibles à séparer avec une droite. Et pourtant, le SVM y arrive. "
+            "Aujourd'hui, on apprend le kernel trick !",
+            "Le problème : les bleus sont au centre, les rouges tout autour. "
+            "Essaie n'importe quelle droite : ça ne marche jamais.",
+            "L'astuce : on ajoute une dimension. Pour chaque point, on calcule z égale x carré plus y carré : "
+            "sa distance au centre, au carré.",
+            "Les points du centre restent en bas. Ceux de l'extérieur montent. Regarde : en 3D, ils se séparent !",
+            "Maintenant, un simple plan les coupe en deux. Et vu d'en haut, ce plan devient… un cercle !",
+            "Le vrai kernel trick : le SVM fait ce calcul sans jamais créer la dimension en plus. "
+            "Il compare juste les points deux à deux, avec une fonction noyau.",
+            "En Python : make circles crée les données. Avec un noyau linéaire : soixante pour cent. "
+            "Avec le noyau RBF : cent pour cent !",
+            "À retenir : pas séparable ? Change d'espace ! Demain : le piège qui fait croire que ton modèle est parfait. "
+            "Abonne-toi !",
+        ],
+    },
+    "overfitting": {
+        "voice": "fr-FR-HenriNeural",
+        "rate": "+12%",
+        "segments": [
+            "Ton modèle a zéro erreur… et pourtant, il est nul. "
+            "Aujourd'hui, on apprend l'overfitting, le piège numéro un du machine learning.",
+            "Exemple : dix points, avec un peu de bruit. On veut trouver la vraie tendance.",
+            "Avec une droite : trop simple. Elle rate complètement la forme. C'est l'underfitting.",
+            "Avec une courbe de degré trois : elle suit la tendance. Parfait.",
+            "Et avec une courbe de degré neuf ? Elle passe par tous les points ! Erreur d'entraînement : zéro.",
+            "Mais sur de nouveaux points… catastrophe. Elle a appris le bruit par cœur, "
+            "comme un élève qui récite sans comprendre.",
+            "En Python, on le voit tout de suite. Degré trois : erreur faible, en entraînement comme en test. "
+            "Degré neuf : zéro en entraînement… et presque trente fois plus en test !",
+            "À retenir : juge toujours ton modèle sur des données qu'il n'a jamais vues. "
+            "Demain : l'algo qui trouve des groupes tout seul. Abonne-toi !",
+        ],
+    },
+    "kmeans": {
+        "voice": "fr-FR-HenriNeural",
+        "rate": "+12%",
+        "segments": [
+            "Personne ne lui donne les réponses… et pourtant, il trouve des groupes tout seul. "
+            "Aujourd'hui, on apprend le K-means !",
+            "Exemple : les clients d'une boutique, selon leur âge et leurs dépenses. "
+            "Pas d'étiquettes : juste des points.",
+            "Étape un : on choisit K, le nombre de groupes. Disons trois. Et on place trois centres au hasard.",
+            "Étape deux : chaque client rejoint le centre le plus proche.",
+            "Étape trois : chaque centre se déplace au milieu de son groupe.",
+            "Et on recommence : on réassigne, on déplace… jusqu'à ce que plus rien ne bouge. "
+            "Trois groupes de clients, trouvés tout seuls !",
+            "En Python : KMeans avec trois clusters, puis fit. cluster centers donne les centres. "
+            "Et un nouveau client de trente ans qui dépense trente-cinq euros ? Groupe deux.",
+            "À retenir : le K-means alterne deux étapes, assigner puis déplacer. "
+            "Demain : le neurone artificiel, la brique de toutes les IA. Abonne-toi !",
+        ],
+    },
+    "neuron": {
+        "voice": "fr-FR-HenriNeural",
+        "rate": "+12%",
+        "segments": [
+            "Les IA qui écrivent, qui dessinent, qui parlent… sont faites de milliards de petites briques. "
+            "Aujourd'hui, on apprend la plus importante : le neurone artificiel.",
+            "Exemple : vas-tu aller courir ? Deux entrées : le soleil, et ta fatigue.",
+            "Chaque entrée est multipliée par un poids : son importance. "
+            "Le soleil compte positivement. La fatigue, négativement.",
+            "On additionne tout, plus un biais. C'est exactement la formule de la régression : w x plus b !",
+            "Puis une fonction d'activation, la sigmoïde, transforme ce score en probabilité. "
+            "Ici : quatre-vingt-deux pour cent. Tu vas courir !",
+            "Et l'apprentissage ? Le neurone ajuste ses poids pour réduire son erreur : "
+            "c'est la descente de gradient.",
+            "Empile des milliers de neurones en couches : tu obtiens un réseau de neurones. "
+            "C'est la base du deep learning.",
+            "En Python, quelques lignes avec NumPy : les entrées, les poids, le biais, la sigmoïde. "
+            "Résultat : zéro virgule quatre-vingt-deux.",
+            "À retenir : un neurone, c'est une somme pondérée, plus un biais, plus une activation. "
+            "Dis-moi en commentaire quel sujet tu veux ensuite, et abonne-toi !",
+        ],
+    },
     # ---- Series "ML en 1 minute" (one video per day, each standalone) --------
     # Segments: 1 hook, 2 example data, 3 idea, 4 decision, 5 sklearn fit,
     # 6 predict + real output, 7 takeaway + teaser for the next episode.

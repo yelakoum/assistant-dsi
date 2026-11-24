@@ -1,0 +1,800 @@
+{
+  "fps": 60,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+12%",
+  "gapFrames": 6,
+  "totalDurationInFrames": 3074,
+  "totalDurationSeconds": 51.233,
+  "segments": [
+    {
+      "id": 1,
+      "text": "Personne ne lui donne les réponses… et pourtant, il trouve des groupes tout seul. Aujourd'hui, on apprend le K-means !",
+      "audioFile": "kmeans/audio/segment_01.mp3",
+      "startFrame": 0,
+      "durationInFrames": 386,
+      "durationSeconds": 6.432,
+      "words": [
+        {
+          "text": "Personne",
+          "startFrame": 5,
+          "endFrame": 28
+        },
+        {
+          "text": "ne",
+          "startFrame": 28,
+          "endFrame": 34
+        },
+        {
+          "text": "lui",
+          "startFrame": 34,
+          "endFrame": 41
+        },
+        {
+          "text": "donne",
+          "startFrame": 41,
+          "endFrame": 52
+        },
+        {
+          "text": "les",
+          "startFrame": 51,
+          "endFrame": 57
+        },
+        {
+          "text": "réponses",
+          "startFrame": 57,
+          "endFrame": 87
+        },
+        {
+          "text": "et",
+          "startFrame": 96,
+          "endFrame": 99
+        },
+        {
+          "text": "pourtant",
+          "startFrame": 99,
+          "endFrame": 124
+        },
+        {
+          "text": "il",
+          "startFrame": 141,
+          "endFrame": 147
+        },
+        {
+          "text": "trouve",
+          "startFrame": 146,
+          "endFrame": 160
+        },
+        {
+          "text": "des",
+          "startFrame": 159,
+          "endFrame": 166
+        },
+        {
+          "text": "groupes",
+          "startFrame": 165,
+          "endFrame": 180
+        },
+        {
+          "text": "tout",
+          "startFrame": 180,
+          "endFrame": 190
+        },
+        {
+          "text": "seul",
+          "startFrame": 189,
+          "endFrame": 213
+        },
+        {
+          "text": "Aujourd'hui",
+          "startFrame": 259,
+          "endFrame": 292
+        },
+        {
+          "text": "on",
+          "startFrame": 307,
+          "endFrame": 311
+        },
+        {
+          "text": "apprend",
+          "startFrame": 310,
+          "endFrame": 327
+        },
+        {
+          "text": "le",
+          "startFrame": 327,
+          "endFrame": 333
+        },
+        {
+          "text": "K-means",
+          "startFrame": 333,
+          "endFrame": 369
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Exemple : les clients d'une boutique, selon leur âge et leurs dépenses. Pas d'étiquettes : juste des points.",
+      "audioFile": "kmeans/audio/segment_02.mp3",
+      "startFrame": 392,
+      "durationInFrames": 352,
+      "durationSeconds": 5.856,
+      "words": [
+        {
+          "text": "Exemple",
+          "startFrame": 5,
+          "endFrame": 37
+        },
+        {
+          "text": "les",
+          "startFrame": 47,
+          "endFrame": 54
+        },
+        {
+          "text": "clients",
+          "startFrame": 53,
+          "endFrame": 70
+        },
+        {
+          "text": "d'une",
+          "startFrame": 69,
+          "endFrame": 79
+        },
+        {
+          "text": "boutique",
+          "startFrame": 79,
+          "endFrame": 104
+        },
+        {
+          "text": "selon",
+          "startFrame": 119,
+          "endFrame": 134
+        },
+        {
+          "text": "leur",
+          "startFrame": 134,
+          "endFrame": 143
+        },
+        {
+          "text": "âge",
+          "startFrame": 142,
+          "endFrame": 151
+        },
+        {
+          "text": "et",
+          "startFrame": 150,
+          "endFrame": 153
+        },
+        {
+          "text": "leurs",
+          "startFrame": 153,
+          "endFrame": 161
+        },
+        {
+          "text": "dépenses",
+          "startFrame": 161,
+          "endFrame": 198
+        },
+        {
+          "text": "Pas",
+          "startFrame": 244,
+          "endFrame": 254
+        },
+        {
+          "text": "d'étiquettes",
+          "startFrame": 253,
+          "endFrame": 284
+        },
+        {
+          "text": "juste",
+          "startFrame": 293,
+          "endFrame": 311
+        },
+        {
+          "text": "des",
+          "startFrame": 310,
+          "endFrame": 317
+        },
+        {
+          "text": "points",
+          "startFrame": 316,
+          "endFrame": 335
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Étape un : on choisit K, le nombre de groupes. Disons trois. Et on place trois centres au hasard.",
+      "audioFile": "kmeans/audio/segment_03.mp3",
+      "startFrame": 750,
+      "durationInFrames": 381,
+      "durationSeconds": 6.336,
+      "words": [
+        {
+          "text": "Étape",
+          "startFrame": 5,
+          "endFrame": 28
+        },
+        {
+          "text": "un",
+          "startFrame": 27,
+          "endFrame": 34
+        },
+        {
+          "text": "on",
+          "startFrame": 42,
+          "endFrame": 46
+        },
+        {
+          "text": "choisit",
+          "startFrame": 46,
+          "endFrame": 66
+        },
+        {
+          "text": "K",
+          "startFrame": 66,
+          "endFrame": 81
+        },
+        {
+          "text": "le",
+          "startFrame": 94,
+          "endFrame": 99
+        },
+        {
+          "text": "nombre",
+          "startFrame": 99,
+          "endFrame": 116
+        },
+        {
+          "text": "de",
+          "startFrame": 116,
+          "endFrame": 121
+        },
+        {
+          "text": "groupes",
+          "startFrame": 121,
+          "endFrame": 141
+        },
+        {
+          "text": "Disons",
+          "startFrame": 186,
+          "endFrame": 209
+        },
+        {
+          "text": "trois",
+          "startFrame": 208,
+          "endFrame": 232
+        },
+        {
+          "text": "Et",
+          "startFrame": 277,
+          "endFrame": 286
+        },
+        {
+          "text": "on",
+          "startFrame": 285,
+          "endFrame": 291
+        },
+        {
+          "text": "place",
+          "startFrame": 291,
+          "endFrame": 305
+        },
+        {
+          "text": "trois",
+          "startFrame": 305,
+          "endFrame": 317
+        },
+        {
+          "text": "centres",
+          "startFrame": 317,
+          "endFrame": 333
+        },
+        {
+          "text": "au",
+          "startFrame": 332,
+          "endFrame": 337
+        },
+        {
+          "text": "hasard",
+          "startFrame": 336,
+          "endFrame": 365
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Étape deux : chaque client rejoint le centre le plus proche.",
+      "audioFile": "kmeans/audio/segment_04.mp3",
+      "startFrame": 1137,
+      "durationInFrames": 186,
+      "durationSeconds": 3.096,
+      "words": [
+        {
+          "text": "Étape",
+          "startFrame": 5,
+          "endFrame": 26
+        },
+        {
+          "text": "deux",
+          "startFrame": 26,
+          "endFrame": 40
+        },
+        {
+          "text": "chaque",
+          "startFrame": 53,
+          "endFrame": 66
+        },
+        {
+          "text": "client",
+          "startFrame": 65,
+          "endFrame": 82
+        },
+        {
+          "text": "rejoint",
+          "startFrame": 82,
+          "endFrame": 101
+        },
+        {
+          "text": "le",
+          "startFrame": 100,
+          "endFrame": 107
+        },
+        {
+          "text": "centre",
+          "startFrame": 106,
+          "endFrame": 123
+        },
+        {
+          "text": "le",
+          "startFrame": 123,
+          "endFrame": 129
+        },
+        {
+          "text": "plus",
+          "startFrame": 128,
+          "endFrame": 139
+        },
+        {
+          "text": "proche",
+          "startFrame": 138,
+          "endFrame": 170
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Étape trois : chaque centre se déplace au milieu de son groupe.",
+      "audioFile": "kmeans/audio/segment_05.mp3",
+      "startFrame": 1329,
+      "durationInFrames": 186,
+      "durationSeconds": 3.096,
+      "words": [
+        {
+          "text": "Étape",
+          "startFrame": 5,
+          "endFrame": 26
+        },
+        {
+          "text": "trois",
+          "startFrame": 25,
+          "endFrame": 44
+        },
+        {
+          "text": "chaque",
+          "startFrame": 55,
+          "endFrame": 68
+        },
+        {
+          "text": "centre",
+          "startFrame": 68,
+          "endFrame": 87
+        },
+        {
+          "text": "se",
+          "startFrame": 87,
+          "endFrame": 93
+        },
+        {
+          "text": "déplace",
+          "startFrame": 93,
+          "endFrame": 115
+        },
+        {
+          "text": "au",
+          "startFrame": 114,
+          "endFrame": 118
+        },
+        {
+          "text": "milieu",
+          "startFrame": 118,
+          "endFrame": 133
+        },
+        {
+          "text": "de",
+          "startFrame": 132,
+          "endFrame": 139
+        },
+        {
+          "text": "son",
+          "startFrame": 139,
+          "endFrame": 147
+        },
+        {
+          "text": "groupe",
+          "startFrame": 147,
+          "endFrame": 168
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Et on recommence : on réassigne, on déplace… jusqu'à ce que plus rien ne bouge. Trois groupes de clients, trouvés tout seuls !",
+      "audioFile": "kmeans/audio/segment_06.mp3",
+      "startFrame": 1521,
+      "durationInFrames": 418,
+      "durationSeconds": 6.96,
+      "words": [
+        {
+          "text": "Et",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "on",
+          "startFrame": 14,
+          "endFrame": 19
+        },
+        {
+          "text": "recommence",
+          "startFrame": 19,
+          "endFrame": 56
+        },
+        {
+          "text": "on",
+          "startFrame": 63,
+          "endFrame": 66
+        },
+        {
+          "text": "réassigne",
+          "startFrame": 66,
+          "endFrame": 99
+        },
+        {
+          "text": "on",
+          "startFrame": 110,
+          "endFrame": 114
+        },
+        {
+          "text": "déplace",
+          "startFrame": 114,
+          "endFrame": 145
+        },
+        {
+          "text": "jusqu'à",
+          "startFrame": 155,
+          "endFrame": 174
+        },
+        {
+          "text": "ce",
+          "startFrame": 174,
+          "endFrame": 182
+        },
+        {
+          "text": "que",
+          "startFrame": 181,
+          "endFrame": 190
+        },
+        {
+          "text": "plus",
+          "startFrame": 189,
+          "endFrame": 199
+        },
+        {
+          "text": "rien",
+          "startFrame": 199,
+          "endFrame": 209
+        },
+        {
+          "text": "ne",
+          "startFrame": 209,
+          "endFrame": 215
+        },
+        {
+          "text": "bouge",
+          "startFrame": 215,
+          "endFrame": 239
+        },
+        {
+          "text": "Trois",
+          "startFrame": 285,
+          "endFrame": 299
+        },
+        {
+          "text": "groupes",
+          "startFrame": 299,
+          "endFrame": 311
+        },
+        {
+          "text": "de",
+          "startFrame": 311,
+          "endFrame": 318
+        },
+        {
+          "text": "clients",
+          "startFrame": 318,
+          "endFrame": 339
+        },
+        {
+          "text": "trouvés",
+          "startFrame": 350,
+          "endFrame": 369
+        },
+        {
+          "text": "tout",
+          "startFrame": 368,
+          "endFrame": 379
+        },
+        {
+          "text": "seuls",
+          "startFrame": 379,
+          "endFrame": 402
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "En Python : KMeans avec trois clusters, puis fit. cluster centers donne les centres. Et un nouveau client de trente ans qui dépense trente-cinq euros ? Groupe deux.",
+      "audioFile": "kmeans/audio/segment_07.mp3",
+      "startFrame": 1945,
+      "durationInFrames": 584,
+      "durationSeconds": 9.72,
+      "words": [
+        {
+          "text": "En",
+          "startFrame": 5,
+          "endFrame": 15
+        },
+        {
+          "text": "Python",
+          "startFrame": 15,
+          "endFrame": 38
+        },
+        {
+          "text": "KMeans",
+          "startFrame": 48,
+          "endFrame": 69
+        },
+        {
+          "text": "avec",
+          "startFrame": 69,
+          "endFrame": 80
+        },
+        {
+          "text": "trois",
+          "startFrame": 80,
+          "endFrame": 91
+        },
+        {
+          "text": "clusters",
+          "startFrame": 91,
+          "endFrame": 126
+        },
+        {
+          "text": "puis",
+          "startFrame": 138,
+          "endFrame": 147
+        },
+        {
+          "text": "fit",
+          "startFrame": 146,
+          "endFrame": 162
+        },
+        {
+          "text": "cluster",
+          "startFrame": 207,
+          "endFrame": 234
+        },
+        {
+          "text": "centers",
+          "startFrame": 233,
+          "endFrame": 258
+        },
+        {
+          "text": "donne",
+          "startFrame": 257,
+          "endFrame": 268
+        },
+        {
+          "text": "les",
+          "startFrame": 268,
+          "endFrame": 274
+        },
+        {
+          "text": "centres",
+          "startFrame": 274,
+          "endFrame": 300
+        },
+        {
+          "text": "Et",
+          "startFrame": 346,
+          "endFrame": 355
+        },
+        {
+          "text": "un",
+          "startFrame": 355,
+          "endFrame": 359
+        },
+        {
+          "text": "nouveau",
+          "startFrame": 359,
+          "endFrame": 373
+        },
+        {
+          "text": "client",
+          "startFrame": 373,
+          "endFrame": 389
+        },
+        {
+          "text": "de",
+          "startFrame": 389,
+          "endFrame": 396
+        },
+        {
+          "text": "trente",
+          "startFrame": 396,
+          "endFrame": 413
+        },
+        {
+          "text": "ans",
+          "startFrame": 413,
+          "endFrame": 417
+        },
+        {
+          "text": "qui",
+          "startFrame": 417,
+          "endFrame": 425
+        },
+        {
+          "text": "dépense",
+          "startFrame": 425,
+          "endFrame": 445
+        },
+        {
+          "text": "trente-cinq",
+          "startFrame": 445,
+          "endFrame": 470
+        },
+        {
+          "text": "euros",
+          "startFrame": 470,
+          "endFrame": 489
+        },
+        {
+          "text": "Groupe",
+          "startFrame": 534,
+          "endFrame": 552
+        },
+        {
+          "text": "deux",
+          "startFrame": 552,
+          "endFrame": 568
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "À retenir : le K-means alterne deux étapes, assigner puis déplacer. Demain : le neurone artificiel, la brique de toutes les IA. Abonne-toi !",
+      "audioFile": "kmeans/audio/segment_08.mp3",
+      "startFrame": 2535,
+      "durationInFrames": 539,
+      "durationSeconds": 8.976,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "retenir",
+          "startFrame": 14,
+          "endFrame": 46
+        },
+        {
+          "text": "le",
+          "startFrame": 55,
+          "endFrame": 62
+        },
+        {
+          "text": "K-means",
+          "startFrame": 61,
+          "endFrame": 83
+        },
+        {
+          "text": "alterne",
+          "startFrame": 83,
+          "endFrame": 104
+        },
+        {
+          "text": "deux",
+          "startFrame": 104,
+          "endFrame": 112
+        },
+        {
+          "text": "étapes",
+          "startFrame": 112,
+          "endFrame": 135
+        },
+        {
+          "text": "assigner",
+          "startFrame": 152,
+          "endFrame": 174
+        },
+        {
+          "text": "puis",
+          "startFrame": 174,
+          "endFrame": 184
+        },
+        {
+          "text": "déplacer",
+          "startFrame": 183,
+          "endFrame": 218
+        },
+        {
+          "text": "Demain",
+          "startFrame": 263,
+          "endFrame": 289
+        },
+        {
+          "text": "le",
+          "startFrame": 297,
+          "endFrame": 303
+        },
+        {
+          "text": "neurone",
+          "startFrame": 303,
+          "endFrame": 319
+        },
+        {
+          "text": "artificiel",
+          "startFrame": 318,
+          "endFrame": 357
+        },
+        {
+          "text": "la",
+          "startFrame": 375,
+          "endFrame": 382
+        },
+        {
+          "text": "brique",
+          "startFrame": 382,
+          "endFrame": 396
+        },
+        {
+          "text": "de",
+          "startFrame": 395,
+          "endFrame": 403
+        },
+        {
+          "text": "toutes",
+          "startFrame": 403,
+          "endFrame": 415
+        },
+        {
+          "text": "les",
+          "startFrame": 415,
+          "endFrame": 420
+        },
+        {
+          "text": "IA",
+          "startFrame": 420,
+          "endFrame": 438
+        },
+        {
+          "text": "Abonne-toi",
+          "startFrame": 483,
+          "endFrame": 522
+        }
+      ]
+    }
+  ]
+}

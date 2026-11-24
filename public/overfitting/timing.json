@@ -1,0 +1,815 @@
+{
+  "fps": 60,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+12%",
+  "gapFrames": 6,
+  "totalDurationInFrames": 3158,
+  "totalDurationSeconds": 52.633,
+  "segments": [
+    {
+      "id": 1,
+      "text": "Ton modèle a zéro erreur… et pourtant, il est nul. Aujourd'hui, on apprend l'overfitting, le piège numéro un du machine learning.",
+      "audioFile": "overfitting/audio/segment_01.mp3",
+      "startFrame": 0,
+      "durationInFrames": 448,
+      "durationSeconds": 7.464,
+      "words": [
+        {
+          "text": "Ton",
+          "startFrame": 5,
+          "endFrame": 15
+        },
+        {
+          "text": "modèle",
+          "startFrame": 15,
+          "endFrame": 32
+        },
+        {
+          "text": "a",
+          "startFrame": 32,
+          "endFrame": 36
+        },
+        {
+          "text": "zéro",
+          "startFrame": 35,
+          "endFrame": 52
+        },
+        {
+          "text": "erreur",
+          "startFrame": 52,
+          "endFrame": 74
+        },
+        {
+          "text": "et",
+          "startFrame": 82,
+          "endFrame": 86
+        },
+        {
+          "text": "pourtant",
+          "startFrame": 86,
+          "endFrame": 110
+        },
+        {
+          "text": "il",
+          "startFrame": 127,
+          "endFrame": 133
+        },
+        {
+          "text": "est",
+          "startFrame": 133,
+          "endFrame": 135
+        },
+        {
+          "text": "nul",
+          "startFrame": 135,
+          "endFrame": 156
+        },
+        {
+          "text": "Aujourd'hui",
+          "startFrame": 200,
+          "endFrame": 234
+        },
+        {
+          "text": "on",
+          "startFrame": 252,
+          "endFrame": 256
+        },
+        {
+          "text": "apprend",
+          "startFrame": 255,
+          "endFrame": 272
+        },
+        {
+          "text": "l'overfitting",
+          "startFrame": 271,
+          "endFrame": 313
+        },
+        {
+          "text": "le",
+          "startFrame": 329,
+          "endFrame": 337
+        },
+        {
+          "text": "piège",
+          "startFrame": 336,
+          "endFrame": 350
+        },
+        {
+          "text": "numéro",
+          "startFrame": 350,
+          "endFrame": 372
+        },
+        {
+          "text": "un",
+          "startFrame": 372,
+          "endFrame": 375
+        },
+        {
+          "text": "du",
+          "startFrame": 375,
+          "endFrame": 382
+        },
+        {
+          "text": "machine",
+          "startFrame": 381,
+          "endFrame": 401
+        },
+        {
+          "text": "learning",
+          "startFrame": 401,
+          "endFrame": 432
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Exemple : dix points, avec un peu de bruit. On veut trouver la vraie tendance.",
+      "audioFile": "overfitting/audio/segment_02.mp3",
+      "startFrame": 454,
+      "durationInFrames": 288,
+      "durationSeconds": 4.8,
+      "words": [
+        {
+          "text": "Exemple",
+          "startFrame": 5,
+          "endFrame": 36
+        },
+        {
+          "text": "dix",
+          "startFrame": 45,
+          "endFrame": 53
+        },
+        {
+          "text": "points",
+          "startFrame": 53,
+          "endFrame": 70
+        },
+        {
+          "text": "avec",
+          "startFrame": 84,
+          "endFrame": 101
+        },
+        {
+          "text": "un",
+          "startFrame": 101,
+          "endFrame": 106
+        },
+        {
+          "text": "peu",
+          "startFrame": 106,
+          "endFrame": 115
+        },
+        {
+          "text": "de",
+          "startFrame": 114,
+          "endFrame": 121
+        },
+        {
+          "text": "bruit",
+          "startFrame": 120,
+          "endFrame": 139
+        },
+        {
+          "text": "On",
+          "startFrame": 184,
+          "endFrame": 193
+        },
+        {
+          "text": "veut",
+          "startFrame": 193,
+          "endFrame": 201
+        },
+        {
+          "text": "trouver",
+          "startFrame": 201,
+          "endFrame": 217
+        },
+        {
+          "text": "la",
+          "startFrame": 217,
+          "endFrame": 223
+        },
+        {
+          "text": "vraie",
+          "startFrame": 223,
+          "endFrame": 234
+        },
+        {
+          "text": "tendance",
+          "startFrame": 233,
+          "endFrame": 272
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Avec une droite : trop simple. Elle rate complètement la forme. C'est l'underfitting.",
+      "audioFile": "overfitting/audio/segment_03.mp3",
+      "startFrame": 748,
+      "durationInFrames": 349,
+      "durationSeconds": 5.808,
+      "words": [
+        {
+          "text": "Avec",
+          "startFrame": 5,
+          "endFrame": 24
+        },
+        {
+          "text": "une",
+          "startFrame": 24,
+          "endFrame": 31
+        },
+        {
+          "text": "droite",
+          "startFrame": 31,
+          "endFrame": 52
+        },
+        {
+          "text": "trop",
+          "startFrame": 61,
+          "endFrame": 72
+        },
+        {
+          "text": "simple",
+          "startFrame": 71,
+          "endFrame": 96
+        },
+        {
+          "text": "Elle",
+          "startFrame": 141,
+          "endFrame": 151
+        },
+        {
+          "text": "rate",
+          "startFrame": 151,
+          "endFrame": 163
+        },
+        {
+          "text": "complètement",
+          "startFrame": 162,
+          "endFrame": 191
+        },
+        {
+          "text": "la",
+          "startFrame": 190,
+          "endFrame": 197
+        },
+        {
+          "text": "forme",
+          "startFrame": 197,
+          "endFrame": 225
+        },
+        {
+          "text": "C'est",
+          "startFrame": 271,
+          "endFrame": 284
+        },
+        {
+          "text": "l'underfitting",
+          "startFrame": 283,
+          "endFrame": 331
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Avec une courbe de degré trois : elle suit la tendance. Parfait.",
+      "audioFile": "overfitting/audio/segment_04.mp3",
+      "startFrame": 1103,
+      "durationInFrames": 245,
+      "durationSeconds": 4.08,
+      "words": [
+        {
+          "text": "Avec",
+          "startFrame": 5,
+          "endFrame": 24
+        },
+        {
+          "text": "une",
+          "startFrame": 24,
+          "endFrame": 31
+        },
+        {
+          "text": "courbe",
+          "startFrame": 31,
+          "endFrame": 46
+        },
+        {
+          "text": "de",
+          "startFrame": 46,
+          "endFrame": 53
+        },
+        {
+          "text": "degré",
+          "startFrame": 53,
+          "endFrame": 70
+        },
+        {
+          "text": "trois",
+          "startFrame": 69,
+          "endFrame": 88
+        },
+        {
+          "text": "elle",
+          "startFrame": 97,
+          "endFrame": 104
+        },
+        {
+          "text": "suit",
+          "startFrame": 104,
+          "endFrame": 113
+        },
+        {
+          "text": "la",
+          "startFrame": 112,
+          "endFrame": 119
+        },
+        {
+          "text": "tendance",
+          "startFrame": 118,
+          "endFrame": 157
+        },
+        {
+          "text": "Parfait",
+          "startFrame": 202,
+          "endFrame": 229
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Et avec une courbe de degré neuf ? Elle passe par tous les points ! Erreur d'entraînement : zéro.",
+      "audioFile": "overfitting/audio/segment_05.mp3",
+      "startFrame": 1354,
+      "durationInFrames": 355,
+      "durationSeconds": 5.904,
+      "words": [
+        {
+          "text": "Et",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "avec",
+          "startFrame": 14,
+          "endFrame": 28
+        },
+        {
+          "text": "une",
+          "startFrame": 27,
+          "endFrame": 34
+        },
+        {
+          "text": "courbe",
+          "startFrame": 34,
+          "endFrame": 50
+        },
+        {
+          "text": "de",
+          "startFrame": 50,
+          "endFrame": 56
+        },
+        {
+          "text": "degré",
+          "startFrame": 56,
+          "endFrame": 71
+        },
+        {
+          "text": "neuf",
+          "startFrame": 71,
+          "endFrame": 97
+        },
+        {
+          "text": "Elle",
+          "startFrame": 142,
+          "endFrame": 153
+        },
+        {
+          "text": "passe",
+          "startFrame": 152,
+          "endFrame": 166
+        },
+        {
+          "text": "par",
+          "startFrame": 166,
+          "endFrame": 177
+        },
+        {
+          "text": "tous",
+          "startFrame": 177,
+          "endFrame": 185
+        },
+        {
+          "text": "les",
+          "startFrame": 185,
+          "endFrame": 192
+        },
+        {
+          "text": "points",
+          "startFrame": 192,
+          "endFrame": 211
+        },
+        {
+          "text": "Erreur",
+          "startFrame": 257,
+          "endFrame": 275
+        },
+        {
+          "text": "d'entraînement",
+          "startFrame": 275,
+          "endFrame": 307
+        },
+        {
+          "text": "zéro",
+          "startFrame": 316,
+          "endFrame": 339
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Mais sur de nouveaux points… catastrophe. Elle a appris le bruit par cœur, comme un élève qui récite sans comprendre.",
+      "audioFile": "overfitting/audio/segment_06.mp3",
+      "startFrame": 1715,
+      "durationInFrames": 382,
+      "durationSeconds": 6.36,
+      "words": [
+        {
+          "text": "Mais",
+          "startFrame": 5,
+          "endFrame": 18
+        },
+        {
+          "text": "sur",
+          "startFrame": 18,
+          "endFrame": 28
+        },
+        {
+          "text": "de",
+          "startFrame": 28,
+          "endFrame": 34
+        },
+        {
+          "text": "nouveaux",
+          "startFrame": 34,
+          "endFrame": 50
+        },
+        {
+          "text": "points",
+          "startFrame": 49,
+          "endFrame": 68
+        },
+        {
+          "text": "catastrophe",
+          "startFrame": 77,
+          "endFrame": 125
+        },
+        {
+          "text": "Elle",
+          "startFrame": 171,
+          "endFrame": 181
+        },
+        {
+          "text": "a",
+          "startFrame": 181,
+          "endFrame": 184
+        },
+        {
+          "text": "appris",
+          "startFrame": 184,
+          "endFrame": 198
+        },
+        {
+          "text": "le",
+          "startFrame": 198,
+          "endFrame": 204
+        },
+        {
+          "text": "bruit",
+          "startFrame": 204,
+          "endFrame": 216
+        },
+        {
+          "text": "par",
+          "startFrame": 216,
+          "endFrame": 227
+        },
+        {
+          "text": "cœur",
+          "startFrame": 227,
+          "endFrame": 248
+        },
+        {
+          "text": "comme",
+          "startFrame": 261,
+          "endFrame": 273
+        },
+        {
+          "text": "un",
+          "startFrame": 273,
+          "endFrame": 276
+        },
+        {
+          "text": "élève",
+          "startFrame": 275,
+          "endFrame": 292
+        },
+        {
+          "text": "qui",
+          "startFrame": 292,
+          "endFrame": 301
+        },
+        {
+          "text": "récite",
+          "startFrame": 301,
+          "endFrame": 321
+        },
+        {
+          "text": "sans",
+          "startFrame": 320,
+          "endFrame": 328
+        },
+        {
+          "text": "comprendre",
+          "startFrame": 328,
+          "endFrame": 366
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "En Python, on le voit tout de suite. Degré trois : erreur faible, en entraînement comme en test. Degré neuf : zéro en entraînement… et presque trente fois plus en test !",
+      "audioFile": "overfitting/audio/segment_07.mp3",
+      "startFrame": 2103,
+      "durationInFrames": 581,
+      "durationSeconds": 9.672,
+      "words": [
+        {
+          "text": "En",
+          "startFrame": 5,
+          "endFrame": 15
+        },
+        {
+          "text": "Python",
+          "startFrame": 15,
+          "endFrame": 38
+        },
+        {
+          "text": "on",
+          "startFrame": 49,
+          "endFrame": 52
+        },
+        {
+          "text": "le",
+          "startFrame": 52,
+          "endFrame": 58
+        },
+        {
+          "text": "voit",
+          "startFrame": 57,
+          "endFrame": 68
+        },
+        {
+          "text": "tout",
+          "startFrame": 67,
+          "endFrame": 76
+        },
+        {
+          "text": "de",
+          "startFrame": 76,
+          "endFrame": 83
+        },
+        {
+          "text": "suite",
+          "startFrame": 82,
+          "endFrame": 107
+        },
+        {
+          "text": "Degré",
+          "startFrame": 152,
+          "endFrame": 175
+        },
+        {
+          "text": "trois",
+          "startFrame": 175,
+          "endFrame": 193
+        },
+        {
+          "text": "erreur",
+          "startFrame": 201,
+          "endFrame": 213
+        },
+        {
+          "text": "faible",
+          "startFrame": 213,
+          "endFrame": 231
+        },
+        {
+          "text": "en",
+          "startFrame": 243,
+          "endFrame": 246
+        },
+        {
+          "text": "entraînement",
+          "startFrame": 246,
+          "endFrame": 273
+        },
+        {
+          "text": "comme",
+          "startFrame": 273,
+          "endFrame": 285
+        },
+        {
+          "text": "en",
+          "startFrame": 285,
+          "endFrame": 288
+        },
+        {
+          "text": "test",
+          "startFrame": 288,
+          "endFrame": 315
+        },
+        {
+          "text": "Degré",
+          "startFrame": 361,
+          "endFrame": 384
+        },
+        {
+          "text": "neuf",
+          "startFrame": 383,
+          "endFrame": 402
+        },
+        {
+          "text": "zéro",
+          "startFrame": 413,
+          "endFrame": 427
+        },
+        {
+          "text": "en",
+          "startFrame": 427,
+          "endFrame": 432
+        },
+        {
+          "text": "entraînement",
+          "startFrame": 432,
+          "endFrame": 465
+        },
+        {
+          "text": "et",
+          "startFrame": 474,
+          "endFrame": 477
+        },
+        {
+          "text": "presque",
+          "startFrame": 477,
+          "endFrame": 496
+        },
+        {
+          "text": "trente",
+          "startFrame": 496,
+          "endFrame": 510
+        },
+        {
+          "text": "fois",
+          "startFrame": 510,
+          "endFrame": 519
+        },
+        {
+          "text": "plus",
+          "startFrame": 518,
+          "endFrame": 534
+        },
+        {
+          "text": "en",
+          "startFrame": 533,
+          "endFrame": 538
+        },
+        {
+          "text": "test",
+          "startFrame": 537,
+          "endFrame": 564
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "À retenir : juge toujours ton modèle sur des données qu'il n'a jamais vues. Demain : l'algo qui trouve des groupes tout seul. Abonne-toi !",
+      "audioFile": "overfitting/audio/segment_08.mp3",
+      "startFrame": 2690,
+      "durationInFrames": 468,
+      "durationSeconds": 7.8,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "retenir",
+          "startFrame": 14,
+          "endFrame": 45
+        },
+        {
+          "text": "juge",
+          "startFrame": 54,
+          "endFrame": 66
+        },
+        {
+          "text": "toujours",
+          "startFrame": 66,
+          "endFrame": 86
+        },
+        {
+          "text": "ton",
+          "startFrame": 86,
+          "endFrame": 93
+        },
+        {
+          "text": "modèle",
+          "startFrame": 93,
+          "endFrame": 112
+        },
+        {
+          "text": "sur",
+          "startFrame": 112,
+          "endFrame": 122
+        },
+        {
+          "text": "des",
+          "startFrame": 122,
+          "endFrame": 129
+        },
+        {
+          "text": "données",
+          "startFrame": 128,
+          "endFrame": 143
+        },
+        {
+          "text": "qu'il",
+          "startFrame": 143,
+          "endFrame": 155
+        },
+        {
+          "text": "n'a",
+          "startFrame": 155,
+          "endFrame": 162
+        },
+        {
+          "text": "jamais",
+          "startFrame": 161,
+          "endFrame": 178
+        },
+        {
+          "text": "vues",
+          "startFrame": 177,
+          "endFrame": 192
+        },
+        {
+          "text": "Demain",
+          "startFrame": 238,
+          "endFrame": 264
+        },
+        {
+          "text": "l'algo",
+          "startFrame": 273,
+          "endFrame": 292
+        },
+        {
+          "text": "qui",
+          "startFrame": 291,
+          "endFrame": 300
+        },
+        {
+          "text": "trouve",
+          "startFrame": 300,
+          "endFrame": 313
+        },
+        {
+          "text": "des",
+          "startFrame": 313,
+          "endFrame": 319
+        },
+        {
+          "text": "groupes",
+          "startFrame": 319,
+          "endFrame": 334
+        },
+        {
+          "text": "tout",
+          "startFrame": 334,
+          "endFrame": 343
+        },
+        {
+          "text": "seul",
+          "startFrame": 343,
+          "endFrame": 367
+        },
+        {
+          "text": "Abonne-toi",
+          "startFrame": 413,
+          "endFrame": 452
+        }
+      ]
+    }
+  ]
+}

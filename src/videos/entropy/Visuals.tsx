@@ -81,7 +81,7 @@ export const KineticWord: React.FC<{ text: string; at: number; stagger: number; 
               textShadow: `0 10px 40px rgba(0,0,0,0.6), 0 0 ${30 * Math.min(1, p)}px rgba(255,230,0,0.35)`,
             }}
           >
-            {ch}
+            {ch === " " ? "\u00a0" : ch}
           </span>
         );
       })}

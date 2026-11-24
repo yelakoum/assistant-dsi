@@ -1,0 +1,915 @@
+{
+  "fps": 60,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+12%",
+  "gapFrames": 6,
+  "totalDurationInFrames": 3780,
+  "totalDurationSeconds": 63.0,
+  "segments": [
+    {
+      "id": 1,
+      "text": "Les IA qui écrivent, qui dessinent, qui parlent… sont faites de milliards de petites briques. Aujourd'hui, on apprend la plus importante : le neurone artificiel.",
+      "audioFile": "neuron/audio/segment_01.mp3",
+      "startFrame": 0,
+      "durationInFrames": 513,
+      "durationSeconds": 8.544,
+      "words": [
+        {
+          "text": "Les",
+          "startFrame": 5,
+          "endFrame": 17
+        },
+        {
+          "text": "IA",
+          "startFrame": 17,
+          "endFrame": 26
+        },
+        {
+          "text": "qui",
+          "startFrame": 26,
+          "endFrame": 37
+        },
+        {
+          "text": "écrivent",
+          "startFrame": 37,
+          "endFrame": 60
+        },
+        {
+          "text": "qui",
+          "startFrame": 74,
+          "endFrame": 83
+        },
+        {
+          "text": "dessinent",
+          "startFrame": 82,
+          "endFrame": 109
+        },
+        {
+          "text": "qui",
+          "startFrame": 124,
+          "endFrame": 133
+        },
+        {
+          "text": "parlent",
+          "startFrame": 132,
+          "endFrame": 149
+        },
+        {
+          "text": "sont",
+          "startFrame": 160,
+          "endFrame": 169
+        },
+        {
+          "text": "faites",
+          "startFrame": 169,
+          "endFrame": 181
+        },
+        {
+          "text": "de",
+          "startFrame": 181,
+          "endFrame": 188
+        },
+        {
+          "text": "milliards",
+          "startFrame": 187,
+          "endFrame": 206
+        },
+        {
+          "text": "de",
+          "startFrame": 206,
+          "endFrame": 213
+        },
+        {
+          "text": "petites",
+          "startFrame": 213,
+          "endFrame": 230
+        },
+        {
+          "text": "briques",
+          "startFrame": 230,
+          "endFrame": 255
+        },
+        {
+          "text": "Aujourd'hui",
+          "startFrame": 301,
+          "endFrame": 334
+        },
+        {
+          "text": "on",
+          "startFrame": 352,
+          "endFrame": 356
+        },
+        {
+          "text": "apprend",
+          "startFrame": 356,
+          "endFrame": 372
+        },
+        {
+          "text": "la",
+          "startFrame": 372,
+          "endFrame": 378
+        },
+        {
+          "text": "plus",
+          "startFrame": 378,
+          "endFrame": 388
+        },
+        {
+          "text": "importante",
+          "startFrame": 387,
+          "endFrame": 424
+        },
+        {
+          "text": "le",
+          "startFrame": 433,
+          "endFrame": 438
+        },
+        {
+          "text": "neurone",
+          "startFrame": 437,
+          "endFrame": 455
+        },
+        {
+          "text": "artificiel",
+          "startFrame": 454,
+          "endFrame": 497
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Exemple : vas-tu aller courir ? Deux entrées : le soleil, et ta fatigue.",
+      "audioFile": "neuron/audio/segment_02.mp3",
+      "startFrame": 519,
+      "durationInFrames": 296,
+      "durationSeconds": 4.92,
+      "words": [
+        {
+          "text": "Exemple",
+          "startFrame": 5,
+          "endFrame": 36
+        },
+        {
+          "text": "vas-tu",
+          "startFrame": 46,
+          "endFrame": 63
+        },
+        {
+          "text": "aller",
+          "startFrame": 63,
+          "endFrame": 71
+        },
+        {
+          "text": "courir",
+          "startFrame": 71,
+          "endFrame": 100
+        },
+        {
+          "text": "Deux",
+          "startFrame": 145,
+          "endFrame": 161
+        },
+        {
+          "text": "entrées",
+          "startFrame": 160,
+          "endFrame": 184
+        },
+        {
+          "text": "le",
+          "startFrame": 194,
+          "endFrame": 201
+        },
+        {
+          "text": "soleil",
+          "startFrame": 200,
+          "endFrame": 223
+        },
+        {
+          "text": "et",
+          "startFrame": 237,
+          "endFrame": 240
+        },
+        {
+          "text": "ta",
+          "startFrame": 239,
+          "endFrame": 248
+        },
+        {
+          "text": "fatigue",
+          "startFrame": 247,
+          "endFrame": 278
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Chaque entrée est multipliée par un poids : son importance. Le soleil compte positivement. La fatigue, négativement.",
+      "audioFile": "neuron/audio/segment_03.mp3",
+      "startFrame": 821,
+      "durationInFrames": 444,
+      "durationSeconds": 7.392,
+      "words": [
+        {
+          "text": "Chaque",
+          "startFrame": 5,
+          "endFrame": 24
+        },
+        {
+          "text": "entrée",
+          "startFrame": 24,
+          "endFrame": 40
+        },
+        {
+          "text": "est",
+          "startFrame": 40,
+          "endFrame": 43
+        },
+        {
+          "text": "multipliée",
+          "startFrame": 43,
+          "endFrame": 74
+        },
+        {
+          "text": "par",
+          "startFrame": 74,
+          "endFrame": 84
+        },
+        {
+          "text": "un",
+          "startFrame": 84,
+          "endFrame": 87
+        },
+        {
+          "text": "poids",
+          "startFrame": 87,
+          "endFrame": 103
+        },
+        {
+          "text": "son",
+          "startFrame": 114,
+          "endFrame": 121
+        },
+        {
+          "text": "importance",
+          "startFrame": 121,
+          "endFrame": 168
+        },
+        {
+          "text": "Le",
+          "startFrame": 213,
+          "endFrame": 226
+        },
+        {
+          "text": "soleil",
+          "startFrame": 226,
+          "endFrame": 243
+        },
+        {
+          "text": "compte",
+          "startFrame": 243,
+          "endFrame": 256
+        },
+        {
+          "text": "positivement",
+          "startFrame": 256,
+          "endFrame": 294
+        },
+        {
+          "text": "La",
+          "startFrame": 339,
+          "endFrame": 351
+        },
+        {
+          "text": "fatigue",
+          "startFrame": 351,
+          "endFrame": 376
+        },
+        {
+          "text": "négativement",
+          "startFrame": 388,
+          "endFrame": 427
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "On additionne tout, plus un biais. C'est exactement la formule de la régression : w x plus b !",
+      "audioFile": "neuron/audio/segment_04.mp3",
+      "startFrame": 1271,
+      "durationInFrames": 345,
+      "durationSeconds": 5.736,
+      "words": [
+        {
+          "text": "On",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "additionne",
+          "startFrame": 13,
+          "endFrame": 41
+        },
+        {
+          "text": "tout",
+          "startFrame": 41,
+          "endFrame": 54
+        },
+        {
+          "text": "plus",
+          "startFrame": 69,
+          "endFrame": 83
+        },
+        {
+          "text": "un",
+          "startFrame": 83,
+          "endFrame": 87
+        },
+        {
+          "text": "biais",
+          "startFrame": 87,
+          "endFrame": 107
+        },
+        {
+          "text": "C'est",
+          "startFrame": 152,
+          "endFrame": 166
+        },
+        {
+          "text": "exactement",
+          "startFrame": 166,
+          "endFrame": 194
+        },
+        {
+          "text": "la",
+          "startFrame": 194,
+          "endFrame": 201
+        },
+        {
+          "text": "formule",
+          "startFrame": 200,
+          "endFrame": 221
+        },
+        {
+          "text": "de",
+          "startFrame": 221,
+          "endFrame": 227
+        },
+        {
+          "text": "la",
+          "startFrame": 227,
+          "endFrame": 232
+        },
+        {
+          "text": "régression",
+          "startFrame": 232,
+          "endFrame": 263
+        },
+        {
+          "text": "w",
+          "startFrame": 271,
+          "endFrame": 294
+        },
+        {
+          "text": "x",
+          "startFrame": 293,
+          "endFrame": 304
+        },
+        {
+          "text": "plus",
+          "startFrame": 304,
+          "endFrame": 313
+        },
+        {
+          "text": "b",
+          "startFrame": 313,
+          "endFrame": 329
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Puis une fonction d'activation, la sigmoïde, transforme ce score en probabilité. Ici : quatre-vingt-deux pour cent. Tu vas courir !",
+      "audioFile": "neuron/audio/segment_05.mp3",
+      "startFrame": 1622,
+      "durationInFrames": 492,
+      "durationSeconds": 8.184,
+      "words": [
+        {
+          "text": "Puis",
+          "startFrame": 5,
+          "endFrame": 16
+        },
+        {
+          "text": "une",
+          "startFrame": 15,
+          "endFrame": 25
+        },
+        {
+          "text": "fonction",
+          "startFrame": 25,
+          "endFrame": 45
+        },
+        {
+          "text": "d'activation",
+          "startFrame": 45,
+          "endFrame": 83
+        },
+        {
+          "text": "la",
+          "startFrame": 101,
+          "endFrame": 110
+        },
+        {
+          "text": "sigmoïde",
+          "startFrame": 110,
+          "endFrame": 138
+        },
+        {
+          "text": "transforme",
+          "startFrame": 153,
+          "endFrame": 180
+        },
+        {
+          "text": "ce",
+          "startFrame": 179,
+          "endFrame": 188
+        },
+        {
+          "text": "score",
+          "startFrame": 187,
+          "endFrame": 201
+        },
+        {
+          "text": "en",
+          "startFrame": 201,
+          "endFrame": 205
+        },
+        {
+          "text": "probabilité",
+          "startFrame": 205,
+          "endFrame": 249
+        },
+        {
+          "text": "Ici",
+          "startFrame": 293,
+          "endFrame": 318
+        },
+        {
+          "text": "quatre-vingt-deux",
+          "startFrame": 328,
+          "endFrame": 359
+        },
+        {
+          "text": "pour",
+          "startFrame": 358,
+          "endFrame": 370
+        },
+        {
+          "text": "cent",
+          "startFrame": 370,
+          "endFrame": 384
+        },
+        {
+          "text": "Tu",
+          "startFrame": 429,
+          "endFrame": 440
+        },
+        {
+          "text": "vas",
+          "startFrame": 439,
+          "endFrame": 448
+        },
+        {
+          "text": "courir",
+          "startFrame": 447,
+          "endFrame": 477
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Et l'apprentissage ? Le neurone ajuste ses poids pour réduire son erreur : c'est la descente de gradient.",
+      "audioFile": "neuron/audio/segment_06.mp3",
+      "startFrame": 2120,
+      "durationInFrames": 323,
+      "durationSeconds": 5.376,
+      "words": [
+        {
+          "text": "Et",
+          "startFrame": 5,
+          "endFrame": 12
+        },
+        {
+          "text": "l'apprentissage",
+          "startFrame": 12,
+          "endFrame": 60
+        },
+        {
+          "text": "Le",
+          "startFrame": 105,
+          "endFrame": 116
+        },
+        {
+          "text": "neurone",
+          "startFrame": 115,
+          "endFrame": 131
+        },
+        {
+          "text": "ajuste",
+          "startFrame": 131,
+          "endFrame": 151
+        },
+        {
+          "text": "ses",
+          "startFrame": 151,
+          "endFrame": 159
+        },
+        {
+          "text": "poids",
+          "startFrame": 158,
+          "endFrame": 171
+        },
+        {
+          "text": "pour",
+          "startFrame": 170,
+          "endFrame": 182
+        },
+        {
+          "text": "réduire",
+          "startFrame": 182,
+          "endFrame": 202
+        },
+        {
+          "text": "son",
+          "startFrame": 202,
+          "endFrame": 209
+        },
+        {
+          "text": "erreur",
+          "startFrame": 209,
+          "endFrame": 233
+        },
+        {
+          "text": "c'est",
+          "startFrame": 242,
+          "endFrame": 249
+        },
+        {
+          "text": "la",
+          "startFrame": 249,
+          "endFrame": 254
+        },
+        {
+          "text": "descente",
+          "startFrame": 253,
+          "endFrame": 274
+        },
+        {
+          "text": "de",
+          "startFrame": 274,
+          "endFrame": 280
+        },
+        {
+          "text": "gradient",
+          "startFrame": 279,
+          "endFrame": 305
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Empile des milliers de neurones en couches : tu obtiens un réseau de neurones. C'est la base du deep learning.",
+      "audioFile": "neuron/audio/segment_07.mp3",
+      "startFrame": 2449,
+      "durationInFrames": 330,
+      "durationSeconds": 5.496,
+      "words": [
+        {
+          "text": "Empile",
+          "startFrame": 5,
+          "endFrame": 28
+        },
+        {
+          "text": "des",
+          "startFrame": 27,
+          "endFrame": 34
+        },
+        {
+          "text": "milliers",
+          "startFrame": 34,
+          "endFrame": 50
+        },
+        {
+          "text": "de",
+          "startFrame": 50,
+          "endFrame": 56
+        },
+        {
+          "text": "neurones",
+          "startFrame": 55,
+          "endFrame": 72
+        },
+        {
+          "text": "en",
+          "startFrame": 71,
+          "endFrame": 76
+        },
+        {
+          "text": "couches",
+          "startFrame": 76,
+          "endFrame": 99
+        },
+        {
+          "text": "tu",
+          "startFrame": 108,
+          "endFrame": 116
+        },
+        {
+          "text": "obtiens",
+          "startFrame": 116,
+          "endFrame": 135
+        },
+        {
+          "text": "un",
+          "startFrame": 134,
+          "endFrame": 139
+        },
+        {
+          "text": "réseau",
+          "startFrame": 138,
+          "endFrame": 154
+        },
+        {
+          "text": "de",
+          "startFrame": 154,
+          "endFrame": 160
+        },
+        {
+          "text": "neurones",
+          "startFrame": 159,
+          "endFrame": 188
+        },
+        {
+          "text": "C'est",
+          "startFrame": 233,
+          "endFrame": 246
+        },
+        {
+          "text": "la",
+          "startFrame": 245,
+          "endFrame": 252
+        },
+        {
+          "text": "base",
+          "startFrame": 251,
+          "endFrame": 264
+        },
+        {
+          "text": "du",
+          "startFrame": 263,
+          "endFrame": 270
+        },
+        {
+          "text": "deep",
+          "startFrame": 270,
+          "endFrame": 282
+        },
+        {
+          "text": "learning",
+          "startFrame": 281,
+          "endFrame": 313
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "En Python, quelques lignes avec NumPy : les entrées, les poids, le biais, la sigmoïde. Résultat : zéro virgule quatre-vingt-deux.",
+      "audioFile": "neuron/audio/segment_08.mp3",
+      "startFrame": 2785,
+      "durationInFrames": 479,
+      "durationSeconds": 7.968,
+      "words": [
+        {
+          "text": "En",
+          "startFrame": 5,
+          "endFrame": 15
+        },
+        {
+          "text": "Python",
+          "startFrame": 15,
+          "endFrame": 37
+        },
+        {
+          "text": "quelques",
+          "startFrame": 53,
+          "endFrame": 70
+        },
+        {
+          "text": "lignes",
+          "startFrame": 69,
+          "endFrame": 81
+        },
+        {
+          "text": "avec",
+          "startFrame": 80,
+          "endFrame": 91
+        },
+        {
+          "text": "NumPy",
+          "startFrame": 91,
+          "endFrame": 114
+        },
+        {
+          "text": "les",
+          "startFrame": 125,
+          "endFrame": 131
+        },
+        {
+          "text": "entrées",
+          "startFrame": 131,
+          "endFrame": 155
+        },
+        {
+          "text": "les",
+          "startFrame": 171,
+          "endFrame": 180
+        },
+        {
+          "text": "poids",
+          "startFrame": 179,
+          "endFrame": 196
+        },
+        {
+          "text": "le",
+          "startFrame": 211,
+          "endFrame": 219
+        },
+        {
+          "text": "biais",
+          "startFrame": 219,
+          "endFrame": 235
+        },
+        {
+          "text": "la",
+          "startFrame": 250,
+          "endFrame": 260
+        },
+        {
+          "text": "sigmoïde",
+          "startFrame": 260,
+          "endFrame": 295
+        },
+        {
+          "text": "Résultat",
+          "startFrame": 340,
+          "endFrame": 380
+        },
+        {
+          "text": "zéro",
+          "startFrame": 391,
+          "endFrame": 407
+        },
+        {
+          "text": "virgule",
+          "startFrame": 407,
+          "endFrame": 425
+        },
+        {
+          "text": "quatre-vingt-deux",
+          "startFrame": 425,
+          "endFrame": 462
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "À retenir : un neurone, c'est une somme pondérée, plus un biais, plus une activation. Dis-moi en commentaire quel sujet tu veux ensuite, et abonne-toi !",
+      "audioFile": "neuron/audio/segment_09.mp3",
+      "startFrame": 3270,
+      "durationInFrames": 510,
+      "durationSeconds": 8.496,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "retenir",
+          "startFrame": 14,
+          "endFrame": 44
+        },
+        {
+          "text": "un",
+          "startFrame": 54,
+          "endFrame": 58
+        },
+        {
+          "text": "neurone",
+          "startFrame": 57,
+          "endFrame": 82
+        },
+        {
+          "text": "c'est",
+          "startFrame": 96,
+          "endFrame": 103
+        },
+        {
+          "text": "une",
+          "startFrame": 103,
+          "endFrame": 114
+        },
+        {
+          "text": "somme",
+          "startFrame": 114,
+          "endFrame": 127
+        },
+        {
+          "text": "pondérée",
+          "startFrame": 127,
+          "endFrame": 155
+        },
+        {
+          "text": "plus",
+          "startFrame": 169,
+          "endFrame": 184
+        },
+        {
+          "text": "un",
+          "startFrame": 183,
+          "endFrame": 188
+        },
+        {
+          "text": "biais",
+          "startFrame": 187,
+          "endFrame": 205
+        },
+        {
+          "text": "plus",
+          "startFrame": 219,
+          "endFrame": 234
+        },
+        {
+          "text": "une",
+          "startFrame": 234,
+          "endFrame": 239
+        },
+        {
+          "text": "activation",
+          "startFrame": 239,
+          "endFrame": 274
+        },
+        {
+          "text": "Dis-moi",
+          "startFrame": 320,
+          "endFrame": 342
+        },
+        {
+          "text": "en",
+          "startFrame": 342,
+          "endFrame": 347
+        },
+        {
+          "text": "commentaire",
+          "startFrame": 347,
+          "endFrame": 375
+        },
+        {
+          "text": "quel",
+          "startFrame": 375,
+          "endFrame": 387
+        },
+        {
+          "text": "sujet",
+          "startFrame": 387,
+          "endFrame": 403
+        },
+        {
+          "text": "tu",
+          "startFrame": 403,
+          "endFrame": 411
+        },
+        {
+          "text": "veux",
+          "startFrame": 411,
+          "endFrame": 419
+        },
+        {
+          "text": "ensuite",
+          "startFrame": 419,
+          "endFrame": 440
+        },
+        {
+          "text": "et",
+          "startFrame": 456,
+          "endFrame": 461
+        },
+        {
+          "text": "abonne-toi",
+          "startFrame": 461,
+          "endFrame": 493
+        }
+      ]
+    }
+  ]
+}

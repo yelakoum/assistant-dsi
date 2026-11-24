@@ -1,0 +1,910 @@
+{
+  "fps": 60,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+12%",
+  "gapFrames": 6,
+  "totalDurationInFrames": 3513,
+  "totalDurationSeconds": 58.55,
+  "segments": [
+    {
+      "id": 1,
+      "text": "Ces points sont impossibles à séparer avec une droite. Et pourtant, le SVM y arrive. Aujourd'hui, on apprend le kernel trick !",
+      "audioFile": "kernel-trick/audio/segment_01.mp3",
+      "startFrame": 0,
+      "durationInFrames": 486,
+      "durationSeconds": 8.088,
+      "words": [
+        {
+          "text": "Ces",
+          "startFrame": 5,
+          "endFrame": 19
+        },
+        {
+          "text": "points",
+          "startFrame": 19,
+          "endFrame": 32
+        },
+        {
+          "text": "sont",
+          "startFrame": 31,
+          "endFrame": 40
+        },
+        {
+          "text": "impossibles",
+          "startFrame": 39,
+          "endFrame": 73
+        },
+        {
+          "text": "à",
+          "startFrame": 73,
+          "endFrame": 76
+        },
+        {
+          "text": "séparer",
+          "startFrame": 76,
+          "endFrame": 101
+        },
+        {
+          "text": "avec",
+          "startFrame": 100,
+          "endFrame": 113
+        },
+        {
+          "text": "une",
+          "startFrame": 112,
+          "endFrame": 119
+        },
+        {
+          "text": "droite",
+          "startFrame": 118,
+          "endFrame": 147
+        },
+        {
+          "text": "Et",
+          "startFrame": 192,
+          "endFrame": 201
+        },
+        {
+          "text": "pourtant",
+          "startFrame": 201,
+          "endFrame": 226
+        },
+        {
+          "text": "le",
+          "startFrame": 243,
+          "endFrame": 249
+        },
+        {
+          "text": "SVM",
+          "startFrame": 249,
+          "endFrame": 271
+        },
+        {
+          "text": "y",
+          "startFrame": 271,
+          "endFrame": 276
+        },
+        {
+          "text": "arrive",
+          "startFrame": 276,
+          "endFrame": 302
+        },
+        {
+          "text": "Aujourd'hui",
+          "startFrame": 348,
+          "endFrame": 380
+        },
+        {
+          "text": "on",
+          "startFrame": 396,
+          "endFrame": 400
+        },
+        {
+          "text": "apprend",
+          "startFrame": 399,
+          "endFrame": 416
+        },
+        {
+          "text": "le",
+          "startFrame": 415,
+          "endFrame": 422
+        },
+        {
+          "text": "kernel",
+          "startFrame": 421,
+          "endFrame": 442
+        },
+        {
+          "text": "trick",
+          "startFrame": 442,
+          "endFrame": 469
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Le problème : les bleus sont au centre, les rouges tout autour. Essaie n'importe quelle droite : ça ne marche jamais.",
+      "audioFile": "kernel-trick/audio/segment_02.mp3",
+      "startFrame": 492,
+      "durationInFrames": 375,
+      "durationSeconds": 6.24,
+      "words": [
+        {
+          "text": "Le",
+          "startFrame": 5,
+          "endFrame": 18
+        },
+        {
+          "text": "problème",
+          "startFrame": 17,
+          "endFrame": 42
+        },
+        {
+          "text": "les",
+          "startFrame": 51,
+          "endFrame": 58
+        },
+        {
+          "text": "bleus",
+          "startFrame": 57,
+          "endFrame": 68
+        },
+        {
+          "text": "sont",
+          "startFrame": 68,
+          "endFrame": 77
+        },
+        {
+          "text": "au",
+          "startFrame": 77,
+          "endFrame": 87
+        },
+        {
+          "text": "centre",
+          "startFrame": 86,
+          "endFrame": 107
+        },
+        {
+          "text": "les",
+          "startFrame": 120,
+          "endFrame": 127
+        },
+        {
+          "text": "rouges",
+          "startFrame": 126,
+          "endFrame": 139
+        },
+        {
+          "text": "tout",
+          "startFrame": 139,
+          "endFrame": 148
+        },
+        {
+          "text": "autour",
+          "startFrame": 148,
+          "endFrame": 183
+        },
+        {
+          "text": "Essaie",
+          "startFrame": 228,
+          "endFrame": 245
+        },
+        {
+          "text": "n'importe",
+          "startFrame": 245,
+          "endFrame": 267
+        },
+        {
+          "text": "quelle",
+          "startFrame": 267,
+          "endFrame": 278
+        },
+        {
+          "text": "droite",
+          "startFrame": 278,
+          "endFrame": 300
+        },
+        {
+          "text": "ça",
+          "startFrame": 310,
+          "endFrame": 319
+        },
+        {
+          "text": "ne",
+          "startFrame": 319,
+          "endFrame": 324
+        },
+        {
+          "text": "marche",
+          "startFrame": 324,
+          "endFrame": 337
+        },
+        {
+          "text": "jamais",
+          "startFrame": 336,
+          "endFrame": 358
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "L'astuce : on ajoute une dimension. Pour chaque point, on calcule z égale x carré plus y carré : sa distance au centre, au carré.",
+      "audioFile": "kernel-trick/audio/segment_03.mp3",
+      "startFrame": 873,
+      "durationInFrames": 447,
+      "durationSeconds": 7.44,
+      "words": [
+        {
+          "text": "L'astuce",
+          "startFrame": 5,
+          "endFrame": 40
+        },
+        {
+          "text": "on",
+          "startFrame": 47,
+          "endFrame": 51
+        },
+        {
+          "text": "ajoute",
+          "startFrame": 51,
+          "endFrame": 71
+        },
+        {
+          "text": "une",
+          "startFrame": 71,
+          "endFrame": 76
+        },
+        {
+          "text": "dimension",
+          "startFrame": 76,
+          "endFrame": 108
+        },
+        {
+          "text": "Pour",
+          "startFrame": 154,
+          "endFrame": 166
+        },
+        {
+          "text": "chaque",
+          "startFrame": 166,
+          "endFrame": 178
+        },
+        {
+          "text": "point",
+          "startFrame": 178,
+          "endFrame": 195
+        },
+        {
+          "text": "on",
+          "startFrame": 209,
+          "endFrame": 213
+        },
+        {
+          "text": "calcule",
+          "startFrame": 213,
+          "endFrame": 236
+        },
+        {
+          "text": "z",
+          "startFrame": 236,
+          "endFrame": 246
+        },
+        {
+          "text": "égale",
+          "startFrame": 246,
+          "endFrame": 261
+        },
+        {
+          "text": "x",
+          "startFrame": 261,
+          "endFrame": 271
+        },
+        {
+          "text": "carré",
+          "startFrame": 271,
+          "endFrame": 286
+        },
+        {
+          "text": "plus",
+          "startFrame": 285,
+          "endFrame": 301
+        },
+        {
+          "text": "y",
+          "startFrame": 301,
+          "endFrame": 305
+        },
+        {
+          "text": "carré",
+          "startFrame": 305,
+          "endFrame": 325
+        },
+        {
+          "text": "sa",
+          "startFrame": 336,
+          "endFrame": 343
+        },
+        {
+          "text": "distance",
+          "startFrame": 343,
+          "endFrame": 368
+        },
+        {
+          "text": "au",
+          "startFrame": 368,
+          "endFrame": 372
+        },
+        {
+          "text": "centre",
+          "startFrame": 372,
+          "endFrame": 390
+        },
+        {
+          "text": "au",
+          "startFrame": 404,
+          "endFrame": 408
+        },
+        {
+          "text": "carré",
+          "startFrame": 407,
+          "endFrame": 430
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Les points du centre restent en bas. Ceux de l'extérieur montent. Regarde : en 3D, ils se séparent !",
+      "audioFile": "kernel-trick/audio/segment_04.mp3",
+      "startFrame": 1326,
+      "durationInFrames": 402,
+      "durationSeconds": 6.696,
+      "words": [
+        {
+          "text": "Les",
+          "startFrame": 5,
+          "endFrame": 18
+        },
+        {
+          "text": "points",
+          "startFrame": 17,
+          "endFrame": 29
+        },
+        {
+          "text": "du",
+          "startFrame": 29,
+          "endFrame": 36
+        },
+        {
+          "text": "centre",
+          "startFrame": 36,
+          "endFrame": 54
+        },
+        {
+          "text": "restent",
+          "startFrame": 54,
+          "endFrame": 70
+        },
+        {
+          "text": "en",
+          "startFrame": 70,
+          "endFrame": 75
+        },
+        {
+          "text": "bas",
+          "startFrame": 75,
+          "endFrame": 91
+        },
+        {
+          "text": "Ceux",
+          "startFrame": 135,
+          "endFrame": 149
+        },
+        {
+          "text": "de",
+          "startFrame": 149,
+          "endFrame": 155
+        },
+        {
+          "text": "l'extérieur",
+          "startFrame": 154,
+          "endFrame": 185
+        },
+        {
+          "text": "montent",
+          "startFrame": 184,
+          "endFrame": 209
+        },
+        {
+          "text": "Regarde",
+          "startFrame": 255,
+          "endFrame": 284
+        },
+        {
+          "text": "en",
+          "startFrame": 293,
+          "endFrame": 296
+        },
+        {
+          "text": "3D",
+          "startFrame": 296,
+          "endFrame": 321
+        },
+        {
+          "text": "ils",
+          "startFrame": 336,
+          "endFrame": 345
+        },
+        {
+          "text": "se",
+          "startFrame": 345,
+          "endFrame": 353
+        },
+        {
+          "text": "séparent",
+          "startFrame": 352,
+          "endFrame": 386
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Maintenant, un simple plan les coupe en deux. Et vu d'en haut, ce plan devient… un cercle !",
+      "audioFile": "kernel-trick/audio/segment_05.mp3",
+      "startFrame": 1734,
+      "durationInFrames": 317,
+      "durationSeconds": 5.28,
+      "words": [
+        {
+          "text": "Maintenant",
+          "startFrame": 5,
+          "endFrame": 39
+        },
+        {
+          "text": "un",
+          "startFrame": 53,
+          "endFrame": 57
+        },
+        {
+          "text": "simple",
+          "startFrame": 57,
+          "endFrame": 76
+        },
+        {
+          "text": "plan",
+          "startFrame": 76,
+          "endFrame": 87
+        },
+        {
+          "text": "les",
+          "startFrame": 86,
+          "endFrame": 93
+        },
+        {
+          "text": "coupe",
+          "startFrame": 92,
+          "endFrame": 106
+        },
+        {
+          "text": "en",
+          "startFrame": 106,
+          "endFrame": 111
+        },
+        {
+          "text": "deux",
+          "startFrame": 110,
+          "endFrame": 126
+        },
+        {
+          "text": "Et",
+          "startFrame": 172,
+          "endFrame": 181
+        },
+        {
+          "text": "vu",
+          "startFrame": 181,
+          "endFrame": 189
+        },
+        {
+          "text": "d'en",
+          "startFrame": 189,
+          "endFrame": 198
+        },
+        {
+          "text": "haut",
+          "startFrame": 198,
+          "endFrame": 205
+        },
+        {
+          "text": "ce",
+          "startFrame": 218,
+          "endFrame": 225
+        },
+        {
+          "text": "plan",
+          "startFrame": 225,
+          "endFrame": 237
+        },
+        {
+          "text": "devient",
+          "startFrame": 237,
+          "endFrame": 260
+        },
+        {
+          "text": "un",
+          "startFrame": 269,
+          "endFrame": 274
+        },
+        {
+          "text": "cercle",
+          "startFrame": 273,
+          "endFrame": 300
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Le vrai kernel trick : le SVM fait ce calcul sans jamais créer la dimension en plus. Il compare juste les points deux à deux, avec une fonction noyau.",
+      "audioFile": "kernel-trick/audio/segment_06.mp3",
+      "startFrame": 2057,
+      "durationInFrames": 480,
+      "durationSeconds": 7.992,
+      "words": [
+        {
+          "text": "Le",
+          "startFrame": 5,
+          "endFrame": 16
+        },
+        {
+          "text": "vrai",
+          "startFrame": 16,
+          "endFrame": 26
+        },
+        {
+          "text": "kernel",
+          "startFrame": 26,
+          "endFrame": 46
+        },
+        {
+          "text": "trick",
+          "startFrame": 46,
+          "endFrame": 66
+        },
+        {
+          "text": "le",
+          "startFrame": 76,
+          "endFrame": 82
+        },
+        {
+          "text": "SVM",
+          "startFrame": 82,
+          "endFrame": 104
+        },
+        {
+          "text": "fait",
+          "startFrame": 104,
+          "endFrame": 113
+        },
+        {
+          "text": "ce",
+          "startFrame": 113,
+          "endFrame": 120
+        },
+        {
+          "text": "calcul",
+          "startFrame": 120,
+          "endFrame": 142
+        },
+        {
+          "text": "sans",
+          "startFrame": 142,
+          "endFrame": 150
+        },
+        {
+          "text": "jamais",
+          "startFrame": 150,
+          "endFrame": 166
+        },
+        {
+          "text": "créer",
+          "startFrame": 166,
+          "endFrame": 180
+        },
+        {
+          "text": "la",
+          "startFrame": 179,
+          "endFrame": 185
+        },
+        {
+          "text": "dimension",
+          "startFrame": 185,
+          "endFrame": 210
+        },
+        {
+          "text": "en",
+          "startFrame": 210,
+          "endFrame": 215
+        },
+        {
+          "text": "plus",
+          "startFrame": 215,
+          "endFrame": 245
+        },
+        {
+          "text": "Il",
+          "startFrame": 289,
+          "endFrame": 300
+        },
+        {
+          "text": "compare",
+          "startFrame": 300,
+          "endFrame": 320
+        },
+        {
+          "text": "juste",
+          "startFrame": 320,
+          "endFrame": 335
+        },
+        {
+          "text": "les",
+          "startFrame": 335,
+          "endFrame": 341
+        },
+        {
+          "text": "points",
+          "startFrame": 341,
+          "endFrame": 353
+        },
+        {
+          "text": "deux",
+          "startFrame": 353,
+          "endFrame": 361
+        },
+        {
+          "text": "à",
+          "startFrame": 361,
+          "endFrame": 366
+        },
+        {
+          "text": "deux",
+          "startFrame": 366,
+          "endFrame": 381
+        },
+        {
+          "text": "avec",
+          "startFrame": 398,
+          "endFrame": 413
+        },
+        {
+          "text": "une",
+          "startFrame": 413,
+          "endFrame": 420
+        },
+        {
+          "text": "fonction",
+          "startFrame": 419,
+          "endFrame": 439
+        },
+        {
+          "text": "noyau",
+          "startFrame": 439,
+          "endFrame": 465
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "En Python : make circles crée les données. Avec un noyau linéaire : soixante pour cent. Avec le noyau RBF : cent pour cent !",
+      "audioFile": "kernel-trick/audio/segment_07.mp3",
+      "startFrame": 2543,
+      "durationInFrames": 467,
+      "durationSeconds": 7.776,
+      "words": [
+        {
+          "text": "En",
+          "startFrame": 5,
+          "endFrame": 15
+        },
+        {
+          "text": "Python",
+          "startFrame": 15,
+          "endFrame": 38
+        },
+        {
+          "text": "make",
+          "startFrame": 49,
+          "endFrame": 64
+        },
+        {
+          "text": "circles",
+          "startFrame": 63,
+          "endFrame": 81
+        },
+        {
+          "text": "crée",
+          "startFrame": 81,
+          "endFrame": 91
+        },
+        {
+          "text": "les",
+          "startFrame": 91,
+          "endFrame": 96
+        },
+        {
+          "text": "données",
+          "startFrame": 96,
+          "endFrame": 117
+        },
+        {
+          "text": "Avec",
+          "startFrame": 162,
+          "endFrame": 181
+        },
+        {
+          "text": "un",
+          "startFrame": 180,
+          "endFrame": 185
+        },
+        {
+          "text": "noyau",
+          "startFrame": 184,
+          "endFrame": 201
+        },
+        {
+          "text": "linéaire",
+          "startFrame": 200,
+          "endFrame": 231
+        },
+        {
+          "text": "soixante",
+          "startFrame": 241,
+          "endFrame": 262
+        },
+        {
+          "text": "pour",
+          "startFrame": 262,
+          "endFrame": 272
+        },
+        {
+          "text": "cent",
+          "startFrame": 271,
+          "endFrame": 286
+        },
+        {
+          "text": "Avec",
+          "startFrame": 332,
+          "endFrame": 351
+        },
+        {
+          "text": "le",
+          "startFrame": 350,
+          "endFrame": 356
+        },
+        {
+          "text": "noyau",
+          "startFrame": 356,
+          "endFrame": 374
+        },
+        {
+          "text": "RBF",
+          "startFrame": 374,
+          "endFrame": 405
+        },
+        {
+          "text": "cent",
+          "startFrame": 414,
+          "endFrame": 423
+        },
+        {
+          "text": "pour",
+          "startFrame": 423,
+          "endFrame": 435
+        },
+        {
+          "text": "cent",
+          "startFrame": 435,
+          "endFrame": 450
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "À retenir : pas séparable ? Change d'espace ! Demain : le piège qui fait croire que ton modèle est parfait. Abonne-toi !",
+      "audioFile": "kernel-trick/audio/segment_08.mp3",
+      "startFrame": 3016,
+      "durationInFrames": 497,
+      "durationSeconds": 8.28,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "retenir",
+          "startFrame": 13,
+          "endFrame": 44
+        },
+        {
+          "text": "pas",
+          "startFrame": 54,
+          "endFrame": 62
+        },
+        {
+          "text": "séparable",
+          "startFrame": 61,
+          "endFrame": 99
+        },
+        {
+          "text": "Change",
+          "startFrame": 144,
+          "endFrame": 162
+        },
+        {
+          "text": "d'espace",
+          "startFrame": 162,
+          "endFrame": 202
+        },
+        {
+          "text": "Demain",
+          "startFrame": 248,
+          "endFrame": 273
+        },
+        {
+          "text": "le",
+          "startFrame": 282,
+          "endFrame": 290
+        },
+        {
+          "text": "piège",
+          "startFrame": 290,
+          "endFrame": 304
+        },
+        {
+          "text": "qui",
+          "startFrame": 304,
+          "endFrame": 313
+        },
+        {
+          "text": "fait",
+          "startFrame": 312,
+          "endFrame": 320
+        },
+        {
+          "text": "croire",
+          "startFrame": 320,
+          "endFrame": 336
+        },
+        {
+          "text": "que",
+          "startFrame": 336,
+          "endFrame": 343
+        },
+        {
+          "text": "ton",
+          "startFrame": 343,
+          "endFrame": 351
+        },
+        {
+          "text": "modèle",
+          "startFrame": 351,
+          "endFrame": 368
+        },
+        {
+          "text": "est",
+          "startFrame": 368,
+          "endFrame": 371
+        },
+        {
+          "text": "parfait",
+          "startFrame": 370,
+          "endFrame": 396
+        },
+        {
+          "text": "Abonne-toi",
+          "startFrame": 441,
+          "endFrame": 481
+        }
+      ]
+    }
+  ]
+}

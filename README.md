@@ -14,6 +14,10 @@ Format : 1080x1920, 60 fps, H.264, `yuv420p` (BT.709), CRF 18, audio 320k — vo
 | `Ep3DecisionTree` | Série #3 : arbre de décision et entropie, réussir son examen (~78 s, avec bruitages) | français | `src/videos/decision-tree/` |
 | `Entropie` | Vidéo longue : l'entropie expliquée en détail, 4 chapitres (~2 min 52, avec bruitages) | français | `src/videos/entropy/` |
 | `SVM` | Vidéo longue : le SVM en profondeur (intro + code, x₊/x₋, marge = 2/‖w‖, optimisation) (~2 min 40) | français | `src/videos/svm/` |
+| `W1KernelTrick` | Semaine, jour 1 : le kernel trick (anneaux → 3D → cercle, 60 % vs 100 %) (~59 s) | français | `src/videos/kernel-trick/` |
+| `W2Overfitting` | Semaine, jour 2 : l'overfitting (degrés 1 / 3 / 9, erreur train vs test) (~53 s) | français | `src/videos/overfitting/` |
+| `W3Kmeans` | Semaine, jour 3 : le K-means (clients, assigner / déplacer jusqu'à convergence) (~51 s) | français | `src/videos/kmeans/` |
+| `W4Neuron` | Semaine, jour 4 : le neurone artificiel (poids, biais, sigmoïde, réseau) (~63 s) | français | `src/videos/neuron/` |
 
 ```bash
 npm install                      # dépendances Remotion
@@ -24,6 +28,7 @@ npm run build:gradient-descent   # -> out/gradient-descent.mp4
 npm run build:series             # les 3 épisodes « ML en 1 minute » -> out/ep1-…, ep2-…, ep3-…
 npm run build:entropie           # vidéo longue sur l'entropie -> out/entropie-explication.mp4
 npm run build:svm                # vidéo longue sur le SVM -> out/svm-explication.mp4
+npm run build:semaine            # les 4 Reels de la semaine -> out/semaine-1-… à semaine-4-…
 npm run build                    # toutes les vidéos
 ```
 
@@ -48,6 +53,9 @@ npm run build                    # toutes les vidéos
 - Bruitages (`src/components/Sfx.tsx`, fichiers `public/sfx/*.wav`) : pop, whoosh, clavier, ding, tick,
   synthétisés avec ffmpeg (originaux, libres de droits). Dans une scène : `const { events, cue } = createCues()`,
   `cue(frame, "pop")` puis `<SfxTrack events={events} />`. Utilisés dans l'épisode #3.
+- Intro standard « AUJOURD'HUI, ON APPREND : <SUJET> » : `src/components/TodayWeLearn.tsx`.
+  Le code et la vraie sortie de chaque vidéo de la semaine sont dans `scripts/video/*_demo.py` ;
+  les données exactes animées (points, ajustements, étapes du K-means) sont exportées en JSON à côté de chaque vidéo.
 - Composants partagés dans `src/components/` (`TikTokSafeArea`, éditeur, terminal, sous-titres…).
   Les zones rouges de l'interface TikTok ne s'affichent que dans le Studio, jamais dans le rendu.
 - Durées : `.venv/bin/python scripts/video/audio_duration.py public/<video>/audio/*.mp3`
