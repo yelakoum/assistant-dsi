@@ -1,0 +1,990 @@
+{
+  "fps": 60,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+12%",
+  "gapFrames": 6,
+  "totalDurationInFrames": 3823,
+  "totalDurationSeconds": 63.717,
+  "segments": [
+    {
+      "id": 1,
+      "text": "Pour une IA, une image… c'est juste un tableau de nombres. Alors comment reconnaît-elle un chiffre ? Aujourd'hui, on apprend les réseaux de convolution !",
+      "audioFile": "cnn/audio/segment_01.mp3",
+      "startFrame": 0,
+      "durationInFrames": 510,
+      "durationSeconds": 8.496,
+      "words": [
+        {
+          "text": "Pour",
+          "startFrame": 5,
+          "endFrame": 18
+        },
+        {
+          "text": "une",
+          "startFrame": 17,
+          "endFrame": 24
+        },
+        {
+          "text": "IA",
+          "startFrame": 23,
+          "endFrame": 36
+        },
+        {
+          "text": "une",
+          "startFrame": 53,
+          "endFrame": 59
+        },
+        {
+          "text": "image",
+          "startFrame": 59,
+          "endFrame": 83
+        },
+        {
+          "text": "c'est",
+          "startFrame": 94,
+          "endFrame": 104
+        },
+        {
+          "text": "juste",
+          "startFrame": 104,
+          "endFrame": 122
+        },
+        {
+          "text": "un",
+          "startFrame": 122,
+          "endFrame": 126
+        },
+        {
+          "text": "tableau",
+          "startFrame": 126,
+          "endFrame": 143
+        },
+        {
+          "text": "de",
+          "startFrame": 143,
+          "endFrame": 150
+        },
+        {
+          "text": "nombres",
+          "startFrame": 150,
+          "endFrame": 175
+        },
+        {
+          "text": "Alors",
+          "startFrame": 220,
+          "endFrame": 238
+        },
+        {
+          "text": "comment",
+          "startFrame": 237,
+          "endFrame": 253
+        },
+        {
+          "text": "reconnaît-elle",
+          "startFrame": 253,
+          "endFrame": 283
+        },
+        {
+          "text": "un",
+          "startFrame": 283,
+          "endFrame": 287
+        },
+        {
+          "text": "chiffre",
+          "startFrame": 287,
+          "endFrame": 313
+        },
+        {
+          "text": "Aujourd'hui",
+          "startFrame": 358,
+          "endFrame": 391
+        },
+        {
+          "text": "on",
+          "startFrame": 408,
+          "endFrame": 412
+        },
+        {
+          "text": "apprend",
+          "startFrame": 411,
+          "endFrame": 429
+        },
+        {
+          "text": "les",
+          "startFrame": 429,
+          "endFrame": 434
+        },
+        {
+          "text": "réseaux",
+          "startFrame": 434,
+          "endFrame": 449
+        },
+        {
+          "text": "de",
+          "startFrame": 449,
+          "endFrame": 456
+        },
+        {
+          "text": "convolution",
+          "startFrame": 456,
+          "endFrame": 493
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Voici un zéro écrit à la main : huit pixels sur huit. Chaque case est un nombre, de zéro pour le fond, à seize pour l'encre.",
+      "audioFile": "cnn/audio/segment_02.mp3",
+      "startFrame": 516,
+      "durationInFrames": 425,
+      "durationSeconds": 7.08,
+      "words": [
+        {
+          "text": "Voici",
+          "startFrame": 5,
+          "endFrame": 34
+        },
+        {
+          "text": "un",
+          "startFrame": 34,
+          "endFrame": 39
+        },
+        {
+          "text": "zéro",
+          "startFrame": 39,
+          "endFrame": 56
+        },
+        {
+          "text": "écrit",
+          "startFrame": 55,
+          "endFrame": 74
+        },
+        {
+          "text": "à",
+          "startFrame": 73,
+          "endFrame": 76
+        },
+        {
+          "text": "la",
+          "startFrame": 76,
+          "endFrame": 83
+        },
+        {
+          "text": "main",
+          "startFrame": 82,
+          "endFrame": 96
+        },
+        {
+          "text": "huit",
+          "startFrame": 112,
+          "endFrame": 120
+        },
+        {
+          "text": "pixels",
+          "startFrame": 120,
+          "endFrame": 143
+        },
+        {
+          "text": "sur",
+          "startFrame": 142,
+          "endFrame": 152
+        },
+        {
+          "text": "huit",
+          "startFrame": 152,
+          "endFrame": 174
+        },
+        {
+          "text": "Chaque",
+          "startFrame": 220,
+          "endFrame": 238
+        },
+        {
+          "text": "case",
+          "startFrame": 237,
+          "endFrame": 252
+        },
+        {
+          "text": "est",
+          "startFrame": 251,
+          "endFrame": 254
+        },
+        {
+          "text": "un",
+          "startFrame": 254,
+          "endFrame": 263
+        },
+        {
+          "text": "nombre",
+          "startFrame": 263,
+          "endFrame": 282
+        },
+        {
+          "text": "de",
+          "startFrame": 289,
+          "endFrame": 298
+        },
+        {
+          "text": "zéro",
+          "startFrame": 297,
+          "endFrame": 316
+        },
+        {
+          "text": "pour",
+          "startFrame": 316,
+          "endFrame": 325
+        },
+        {
+          "text": "le",
+          "startFrame": 325,
+          "endFrame": 331
+        },
+        {
+          "text": "fond",
+          "startFrame": 331,
+          "endFrame": 345
+        },
+        {
+          "text": "à",
+          "startFrame": 354,
+          "endFrame": 359
+        },
+        {
+          "text": "seize",
+          "startFrame": 359,
+          "endFrame": 374
+        },
+        {
+          "text": "pour",
+          "startFrame": 374,
+          "endFrame": 385
+        },
+        {
+          "text": "l'encre",
+          "startFrame": 385,
+          "endFrame": 411
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Un filtre, c'est une petite grille de trois sur trois. Celui-ci a des moins un à gauche, et des plus un à droite.",
+      "audioFile": "cnn/audio/segment_03.mp3",
+      "startFrame": 947,
+      "durationInFrames": 378,
+      "durationSeconds": 6.288,
+      "words": [
+        {
+          "text": "Un",
+          "startFrame": 5,
+          "endFrame": 15
+        },
+        {
+          "text": "filtre",
+          "startFrame": 15,
+          "endFrame": 40
+        },
+        {
+          "text": "c'est",
+          "startFrame": 55,
+          "endFrame": 62
+        },
+        {
+          "text": "une",
+          "startFrame": 61,
+          "endFrame": 72
+        },
+        {
+          "text": "petite",
+          "startFrame": 72,
+          "endFrame": 89
+        },
+        {
+          "text": "grille",
+          "startFrame": 89,
+          "endFrame": 101
+        },
+        {
+          "text": "de",
+          "startFrame": 101,
+          "endFrame": 109
+        },
+        {
+          "text": "trois",
+          "startFrame": 108,
+          "endFrame": 120
+        },
+        {
+          "text": "sur",
+          "startFrame": 120,
+          "endFrame": 131
+        },
+        {
+          "text": "trois",
+          "startFrame": 130,
+          "endFrame": 152
+        },
+        {
+          "text": "Celui-ci",
+          "startFrame": 198,
+          "endFrame": 227
+        },
+        {
+          "text": "a",
+          "startFrame": 227,
+          "endFrame": 230
+        },
+        {
+          "text": "des",
+          "startFrame": 229,
+          "endFrame": 236
+        },
+        {
+          "text": "moins",
+          "startFrame": 236,
+          "endFrame": 248
+        },
+        {
+          "text": "un",
+          "startFrame": 248,
+          "endFrame": 253
+        },
+        {
+          "text": "à",
+          "startFrame": 253,
+          "endFrame": 260
+        },
+        {
+          "text": "gauche",
+          "startFrame": 259,
+          "endFrame": 282
+        },
+        {
+          "text": "et",
+          "startFrame": 296,
+          "endFrame": 299
+        },
+        {
+          "text": "des",
+          "startFrame": 299,
+          "endFrame": 307
+        },
+        {
+          "text": "plus",
+          "startFrame": 306,
+          "endFrame": 323
+        },
+        {
+          "text": "un",
+          "startFrame": 323,
+          "endFrame": 327
+        },
+        {
+          "text": "à",
+          "startFrame": 327,
+          "endFrame": 333
+        },
+        {
+          "text": "droite",
+          "startFrame": 333,
+          "endFrame": 363
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "On le pose sur l'image. On multiplie case par case, puis on additionne : ça donne un seul nombre. Ici : quarante !",
+      "audioFile": "cnn/audio/segment_04.mp3",
+      "startFrame": 1331,
+      "durationInFrames": 466,
+      "durationSeconds": 7.752,
+      "words": [
+        {
+          "text": "On",
+          "startFrame": 5,
+          "endFrame": 13
+        },
+        {
+          "text": "le",
+          "startFrame": 13,
+          "endFrame": 20
+        },
+        {
+          "text": "pose",
+          "startFrame": 20,
+          "endFrame": 34
+        },
+        {
+          "text": "sur",
+          "startFrame": 34,
+          "endFrame": 43
+        },
+        {
+          "text": "l'image",
+          "startFrame": 43,
+          "endFrame": 72
+        },
+        {
+          "text": "On",
+          "startFrame": 117,
+          "endFrame": 126
+        },
+        {
+          "text": "multiplie",
+          "startFrame": 125,
+          "endFrame": 154
+        },
+        {
+          "text": "case",
+          "startFrame": 154,
+          "endFrame": 167
+        },
+        {
+          "text": "par",
+          "startFrame": 167,
+          "endFrame": 177
+        },
+        {
+          "text": "case",
+          "startFrame": 177,
+          "endFrame": 200
+        },
+        {
+          "text": "puis",
+          "startFrame": 210,
+          "endFrame": 219
+        },
+        {
+          "text": "on",
+          "startFrame": 218,
+          "endFrame": 225
+        },
+        {
+          "text": "additionne",
+          "startFrame": 225,
+          "endFrame": 259
+        },
+        {
+          "text": "ça",
+          "startFrame": 272,
+          "endFrame": 282
+        },
+        {
+          "text": "donne",
+          "startFrame": 281,
+          "endFrame": 294
+        },
+        {
+          "text": "un",
+          "startFrame": 293,
+          "endFrame": 298
+        },
+        {
+          "text": "seul",
+          "startFrame": 297,
+          "endFrame": 311
+        },
+        {
+          "text": "nombre",
+          "startFrame": 310,
+          "endFrame": 335
+        },
+        {
+          "text": "Ici",
+          "startFrame": 380,
+          "endFrame": 404
+        },
+        {
+          "text": "quarante",
+          "startFrame": 417,
+          "endFrame": 450
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Puis on fait glisser le filtre sur toute l'image. On obtient une nouvelle carte, qui s'allume là où l'encre commence. Ce filtre détecte les bords verticaux.",
+      "audioFile": "cnn/audio/segment_05.mp3",
+      "startFrame": 1803,
+      "durationInFrames": 517,
+      "durationSeconds": 8.616,
+      "words": [
+        {
+          "text": "Puis",
+          "startFrame": 5,
+          "endFrame": 16
+        },
+        {
+          "text": "on",
+          "startFrame": 16,
+          "endFrame": 24
+        },
+        {
+          "text": "fait",
+          "startFrame": 24,
+          "endFrame": 32
+        },
+        {
+          "text": "glisser",
+          "startFrame": 32,
+          "endFrame": 52
+        },
+        {
+          "text": "le",
+          "startFrame": 51,
+          "endFrame": 58
+        },
+        {
+          "text": "filtre",
+          "startFrame": 58,
+          "endFrame": 79
+        },
+        {
+          "text": "sur",
+          "startFrame": 79,
+          "endFrame": 89
+        },
+        {
+          "text": "toute",
+          "startFrame": 89,
+          "endFrame": 101
+        },
+        {
+          "text": "l'image",
+          "startFrame": 101,
+          "endFrame": 131
+        },
+        {
+          "text": "On",
+          "startFrame": 176,
+          "endFrame": 184
+        },
+        {
+          "text": "obtient",
+          "startFrame": 184,
+          "endFrame": 206
+        },
+        {
+          "text": "une",
+          "startFrame": 206,
+          "endFrame": 211
+        },
+        {
+          "text": "nouvelle",
+          "startFrame": 211,
+          "endFrame": 228
+        },
+        {
+          "text": "carte",
+          "startFrame": 228,
+          "endFrame": 249
+        },
+        {
+          "text": "qui",
+          "startFrame": 261,
+          "endFrame": 269
+        },
+        {
+          "text": "s'allume",
+          "startFrame": 269,
+          "endFrame": 286
+        },
+        {
+          "text": "là",
+          "startFrame": 286,
+          "endFrame": 296
+        },
+        {
+          "text": "où",
+          "startFrame": 295,
+          "endFrame": 300
+        },
+        {
+          "text": "l'encre",
+          "startFrame": 300,
+          "endFrame": 315
+        },
+        {
+          "text": "commence",
+          "startFrame": 315,
+          "endFrame": 348
+        },
+        {
+          "text": "Ce",
+          "startFrame": 394,
+          "endFrame": 406
+        },
+        {
+          "text": "filtre",
+          "startFrame": 406,
+          "endFrame": 425
+        },
+        {
+          "text": "détecte",
+          "startFrame": 425,
+          "endFrame": 448
+        },
+        {
+          "text": "les",
+          "startFrame": 447,
+          "endFrame": 455
+        },
+        {
+          "text": "bords",
+          "startFrame": 454,
+          "endFrame": 467
+        },
+        {
+          "text": "verticaux",
+          "startFrame": 467,
+          "endFrame": 502
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Un vrai CNN apprend tout seul des dizaines de filtres : bords, coins, courbes. Les couches suivantes les combinent pour reconnaître le chiffre.",
+      "audioFile": "cnn/audio/segment_06.mp3",
+      "startFrame": 2326,
+      "durationInFrames": 453,
+      "durationSeconds": 7.536,
+      "words": [
+        {
+          "text": "Un",
+          "startFrame": 5,
+          "endFrame": 16
+        },
+        {
+          "text": "vrai",
+          "startFrame": 16,
+          "endFrame": 28
+        },
+        {
+          "text": "CNN",
+          "startFrame": 27,
+          "endFrame": 49
+        },
+        {
+          "text": "apprend",
+          "startFrame": 49,
+          "endFrame": 65
+        },
+        {
+          "text": "tout",
+          "startFrame": 65,
+          "endFrame": 76
+        },
+        {
+          "text": "seul",
+          "startFrame": 75,
+          "endFrame": 89
+        },
+        {
+          "text": "des",
+          "startFrame": 88,
+          "endFrame": 95
+        },
+        {
+          "text": "dizaines",
+          "startFrame": 94,
+          "endFrame": 113
+        },
+        {
+          "text": "de",
+          "startFrame": 113,
+          "endFrame": 121
+        },
+        {
+          "text": "filtres",
+          "startFrame": 120,
+          "endFrame": 143
+        },
+        {
+          "text": "bords",
+          "startFrame": 155,
+          "endFrame": 175
+        },
+        {
+          "text": "coins",
+          "startFrame": 186,
+          "endFrame": 203
+        },
+        {
+          "text": "courbes",
+          "startFrame": 217,
+          "endFrame": 245
+        },
+        {
+          "text": "Les",
+          "startFrame": 290,
+          "endFrame": 301
+        },
+        {
+          "text": "couches",
+          "startFrame": 301,
+          "endFrame": 315
+        },
+        {
+          "text": "suivantes",
+          "startFrame": 314,
+          "endFrame": 337
+        },
+        {
+          "text": "les",
+          "startFrame": 336,
+          "endFrame": 342
+        },
+        {
+          "text": "combinent",
+          "startFrame": 342,
+          "endFrame": 364
+        },
+        {
+          "text": "pour",
+          "startFrame": 364,
+          "endFrame": 375
+        },
+        {
+          "text": "reconnaître",
+          "startFrame": 375,
+          "endFrame": 404
+        },
+        {
+          "text": "le",
+          "startFrame": 403,
+          "endFrame": 409
+        },
+        {
+          "text": "chiffre",
+          "startFrame": 409,
+          "endFrame": 437
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "En Python : correlate deux D, de scipy, applique le filtre. L'image de huit sur huit devient une carte de six sur six, avec un maximum de quarante.",
+      "audioFile": "cnn/audio/segment_07.mp3",
+      "startFrame": 2785,
+      "durationInFrames": 520,
+      "durationSeconds": 8.664,
+      "words": [
+        {
+          "text": "En",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "Python",
+          "startFrame": 14,
+          "endFrame": 36
+        },
+        {
+          "text": "correlate",
+          "startFrame": 47,
+          "endFrame": 72
+        },
+        {
+          "text": "deux",
+          "startFrame": 71,
+          "endFrame": 81
+        },
+        {
+          "text": "D",
+          "startFrame": 81,
+          "endFrame": 96
+        },
+        {
+          "text": "de",
+          "startFrame": 112,
+          "endFrame": 120
+        },
+        {
+          "text": "scipy",
+          "startFrame": 120,
+          "endFrame": 143
+        },
+        {
+          "text": "applique",
+          "startFrame": 151,
+          "endFrame": 172
+        },
+        {
+          "text": "le",
+          "startFrame": 171,
+          "endFrame": 179
+        },
+        {
+          "text": "filtre",
+          "startFrame": 179,
+          "endFrame": 206
+        },
+        {
+          "text": "L'image",
+          "startFrame": 251,
+          "endFrame": 274
+        },
+        {
+          "text": "de",
+          "startFrame": 274,
+          "endFrame": 282
+        },
+        {
+          "text": "huit",
+          "startFrame": 281,
+          "endFrame": 294
+        },
+        {
+          "text": "sur",
+          "startFrame": 293,
+          "endFrame": 304
+        },
+        {
+          "text": "huit",
+          "startFrame": 304,
+          "endFrame": 315
+        },
+        {
+          "text": "devient",
+          "startFrame": 315,
+          "endFrame": 334
+        },
+        {
+          "text": "une",
+          "startFrame": 334,
+          "endFrame": 341
+        },
+        {
+          "text": "carte",
+          "startFrame": 340,
+          "endFrame": 356
+        },
+        {
+          "text": "de",
+          "startFrame": 356,
+          "endFrame": 364
+        },
+        {
+          "text": "six",
+          "startFrame": 364,
+          "endFrame": 378
+        },
+        {
+          "text": "sur",
+          "startFrame": 377,
+          "endFrame": 389
+        },
+        {
+          "text": "six",
+          "startFrame": 389,
+          "endFrame": 410
+        },
+        {
+          "text": "avec",
+          "startFrame": 423,
+          "endFrame": 436
+        },
+        {
+          "text": "un",
+          "startFrame": 436,
+          "endFrame": 440
+        },
+        {
+          "text": "maximum",
+          "startFrame": 439,
+          "endFrame": 466
+        },
+        {
+          "text": "de",
+          "startFrame": 466,
+          "endFrame": 473
+        },
+        {
+          "text": "quarante",
+          "startFrame": 473,
+          "endFrame": 505
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "À retenir : un filtre glisse, multiplie, additionne. Demain : le secret de ChatGPT, l'attention. Abonne-toi !",
+      "audioFile": "cnn/audio/segment_08.mp3",
+      "startFrame": 3311,
+      "durationInFrames": 512,
+      "durationSeconds": 8.52,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 13
+        },
+        {
+          "text": "retenir",
+          "startFrame": 13,
+          "endFrame": 46
+        },
+        {
+          "text": "un",
+          "startFrame": 57,
+          "endFrame": 62
+        },
+        {
+          "text": "filtre",
+          "startFrame": 61,
+          "endFrame": 83
+        },
+        {
+          "text": "glisse",
+          "startFrame": 82,
+          "endFrame": 105
+        },
+        {
+          "text": "multiplie",
+          "startFrame": 116,
+          "endFrame": 149
+        },
+        {
+          "text": "additionne",
+          "startFrame": 161,
+          "endFrame": 198
+        },
+        {
+          "text": "Demain",
+          "startFrame": 244,
+          "endFrame": 271
+        },
+        {
+          "text": "le",
+          "startFrame": 284,
+          "endFrame": 294
+        },
+        {
+          "text": "secret",
+          "startFrame": 294,
+          "endFrame": 314
+        },
+        {
+          "text": "de",
+          "startFrame": 314,
+          "endFrame": 322
+        },
+        {
+          "text": "ChatGPT",
+          "startFrame": 322,
+          "endFrame": 364
+        },
+        {
+          "text": "l'attention",
+          "startFrame": 379,
+          "endFrame": 412
+        },
+        {
+          "text": "Abonne-toi",
+          "startFrame": 457,
+          "endFrame": 495
+        }
+      ]
+    }
+  ]
+}

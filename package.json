@@ -13,6 +13,7 @@
     "build:entropie": "remotion render Entropie out/entropie-explication.mp4",
     "build:svm": "remotion render SVM out/svm-explication.mp4",
     "build:semaine": "remotion render W1KernelTrick out/semaine-1-kernel-trick.mp4 && remotion render W2Overfitting out/semaine-2-overfitting.mp4 && remotion render W3Kmeans out/semaine-3-kmeans.mp4 && remotion render W4Neuron out/semaine-4-neurone.mp4",
+    "build:reseaux": "remotion render NN1Backprop out/reseaux-1-retropropagation.mp4 && remotion render NN2Activations out/reseaux-2-activations.mp4 && remotion render NN3Cnn out/reseaux-3-cnn.mp4 && remotion render NN4Attention out/reseaux-4-attention.mp4",
     "upgrade": "remotion upgrade",
     "lint": "tsc --noEmit"
   },

@@ -278,6 +278,89 @@ VIDEOS: dict[str, dict] = {
             "Dis-moi en commentaire quel sujet tu veux ensuite, et abonne-toi !",
         ],
     },
+    # ---- Week 2: advanced neural networks (~1 min each, teaser for the next) ----
+    "backprop": {
+        "voice": "fr-FR-HenriNeural",
+        "rate": "+12%",
+        "segments": [
+            "Ton réseau de neurones se trompe. Mais comment sait-il quel poids corriger, et de combien ? "
+            "Aujourd'hui, on apprend la rétropropagation !",
+            "Prenons un mini-réseau : une entrée, un neurone caché, une sortie. Deux poids : w un et w deux. "
+            "On veut que la sortie vaille un.",
+            "D'abord, la propagation avant : x traverse le réseau. Le neurone caché donne zéro virgule soixante-deux, "
+            "la sortie zéro virgule vingt-cinq. L'erreur vaut zéro virgule cinquante-six.",
+            "Maintenant, on remonte l'erreur à l'envers, de la sortie vers l'entrée. "
+            "À chaque étape, on multiplie les dérivées : c'est la règle de la chaîne.",
+            "Pour w deux, juste avant la sortie, le gradient vaut moins zéro virgule quatre-vingt-treize. "
+            "Pour w un, plus loin, il faut traverser la sigmoïde : moins zéro virgule quatorze.",
+            "Puis on corrige chaque poids, dans le sens opposé à son gradient. "
+            "Après un seul pas, l'erreur tombe déjà à zéro virgule vingt. Et on recommence.",
+            "En Python, cent itérations : l'erreur passe de zéro virgule cinquante-six à zéro. "
+            "En PyTorch, le calcul des gradients tient en une ligne : loss point backward.",
+            "À retenir : la propagation avant prédit, la rétropropagation corrige. "
+            "Demain : pourquoi cent couches sans activation ne servent à rien. Abonne-toi !",
+        ],
+    },
+    "activations": {
+        "voice": "fr-FR-HenriNeural",
+        "rate": "+12%",
+        "segments": [
+            "Cent couches de neurones… qui ne font pas mieux qu'une simple droite. "
+            "Aujourd'hui, on apprend les fonctions d'activation !",
+            "Sans activation, chaque couche calcule juste w x plus b. Or une droite appliquée à une droite… "
+            "reste une droite. Empile cent couches : toujours une droite.",
+            "Exemple : ces deux lunes. Un réseau sans activation trace une frontière droite… et se trompe sur les bords.",
+            "Ajoute une activation, comme ReLU : si c'est négatif, on met zéro, sinon on garde la valeur. "
+            "Ce petit coude permet au réseau de plier l'espace.",
+            "Résultat : la frontière se courbe, et épouse les deux lunes.",
+            "Et la sigmoïde ? Sa pente ne dépasse jamais zéro virgule vingt-cinq. Sur dix couches, ces pentes se multiplient : "
+            "il reste moins d'un millionième du gradient. C'est le vanishing gradient. Voilà pourquoi ReLU est partout.",
+            "En Python, même réseau, deux activations. Sans activation : quatre-vingt-huit virgule cinq pour cent. "
+            "Avec ReLU : quatre-vingt-dix-neuf pour cent.",
+            "À retenir : sans activation, pas de courbe. Demain : comment une IA voit une image. Abonne-toi !",
+        ],
+    },
+    "cnn": {
+        "voice": "fr-FR-HenriNeural",
+        "rate": "+12%",
+        "segments": [
+            "Pour une IA, une image… c'est juste un tableau de nombres. Alors comment reconnaît-elle un chiffre ? "
+            "Aujourd'hui, on apprend les réseaux de convolution !",
+            "Voici un zéro écrit à la main : huit pixels sur huit. "
+            "Chaque case est un nombre, de zéro pour le fond, à seize pour l'encre.",
+            "Un filtre, c'est une petite grille de trois sur trois. "
+            "Celui-ci a des moins un à gauche, et des plus un à droite.",
+            "On le pose sur l'image. On multiplie case par case, puis on additionne : ça donne un seul nombre. Ici : quarante !",
+            "Puis on fait glisser le filtre sur toute l'image. On obtient une nouvelle carte, "
+            "qui s'allume là où l'encre commence. Ce filtre détecte les bords verticaux.",
+            "Un vrai CNN apprend tout seul des dizaines de filtres : bords, coins, courbes. "
+            "Les couches suivantes les combinent pour reconnaître le chiffre.",
+            "En Python : correlate deux D, de scipy, applique le filtre. "
+            "L'image de huit sur huit devient une carte de six sur six, avec un maximum de quarante.",
+            "À retenir : un filtre glisse, multiplie, additionne. Demain : le secret de ChatGPT, l'attention. Abonne-toi !",
+        ],
+    },
+    "attention": {
+        "voice": "fr-FR-HenriNeural",
+        "rate": "+12%",
+        "segments": [
+            "Le secret de ChatGPT tient en un mot : l'attention. Aujourd'hui, on apprend le cœur des Transformers !",
+            "Prends cette phrase : le chat boit son lait car il a soif. À qui renvoie « il » ? "
+            "Pour toi, c'est évident. Pour une IA, il faut regarder les autres mots.",
+            "Chaque mot devient un vecteur. Le mot « il » pose une question : c'est la query. "
+            "Chaque mot porte une étiquette : c'est la key.",
+            "On compare la question à chaque étiquette avec un produit scalaire, divisé par racine de d. "
+            "Plus ils se ressemblent, plus le score est grand.",
+            "Puis la softmax transforme les scores en pourcentages. "
+            "Résultat : soixante-huit pour cent de l'attention de « il » va sur « chat » !",
+            "Enfin, « il » récupère l'information des mots qu'il regarde, pondérée par ces pourcentages : ce sont les values. "
+            "Et chaque mot fait pareil, en parallèle.",
+            "En Python, avec NumPy : K fois q, divisé par racine de deux, puis la softmax. "
+            "Le mot le plus regardé : chat, à zéro virgule soixante-huit.",
+            "À retenir : query, key, value, et une softmax. C'est le cœur de tous les Transformers. "
+            "Quel sujet tu veux ensuite ? Dis-le en commentaire, et abonne-toi !",
+        ],
+    },
     # ---- Series "ML en 1 minute" (one video per day, each standalone) --------
     # Segments: 1 hook, 2 example data, 3 idea, 4 decision, 5 sklearn fit,
     # 6 predict + real output, 7 takeaway + teaser for the next episode.

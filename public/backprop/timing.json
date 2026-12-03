@@ -1,0 +1,1050 @@
+{
+  "fps": 60,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+12%",
+  "gapFrames": 6,
+  "totalDurationInFrames": 4303,
+  "totalDurationSeconds": 71.717,
+  "segments": [
+    {
+      "id": 1,
+      "text": "Ton réseau de neurones se trompe. Mais comment sait-il quel poids corriger, et de combien ? Aujourd'hui, on apprend la rétropropagation !",
+      "audioFile": "backprop/audio/segment_01.mp3",
+      "startFrame": 0,
+      "durationInFrames": 467,
+      "durationSeconds": 7.776,
+      "words": [
+        {
+          "text": "Ton",
+          "startFrame": 5,
+          "endFrame": 15
+        },
+        {
+          "text": "réseau",
+          "startFrame": 15,
+          "endFrame": 30
+        },
+        {
+          "text": "de",
+          "startFrame": 30,
+          "endFrame": 36
+        },
+        {
+          "text": "neurones",
+          "startFrame": 36,
+          "endFrame": 54
+        },
+        {
+          "text": "se",
+          "startFrame": 54,
+          "endFrame": 62
+        },
+        {
+          "text": "trompe",
+          "startFrame": 61,
+          "endFrame": 87
+        },
+        {
+          "text": "Mais",
+          "startFrame": 132,
+          "endFrame": 143
+        },
+        {
+          "text": "comment",
+          "startFrame": 143,
+          "endFrame": 158
+        },
+        {
+          "text": "sait-il",
+          "startFrame": 158,
+          "endFrame": 178
+        },
+        {
+          "text": "quel",
+          "startFrame": 178,
+          "endFrame": 189
+        },
+        {
+          "text": "poids",
+          "startFrame": 188,
+          "endFrame": 199
+        },
+        {
+          "text": "corriger",
+          "startFrame": 198,
+          "endFrame": 227
+        },
+        {
+          "text": "et",
+          "startFrame": 239,
+          "endFrame": 242
+        },
+        {
+          "text": "de",
+          "startFrame": 242,
+          "endFrame": 248
+        },
+        {
+          "text": "combien",
+          "startFrame": 248,
+          "endFrame": 273
+        },
+        {
+          "text": "Aujourd'hui",
+          "startFrame": 318,
+          "endFrame": 351
+        },
+        {
+          "text": "on",
+          "startFrame": 368,
+          "endFrame": 371
+        },
+        {
+          "text": "apprend",
+          "startFrame": 371,
+          "endFrame": 389
+        },
+        {
+          "text": "la",
+          "startFrame": 389,
+          "endFrame": 394
+        },
+        {
+          "text": "rétropropagation",
+          "startFrame": 393,
+          "endFrame": 450
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Prenons un mini-réseau : une entrée, un neurone caché, une sortie. Deux poids : w un et w deux. On veut que la sortie vaille un.",
+      "audioFile": "backprop/audio/segment_02.mp3",
+      "startFrame": 473,
+      "durationInFrames": 517,
+      "durationSeconds": 8.616,
+      "words": [
+        {
+          "text": "Prenons",
+          "startFrame": 5,
+          "endFrame": 28
+        },
+        {
+          "text": "un",
+          "startFrame": 27,
+          "endFrame": 32
+        },
+        {
+          "text": "mini-réseau",
+          "startFrame": 31,
+          "endFrame": 68
+        },
+        {
+          "text": "une",
+          "startFrame": 78,
+          "endFrame": 86
+        },
+        {
+          "text": "entrée",
+          "startFrame": 86,
+          "endFrame": 107
+        },
+        {
+          "text": "un",
+          "startFrame": 122,
+          "endFrame": 128
+        },
+        {
+          "text": "neurone",
+          "startFrame": 128,
+          "endFrame": 145
+        },
+        {
+          "text": "caché",
+          "startFrame": 144,
+          "endFrame": 170
+        },
+        {
+          "text": "une",
+          "startFrame": 185,
+          "endFrame": 192
+        },
+        {
+          "text": "sortie",
+          "startFrame": 191,
+          "endFrame": 220
+        },
+        {
+          "text": "Deux",
+          "startFrame": 265,
+          "endFrame": 280
+        },
+        {
+          "text": "poids",
+          "startFrame": 279,
+          "endFrame": 296
+        },
+        {
+          "text": "w",
+          "startFrame": 311,
+          "endFrame": 337
+        },
+        {
+          "text": "un",
+          "startFrame": 336,
+          "endFrame": 341
+        },
+        {
+          "text": "et",
+          "startFrame": 341,
+          "endFrame": 346
+        },
+        {
+          "text": "w",
+          "startFrame": 346,
+          "endFrame": 368
+        },
+        {
+          "text": "deux",
+          "startFrame": 368,
+          "endFrame": 384
+        },
+        {
+          "text": "On",
+          "startFrame": 429,
+          "endFrame": 438
+        },
+        {
+          "text": "veut",
+          "startFrame": 437,
+          "endFrame": 447
+        },
+        {
+          "text": "que",
+          "startFrame": 447,
+          "endFrame": 455
+        },
+        {
+          "text": "la",
+          "startFrame": 454,
+          "endFrame": 461
+        },
+        {
+          "text": "sortie",
+          "startFrame": 460,
+          "endFrame": 478
+        },
+        {
+          "text": "vaille",
+          "startFrame": 478,
+          "endFrame": 490
+        },
+        {
+          "text": "un",
+          "startFrame": 490,
+          "endFrame": 499
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "D'abord, la propagation avant : x traverse le réseau. Le neurone caché donne zéro virgule soixante-deux, la sortie zéro virgule vingt-cinq. L'erreur vaut zéro virgule cinquante-six.",
+      "audioFile": "backprop/audio/segment_03.mp3",
+      "startFrame": 996,
+      "durationInFrames": 647,
+      "durationSeconds": 10.776,
+      "words": [
+        {
+          "text": "D'abord",
+          "startFrame": 5,
+          "endFrame": 37
+        },
+        {
+          "text": "la",
+          "startFrame": 54,
+          "endFrame": 62
+        },
+        {
+          "text": "propagation",
+          "startFrame": 61,
+          "endFrame": 97
+        },
+        {
+          "text": "avant",
+          "startFrame": 96,
+          "endFrame": 114
+        },
+        {
+          "text": "x",
+          "startFrame": 127,
+          "endFrame": 137
+        },
+        {
+          "text": "traverse",
+          "startFrame": 137,
+          "endFrame": 162
+        },
+        {
+          "text": "le",
+          "startFrame": 161,
+          "endFrame": 168
+        },
+        {
+          "text": "réseau",
+          "startFrame": 167,
+          "endFrame": 191
+        },
+        {
+          "text": "Le",
+          "startFrame": 236,
+          "endFrame": 246
+        },
+        {
+          "text": "neurone",
+          "startFrame": 246,
+          "endFrame": 264
+        },
+        {
+          "text": "caché",
+          "startFrame": 263,
+          "endFrame": 284
+        },
+        {
+          "text": "donne",
+          "startFrame": 283,
+          "endFrame": 296
+        },
+        {
+          "text": "zéro",
+          "startFrame": 295,
+          "endFrame": 311
+        },
+        {
+          "text": "virgule",
+          "startFrame": 311,
+          "endFrame": 329
+        },
+        {
+          "text": "soixante-deux",
+          "startFrame": 329,
+          "endFrame": 362
+        },
+        {
+          "text": "la",
+          "startFrame": 377,
+          "endFrame": 384
+        },
+        {
+          "text": "sortie",
+          "startFrame": 384,
+          "endFrame": 404
+        },
+        {
+          "text": "zéro",
+          "startFrame": 404,
+          "endFrame": 419
+        },
+        {
+          "text": "virgule",
+          "startFrame": 419,
+          "endFrame": 438
+        },
+        {
+          "text": "vingt-cinq",
+          "startFrame": 437,
+          "endFrame": 473
+        },
+        {
+          "text": "L'erreur",
+          "startFrame": 518,
+          "endFrame": 542
+        },
+        {
+          "text": "vaut",
+          "startFrame": 541,
+          "endFrame": 550
+        },
+        {
+          "text": "zéro",
+          "startFrame": 549,
+          "endFrame": 566
+        },
+        {
+          "text": "virgule",
+          "startFrame": 565,
+          "endFrame": 584
+        },
+        {
+          "text": "cinquante-six",
+          "startFrame": 584,
+          "endFrame": 631
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Maintenant, on remonte l'erreur à l'envers, de la sortie vers l'entrée. À chaque étape, on multiplie les dérivées : c'est la règle de la chaîne.",
+      "audioFile": "backprop/audio/segment_04.mp3",
+      "startFrame": 1649,
+      "durationInFrames": 461,
+      "durationSeconds": 7.68,
+      "words": [
+        {
+          "text": "Maintenant",
+          "startFrame": 5,
+          "endFrame": 38
+        },
+        {
+          "text": "on",
+          "startFrame": 49,
+          "endFrame": 51
+        },
+        {
+          "text": "remonte",
+          "startFrame": 51,
+          "endFrame": 71
+        },
+        {
+          "text": "l'erreur",
+          "startFrame": 71,
+          "endFrame": 89
+        },
+        {
+          "text": "à",
+          "startFrame": 88,
+          "endFrame": 91
+        },
+        {
+          "text": "l'envers",
+          "startFrame": 91,
+          "endFrame": 118
+        },
+        {
+          "text": "de",
+          "startFrame": 128,
+          "endFrame": 134
+        },
+        {
+          "text": "la",
+          "startFrame": 134,
+          "endFrame": 141
+        },
+        {
+          "text": "sortie",
+          "startFrame": 140,
+          "endFrame": 160
+        },
+        {
+          "text": "vers",
+          "startFrame": 160,
+          "endFrame": 170
+        },
+        {
+          "text": "l'entrée",
+          "startFrame": 170,
+          "endFrame": 197
+        },
+        {
+          "text": "À",
+          "startFrame": 242,
+          "endFrame": 252
+        },
+        {
+          "text": "chaque",
+          "startFrame": 251,
+          "endFrame": 266
+        },
+        {
+          "text": "étape",
+          "startFrame": 265,
+          "endFrame": 287
+        },
+        {
+          "text": "on",
+          "startFrame": 302,
+          "endFrame": 306
+        },
+        {
+          "text": "multiplie",
+          "startFrame": 306,
+          "endFrame": 333
+        },
+        {
+          "text": "les",
+          "startFrame": 332,
+          "endFrame": 338
+        },
+        {
+          "text": "dérivées",
+          "startFrame": 338,
+          "endFrame": 365
+        },
+        {
+          "text": "c'est",
+          "startFrame": 380,
+          "endFrame": 388
+        },
+        {
+          "text": "la",
+          "startFrame": 387,
+          "endFrame": 393
+        },
+        {
+          "text": "règle",
+          "startFrame": 393,
+          "endFrame": 408
+        },
+        {
+          "text": "de",
+          "startFrame": 408,
+          "endFrame": 414
+        },
+        {
+          "text": "la",
+          "startFrame": 413,
+          "endFrame": 420
+        },
+        {
+          "text": "chaîne",
+          "startFrame": 419,
+          "endFrame": 446
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Pour w deux, juste avant la sortie, le gradient vaut moins zéro virgule quatre-vingt-treize. Pour w un, plus loin, il faut traverser la sigmoïde : moins zéro virgule quatorze.",
+      "audioFile": "backprop/audio/segment_05.mp3",
+      "startFrame": 2116,
+      "durationInFrames": 591,
+      "durationSeconds": 9.84,
+      "words": [
+        {
+          "text": "Pour",
+          "startFrame": 5,
+          "endFrame": 18
+        },
+        {
+          "text": "w",
+          "startFrame": 17,
+          "endFrame": 41
+        },
+        {
+          "text": "deux",
+          "startFrame": 41,
+          "endFrame": 55
+        },
+        {
+          "text": "juste",
+          "startFrame": 67,
+          "endFrame": 84
+        },
+        {
+          "text": "avant",
+          "startFrame": 84,
+          "endFrame": 93
+        },
+        {
+          "text": "la",
+          "startFrame": 93,
+          "endFrame": 99
+        },
+        {
+          "text": "sortie",
+          "startFrame": 99,
+          "endFrame": 124
+        },
+        {
+          "text": "le",
+          "startFrame": 140,
+          "endFrame": 147
+        },
+        {
+          "text": "gradient",
+          "startFrame": 146,
+          "endFrame": 166
+        },
+        {
+          "text": "vaut",
+          "startFrame": 166,
+          "endFrame": 172
+        },
+        {
+          "text": "moins",
+          "startFrame": 172,
+          "endFrame": 183
+        },
+        {
+          "text": "zéro",
+          "startFrame": 183,
+          "endFrame": 198
+        },
+        {
+          "text": "virgule",
+          "startFrame": 197,
+          "endFrame": 215
+        },
+        {
+          "text": "quatre-vingt-treize",
+          "startFrame": 215,
+          "endFrame": 262
+        },
+        {
+          "text": "Pour",
+          "startFrame": 307,
+          "endFrame": 320
+        },
+        {
+          "text": "w",
+          "startFrame": 320,
+          "endFrame": 347
+        },
+        {
+          "text": "un",
+          "startFrame": 346,
+          "endFrame": 354
+        },
+        {
+          "text": "plus",
+          "startFrame": 368,
+          "endFrame": 378
+        },
+        {
+          "text": "loin",
+          "startFrame": 377,
+          "endFrame": 392
+        },
+        {
+          "text": "il",
+          "startFrame": 407,
+          "endFrame": 414
+        },
+        {
+          "text": "faut",
+          "startFrame": 413,
+          "endFrame": 422
+        },
+        {
+          "text": "traverser",
+          "startFrame": 421,
+          "endFrame": 449
+        },
+        {
+          "text": "la",
+          "startFrame": 449,
+          "endFrame": 455
+        },
+        {
+          "text": "sigmoïde",
+          "startFrame": 455,
+          "endFrame": 487
+        },
+        {
+          "text": "moins",
+          "startFrame": 501,
+          "endFrame": 513
+        },
+        {
+          "text": "zéro",
+          "startFrame": 512,
+          "endFrame": 527
+        },
+        {
+          "text": "virgule",
+          "startFrame": 527,
+          "endFrame": 543
+        },
+        {
+          "text": "quatorze",
+          "startFrame": 543,
+          "endFrame": 578
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Puis on corrige chaque poids, dans le sens opposé à son gradient. Après un seul pas, l'erreur tombe déjà à zéro virgule vingt. Et on recommence.",
+      "audioFile": "backprop/audio/segment_06.mp3",
+      "startFrame": 2713,
+      "durationInFrames": 506,
+      "durationSeconds": 8.424,
+      "words": [
+        {
+          "text": "Puis",
+          "startFrame": 5,
+          "endFrame": 16
+        },
+        {
+          "text": "on",
+          "startFrame": 16,
+          "endFrame": 24
+        },
+        {
+          "text": "corrige",
+          "startFrame": 24,
+          "endFrame": 44
+        },
+        {
+          "text": "chaque",
+          "startFrame": 43,
+          "endFrame": 59
+        },
+        {
+          "text": "poids",
+          "startFrame": 59,
+          "endFrame": 76
+        },
+        {
+          "text": "dans",
+          "startFrame": 90,
+          "endFrame": 97
+        },
+        {
+          "text": "le",
+          "startFrame": 96,
+          "endFrame": 103
+        },
+        {
+          "text": "sens",
+          "startFrame": 103,
+          "endFrame": 117
+        },
+        {
+          "text": "opposé",
+          "startFrame": 117,
+          "endFrame": 138
+        },
+        {
+          "text": "à",
+          "startFrame": 138,
+          "endFrame": 143
+        },
+        {
+          "text": "son",
+          "startFrame": 142,
+          "endFrame": 151
+        },
+        {
+          "text": "gradient",
+          "startFrame": 150,
+          "endFrame": 177
+        },
+        {
+          "text": "Après",
+          "startFrame": 222,
+          "endFrame": 240
+        },
+        {
+          "text": "un",
+          "startFrame": 240,
+          "endFrame": 246
+        },
+        {
+          "text": "seul",
+          "startFrame": 246,
+          "endFrame": 258
+        },
+        {
+          "text": "pas",
+          "startFrame": 258,
+          "endFrame": 272
+        },
+        {
+          "text": "l'erreur",
+          "startFrame": 288,
+          "endFrame": 307
+        },
+        {
+          "text": "tombe",
+          "startFrame": 306,
+          "endFrame": 319
+        },
+        {
+          "text": "déjà",
+          "startFrame": 318,
+          "endFrame": 337
+        },
+        {
+          "text": "à",
+          "startFrame": 336,
+          "endFrame": 341
+        },
+        {
+          "text": "zéro",
+          "startFrame": 340,
+          "endFrame": 355
+        },
+        {
+          "text": "virgule",
+          "startFrame": 354,
+          "endFrame": 373
+        },
+        {
+          "text": "vingt",
+          "startFrame": 373,
+          "endFrame": 390
+        },
+        {
+          "text": "Et",
+          "startFrame": 435,
+          "endFrame": 443
+        },
+        {
+          "text": "on",
+          "startFrame": 443,
+          "endFrame": 448
+        },
+        {
+          "text": "recommence",
+          "startFrame": 447,
+          "endFrame": 490
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "En Python, cent itérations : l'erreur passe de zéro virgule cinquante-six à zéro. En PyTorch, le calcul des gradients tient en une ligne : loss point backward.",
+      "audioFile": "backprop/audio/segment_07.mp3",
+      "startFrame": 3225,
+      "durationInFrames": 529,
+      "durationSeconds": 8.808,
+      "words": [
+        {
+          "text": "En",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "Python",
+          "startFrame": 14,
+          "endFrame": 37
+        },
+        {
+          "text": "cent",
+          "startFrame": 54,
+          "endFrame": 62
+        },
+        {
+          "text": "itérations",
+          "startFrame": 62,
+          "endFrame": 95
+        },
+        {
+          "text": "l'erreur",
+          "startFrame": 109,
+          "endFrame": 127
+        },
+        {
+          "text": "passe",
+          "startFrame": 127,
+          "endFrame": 140
+        },
+        {
+          "text": "de",
+          "startFrame": 140,
+          "endFrame": 148
+        },
+        {
+          "text": "zéro",
+          "startFrame": 148,
+          "endFrame": 162
+        },
+        {
+          "text": "virgule",
+          "startFrame": 162,
+          "endFrame": 180
+        },
+        {
+          "text": "cinquante-six",
+          "startFrame": 179,
+          "endFrame": 213
+        },
+        {
+          "text": "à",
+          "startFrame": 213,
+          "endFrame": 216
+        },
+        {
+          "text": "zéro",
+          "startFrame": 216,
+          "endFrame": 239
+        },
+        {
+          "text": "En",
+          "startFrame": 285,
+          "endFrame": 294
+        },
+        {
+          "text": "PyTorch",
+          "startFrame": 294,
+          "endFrame": 327
+        },
+        {
+          "text": "le",
+          "startFrame": 341,
+          "endFrame": 347
+        },
+        {
+          "text": "calcul",
+          "startFrame": 347,
+          "endFrame": 371
+        },
+        {
+          "text": "des",
+          "startFrame": 370,
+          "endFrame": 378
+        },
+        {
+          "text": "gradients",
+          "startFrame": 377,
+          "endFrame": 398
+        },
+        {
+          "text": "tient",
+          "startFrame": 398,
+          "endFrame": 412
+        },
+        {
+          "text": "en",
+          "startFrame": 412,
+          "endFrame": 416
+        },
+        {
+          "text": "une",
+          "startFrame": 416,
+          "endFrame": 426
+        },
+        {
+          "text": "ligne",
+          "startFrame": 426,
+          "endFrame": 444
+        },
+        {
+          "text": "loss",
+          "startFrame": 457,
+          "endFrame": 470
+        },
+        {
+          "text": "point",
+          "startFrame": 470,
+          "endFrame": 480
+        },
+        {
+          "text": "backward",
+          "startFrame": 480,
+          "endFrame": 513
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "À retenir : la propagation avant prédit, la rétropropagation corrige. Demain : pourquoi cent couches sans activation ne servent à rien. Abonne-toi !",
+      "audioFile": "backprop/audio/segment_08.mp3",
+      "startFrame": 3760,
+      "durationInFrames": 543,
+      "durationSeconds": 9.048,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 13
+        },
+        {
+          "text": "retenir",
+          "startFrame": 13,
+          "endFrame": 43
+        },
+        {
+          "text": "la",
+          "startFrame": 59,
+          "endFrame": 68
+        },
+        {
+          "text": "propagation",
+          "startFrame": 67,
+          "endFrame": 101
+        },
+        {
+          "text": "avant",
+          "startFrame": 100,
+          "endFrame": 112
+        },
+        {
+          "text": "prédit",
+          "startFrame": 112,
+          "endFrame": 133
+        },
+        {
+          "text": "la",
+          "startFrame": 148,
+          "endFrame": 155
+        },
+        {
+          "text": "rétropropagation",
+          "startFrame": 155,
+          "endFrame": 204
+        },
+        {
+          "text": "corrige",
+          "startFrame": 203,
+          "endFrame": 233
+        },
+        {
+          "text": "Demain",
+          "startFrame": 277,
+          "endFrame": 305
+        },
+        {
+          "text": "pourquoi",
+          "startFrame": 319,
+          "endFrame": 339
+        },
+        {
+          "text": "cent",
+          "startFrame": 338,
+          "endFrame": 347
+        },
+        {
+          "text": "couches",
+          "startFrame": 347,
+          "endFrame": 361
+        },
+        {
+          "text": "sans",
+          "startFrame": 361,
+          "endFrame": 369
+        },
+        {
+          "text": "activation",
+          "startFrame": 369,
+          "endFrame": 400
+        },
+        {
+          "text": "ne",
+          "startFrame": 400,
+          "endFrame": 408
+        },
+        {
+          "text": "servent",
+          "startFrame": 407,
+          "endFrame": 423
+        },
+        {
+          "text": "à",
+          "startFrame": 423,
+          "endFrame": 426
+        },
+        {
+          "text": "rien",
+          "startFrame": 426,
+          "endFrame": 443
+        },
+        {
+          "text": "Abonne-toi",
+          "startFrame": 488,
+          "endFrame": 527
+        }
+      ]
+    }
+  ]
+}

@@ -18,6 +18,10 @@ Format : 1080x1920, 60 fps, H.264, `yuv420p` (BT.709), CRF 18, audio 320k — vo
 | `W2Overfitting` | Semaine, jour 2 : l'overfitting (degrés 1 / 3 / 9, erreur train vs test) (~53 s) | français | `src/videos/overfitting/` |
 | `W3Kmeans` | Semaine, jour 3 : le K-means (clients, assigner / déplacer jusqu'à convergence) (~51 s) | français | `src/videos/kmeans/` |
 | `W4Neuron` | Semaine, jour 4 : le neurone artificiel (poids, biais, sigmoïde, réseau) (~63 s) | français | `src/videos/neuron/` |
+| `NN1Backprop` | Réseaux de neurones, jour 1 : la rétropropagation (mini-réseau, règle de la chaîne, gradients réels) (~72 s) | français | `src/videos/backprop/` |
+| `NN2Activations` | Jour 2 : les fonctions d'activation (droite ∘ droite, lunes sans / avec ReLU, vanishing gradient) (~64 s) | français | `src/videos/activations/` |
+| `NN3Cnn` | Jour 3 : la convolution (image 8×8 de sklearn, filtre de bords, carte 6×6) (~64 s) | français | `src/videos/cnn/` |
+| `NN4Attention` | Jour 4 : l'attention (query / key / softmax / values sur une phrase) (~68 s) | français | `src/videos/attention/` |
 
 ```bash
 npm install                      # dépendances Remotion
@@ -29,6 +33,7 @@ npm run build:series             # les 3 épisodes « ML en 1 minute » -> out/e
 npm run build:entropie           # vidéo longue sur l'entropie -> out/entropie-explication.mp4
 npm run build:svm                # vidéo longue sur le SVM -> out/svm-explication.mp4
 npm run build:semaine            # les 4 Reels de la semaine -> out/semaine-1-… à semaine-4-…
+npm run build:reseaux            # les 4 vidéos réseaux de neurones -> out/reseaux-1-… à reseaux-4-…
 npm run build                    # toutes les vidéos
 ```
 

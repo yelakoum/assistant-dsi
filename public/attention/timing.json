@@ -1,0 +1,1010 @@
+{
+  "fps": 60,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+12%",
+  "gapFrames": 6,
+  "totalDurationInFrames": 4058,
+  "totalDurationSeconds": 67.633,
+  "segments": [
+    {
+      "id": 1,
+      "text": "Le secret de ChatGPT tient en un mot : l'attention. Aujourd'hui, on apprend le cœur des Transformers !",
+      "audioFile": "attention/audio/segment_01.mp3",
+      "startFrame": 0,
+      "durationInFrames": 365,
+      "durationSeconds": 6.072,
+      "words": [
+        {
+          "text": "Le",
+          "startFrame": 5,
+          "endFrame": 18
+        },
+        {
+          "text": "secret",
+          "startFrame": 18,
+          "endFrame": 38
+        },
+        {
+          "text": "de",
+          "startFrame": 37,
+          "endFrame": 45
+        },
+        {
+          "text": "ChatGPT",
+          "startFrame": 45,
+          "endFrame": 78
+        },
+        {
+          "text": "tient",
+          "startFrame": 78,
+          "endFrame": 93
+        },
+        {
+          "text": "en",
+          "startFrame": 93,
+          "endFrame": 97
+        },
+        {
+          "text": "un",
+          "startFrame": 96,
+          "endFrame": 105
+        },
+        {
+          "text": "mot",
+          "startFrame": 105,
+          "endFrame": 119
+        },
+        {
+          "text": "l'attention",
+          "startFrame": 132,
+          "endFrame": 165
+        },
+        {
+          "text": "Aujourd'hui",
+          "startFrame": 210,
+          "endFrame": 242
+        },
+        {
+          "text": "on",
+          "startFrame": 259,
+          "endFrame": 263
+        },
+        {
+          "text": "apprend",
+          "startFrame": 263,
+          "endFrame": 280
+        },
+        {
+          "text": "le",
+          "startFrame": 280,
+          "endFrame": 287
+        },
+        {
+          "text": "cœur",
+          "startFrame": 287,
+          "endFrame": 300
+        },
+        {
+          "text": "des",
+          "startFrame": 300,
+          "endFrame": 305
+        },
+        {
+          "text": "Transformers",
+          "startFrame": 305,
+          "endFrame": 352
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Prends cette phrase : le chat boit son lait car il a soif. À qui renvoie « il » ? Pour toi, c'est évident. Pour une IA, il faut regarder les autres mots.",
+      "audioFile": "attention/audio/segment_02.mp3",
+      "startFrame": 371,
+      "durationInFrames": 582,
+      "durationSeconds": 9.696,
+      "words": [
+        {
+          "text": "Prends",
+          "startFrame": 5,
+          "endFrame": 18
+        },
+        {
+          "text": "cette",
+          "startFrame": 18,
+          "endFrame": 30
+        },
+        {
+          "text": "phrase",
+          "startFrame": 29,
+          "endFrame": 52
+        },
+        {
+          "text": "le",
+          "startFrame": 64,
+          "endFrame": 74
+        },
+        {
+          "text": "chat",
+          "startFrame": 73,
+          "endFrame": 83
+        },
+        {
+          "text": "boit",
+          "startFrame": 82,
+          "endFrame": 95
+        },
+        {
+          "text": "son",
+          "startFrame": 94,
+          "endFrame": 103
+        },
+        {
+          "text": "lait",
+          "startFrame": 102,
+          "endFrame": 109
+        },
+        {
+          "text": "car",
+          "startFrame": 109,
+          "endFrame": 124
+        },
+        {
+          "text": "il",
+          "startFrame": 124,
+          "endFrame": 130
+        },
+        {
+          "text": "a",
+          "startFrame": 130,
+          "endFrame": 134
+        },
+        {
+          "text": "soif",
+          "startFrame": 134,
+          "endFrame": 164
+        },
+        {
+          "text": "À",
+          "startFrame": 210,
+          "endFrame": 218
+        },
+        {
+          "text": "qui",
+          "startFrame": 218,
+          "endFrame": 228
+        },
+        {
+          "text": "renvoie",
+          "startFrame": 228,
+          "endFrame": 251
+        },
+        {
+          "text": "il",
+          "startFrame": 260,
+          "endFrame": 276
+        },
+        {
+          "text": "Pour",
+          "startFrame": 321,
+          "endFrame": 333
+        },
+        {
+          "text": "toi",
+          "startFrame": 333,
+          "endFrame": 349
+        },
+        {
+          "text": "c'est",
+          "startFrame": 362,
+          "endFrame": 369
+        },
+        {
+          "text": "évident",
+          "startFrame": 369,
+          "endFrame": 398
+        },
+        {
+          "text": "Pour",
+          "startFrame": 444,
+          "endFrame": 457
+        },
+        {
+          "text": "une",
+          "startFrame": 456,
+          "endFrame": 463
+        },
+        {
+          "text": "IA",
+          "startFrame": 462,
+          "endFrame": 476
+        },
+        {
+          "text": "il",
+          "startFrame": 490,
+          "endFrame": 497
+        },
+        {
+          "text": "faut",
+          "startFrame": 496,
+          "endFrame": 505
+        },
+        {
+          "text": "regarder",
+          "startFrame": 504,
+          "endFrame": 529
+        },
+        {
+          "text": "les",
+          "startFrame": 529,
+          "endFrame": 535
+        },
+        {
+          "text": "autres",
+          "startFrame": 535,
+          "endFrame": 552
+        },
+        {
+          "text": "mots",
+          "startFrame": 551,
+          "endFrame": 567
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Chaque mot devient un vecteur. Le mot « il » pose une question : c'est la query. Chaque mot porte une étiquette : c'est la key.",
+      "audioFile": "attention/audio/segment_03.mp3",
+      "startFrame": 959,
+      "durationInFrames": 456,
+      "durationSeconds": 7.584,
+      "words": [
+        {
+          "text": "Chaque",
+          "startFrame": 5,
+          "endFrame": 23
+        },
+        {
+          "text": "mot",
+          "startFrame": 23,
+          "endFrame": 31
+        },
+        {
+          "text": "devient",
+          "startFrame": 31,
+          "endFrame": 50
+        },
+        {
+          "text": "un",
+          "startFrame": 50,
+          "endFrame": 54
+        },
+        {
+          "text": "vecteur",
+          "startFrame": 53,
+          "endFrame": 87
+        },
+        {
+          "text": "Le",
+          "startFrame": 132,
+          "endFrame": 146
+        },
+        {
+          "text": "mot",
+          "startFrame": 145,
+          "endFrame": 159
+        },
+        {
+          "text": "il",
+          "startFrame": 166,
+          "endFrame": 179
+        },
+        {
+          "text": "pose",
+          "startFrame": 183,
+          "endFrame": 196
+        },
+        {
+          "text": "une",
+          "startFrame": 196,
+          "endFrame": 203
+        },
+        {
+          "text": "question",
+          "startFrame": 202,
+          "endFrame": 230
+        },
+        {
+          "text": "c'est",
+          "startFrame": 241,
+          "endFrame": 249
+        },
+        {
+          "text": "la",
+          "startFrame": 249,
+          "endFrame": 254
+        },
+        {
+          "text": "query",
+          "startFrame": 254,
+          "endFrame": 276
+        },
+        {
+          "text": "Chaque",
+          "startFrame": 322,
+          "endFrame": 340
+        },
+        {
+          "text": "mot",
+          "startFrame": 340,
+          "endFrame": 347
+        },
+        {
+          "text": "porte",
+          "startFrame": 347,
+          "endFrame": 362
+        },
+        {
+          "text": "une",
+          "startFrame": 362,
+          "endFrame": 369
+        },
+        {
+          "text": "étiquette",
+          "startFrame": 368,
+          "endFrame": 397
+        },
+        {
+          "text": "c'est",
+          "startFrame": 408,
+          "endFrame": 418
+        },
+        {
+          "text": "la",
+          "startFrame": 417,
+          "endFrame": 424
+        },
+        {
+          "text": "key",
+          "startFrame": 423,
+          "endFrame": 440
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "On compare la question à chaque étiquette avec un produit scalaire, divisé par racine de d. Plus ils se ressemblent, plus le score est grand.",
+      "audioFile": "attention/audio/segment_04.mp3",
+      "startFrame": 1421,
+      "durationInFrames": 443,
+      "durationSeconds": 7.368,
+      "words": [
+        {
+          "text": "On",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "compare",
+          "startFrame": 14,
+          "endFrame": 34
+        },
+        {
+          "text": "la",
+          "startFrame": 34,
+          "endFrame": 39
+        },
+        {
+          "text": "question",
+          "startFrame": 39,
+          "endFrame": 60
+        },
+        {
+          "text": "à",
+          "startFrame": 60,
+          "endFrame": 65
+        },
+        {
+          "text": "chaque",
+          "startFrame": 65,
+          "endFrame": 79
+        },
+        {
+          "text": "étiquette",
+          "startFrame": 79,
+          "endFrame": 103
+        },
+        {
+          "text": "avec",
+          "startFrame": 102,
+          "endFrame": 115
+        },
+        {
+          "text": "un",
+          "startFrame": 115,
+          "endFrame": 119
+        },
+        {
+          "text": "produit",
+          "startFrame": 119,
+          "endFrame": 137
+        },
+        {
+          "text": "scalaire",
+          "startFrame": 136,
+          "endFrame": 165
+        },
+        {
+          "text": "divisé",
+          "startFrame": 179,
+          "endFrame": 201
+        },
+        {
+          "text": "par",
+          "startFrame": 201,
+          "endFrame": 211
+        },
+        {
+          "text": "racine",
+          "startFrame": 211,
+          "endFrame": 231
+        },
+        {
+          "text": "de",
+          "startFrame": 231,
+          "endFrame": 239
+        },
+        {
+          "text": "d",
+          "startFrame": 239,
+          "endFrame": 253
+        },
+        {
+          "text": "Plus",
+          "startFrame": 298,
+          "endFrame": 311
+        },
+        {
+          "text": "ils",
+          "startFrame": 310,
+          "endFrame": 321
+        },
+        {
+          "text": "se",
+          "startFrame": 321,
+          "endFrame": 328
+        },
+        {
+          "text": "ressemblent",
+          "startFrame": 328,
+          "endFrame": 357
+        },
+        {
+          "text": "plus",
+          "startFrame": 368,
+          "endFrame": 383
+        },
+        {
+          "text": "le",
+          "startFrame": 383,
+          "endFrame": 391
+        },
+        {
+          "text": "score",
+          "startFrame": 391,
+          "endFrame": 406
+        },
+        {
+          "text": "est",
+          "startFrame": 406,
+          "endFrame": 409
+        },
+        {
+          "text": "grand",
+          "startFrame": 409,
+          "endFrame": 426
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Puis la softmax transforme les scores en pourcentages. Résultat : soixante-huit pour cent de l'attention de « il » va sur « chat » !",
+      "audioFile": "attention/audio/segment_05.mp3",
+      "startFrame": 1870,
+      "durationInFrames": 444,
+      "durationSeconds": 7.392,
+      "words": [
+        {
+          "text": "Puis",
+          "startFrame": 5,
+          "endFrame": 16
+        },
+        {
+          "text": "la",
+          "startFrame": 16,
+          "endFrame": 23
+        },
+        {
+          "text": "softmax",
+          "startFrame": 23,
+          "endFrame": 53
+        },
+        {
+          "text": "transforme",
+          "startFrame": 53,
+          "endFrame": 81
+        },
+        {
+          "text": "les",
+          "startFrame": 81,
+          "endFrame": 87
+        },
+        {
+          "text": "scores",
+          "startFrame": 87,
+          "endFrame": 105
+        },
+        {
+          "text": "en",
+          "startFrame": 104,
+          "endFrame": 109
+        },
+        {
+          "text": "pourcentages",
+          "startFrame": 109,
+          "endFrame": 155
+        },
+        {
+          "text": "Résultat",
+          "startFrame": 200,
+          "endFrame": 236
+        },
+        {
+          "text": "soixante-huit",
+          "startFrame": 251,
+          "endFrame": 279
+        },
+        {
+          "text": "pour",
+          "startFrame": 279,
+          "endFrame": 288
+        },
+        {
+          "text": "cent",
+          "startFrame": 288,
+          "endFrame": 296
+        },
+        {
+          "text": "de",
+          "startFrame": 296,
+          "endFrame": 303
+        },
+        {
+          "text": "l'attention",
+          "startFrame": 302,
+          "endFrame": 327
+        },
+        {
+          "text": "de",
+          "startFrame": 327,
+          "endFrame": 336
+        },
+        {
+          "text": "il",
+          "startFrame": 346,
+          "endFrame": 360
+        },
+        {
+          "text": "va",
+          "startFrame": 372,
+          "endFrame": 382
+        },
+        {
+          "text": "sur",
+          "startFrame": 381,
+          "endFrame": 397
+        },
+        {
+          "text": "chat",
+          "startFrame": 408,
+          "endFrame": 427
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Enfin, « il » récupère l'information des mots qu'il regarde, pondérée par ces pourcentages : ce sont les values. Et chaque mot fait pareil, en parallèle.",
+      "audioFile": "attention/audio/segment_06.mp3",
+      "startFrame": 2320,
+      "durationInFrames": 520,
+      "durationSeconds": 8.664,
+      "words": [
+        {
+          "text": "Enfin",
+          "startFrame": 5,
+          "endFrame": 31
+        },
+        {
+          "text": "il",
+          "startFrame": 47,
+          "endFrame": 62
+        },
+        {
+          "text": "récupère",
+          "startFrame": 73,
+          "endFrame": 98
+        },
+        {
+          "text": "l'information",
+          "startFrame": 98,
+          "endFrame": 130
+        },
+        {
+          "text": "des",
+          "startFrame": 130,
+          "endFrame": 136
+        },
+        {
+          "text": "mots",
+          "startFrame": 136,
+          "endFrame": 145
+        },
+        {
+          "text": "qu'il",
+          "startFrame": 144,
+          "endFrame": 156
+        },
+        {
+          "text": "regarde",
+          "startFrame": 156,
+          "endFrame": 185
+        },
+        {
+          "text": "pondérée",
+          "startFrame": 202,
+          "endFrame": 225
+        },
+        {
+          "text": "par",
+          "startFrame": 225,
+          "endFrame": 236
+        },
+        {
+          "text": "ces",
+          "startFrame": 236,
+          "endFrame": 243
+        },
+        {
+          "text": "pourcentages",
+          "startFrame": 243,
+          "endFrame": 284
+        },
+        {
+          "text": "ce",
+          "startFrame": 297,
+          "endFrame": 307
+        },
+        {
+          "text": "sont",
+          "startFrame": 307,
+          "endFrame": 316
+        },
+        {
+          "text": "les",
+          "startFrame": 315,
+          "endFrame": 321
+        },
+        {
+          "text": "values",
+          "startFrame": 321,
+          "endFrame": 341
+        },
+        {
+          "text": "Et",
+          "startFrame": 386,
+          "endFrame": 396
+        },
+        {
+          "text": "chaque",
+          "startFrame": 395,
+          "endFrame": 410
+        },
+        {
+          "text": "mot",
+          "startFrame": 410,
+          "endFrame": 418
+        },
+        {
+          "text": "fait",
+          "startFrame": 418,
+          "endFrame": 426
+        },
+        {
+          "text": "pareil",
+          "startFrame": 426,
+          "endFrame": 450
+        },
+        {
+          "text": "en",
+          "startFrame": 465,
+          "endFrame": 469
+        },
+        {
+          "text": "parallèle",
+          "startFrame": 469,
+          "endFrame": 504
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "En Python, avec NumPy : K fois q, divisé par racine de deux, puis la softmax. Le mot le plus regardé : chat, à zéro virgule soixante-huit.",
+      "audioFile": "attention/audio/segment_07.mp3",
+      "startFrame": 2846,
+      "durationInFrames": 546,
+      "durationSeconds": 9.096,
+      "words": [
+        {
+          "text": "En",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "Python",
+          "startFrame": 14,
+          "endFrame": 38
+        },
+        {
+          "text": "avec",
+          "startFrame": 47,
+          "endFrame": 62
+        },
+        {
+          "text": "NumPy",
+          "startFrame": 61,
+          "endFrame": 86
+        },
+        {
+          "text": "K",
+          "startFrame": 99,
+          "endFrame": 108
+        },
+        {
+          "text": "fois",
+          "startFrame": 108,
+          "endFrame": 120
+        },
+        {
+          "text": "q",
+          "startFrame": 120,
+          "endFrame": 134
+        },
+        {
+          "text": "divisé",
+          "startFrame": 150,
+          "endFrame": 172
+        },
+        {
+          "text": "par",
+          "startFrame": 172,
+          "endFrame": 182
+        },
+        {
+          "text": "racine",
+          "startFrame": 182,
+          "endFrame": 202
+        },
+        {
+          "text": "de",
+          "startFrame": 201,
+          "endFrame": 210
+        },
+        {
+          "text": "deux",
+          "startFrame": 209,
+          "endFrame": 224
+        },
+        {
+          "text": "puis",
+          "startFrame": 236,
+          "endFrame": 244
+        },
+        {
+          "text": "la",
+          "startFrame": 244,
+          "endFrame": 250
+        },
+        {
+          "text": "softmax",
+          "startFrame": 250,
+          "endFrame": 293
+        },
+        {
+          "text": "Le",
+          "startFrame": 338,
+          "endFrame": 350
+        },
+        {
+          "text": "mot",
+          "startFrame": 350,
+          "endFrame": 358
+        },
+        {
+          "text": "le",
+          "startFrame": 358,
+          "endFrame": 365
+        },
+        {
+          "text": "plus",
+          "startFrame": 364,
+          "endFrame": 373
+        },
+        {
+          "text": "regardé",
+          "startFrame": 373,
+          "endFrame": 404
+        },
+        {
+          "text": "chat",
+          "startFrame": 418,
+          "endFrame": 440
+        },
+        {
+          "text": "à",
+          "startFrame": 453,
+          "endFrame": 457
+        },
+        {
+          "text": "zéro",
+          "startFrame": 456,
+          "endFrame": 473
+        },
+        {
+          "text": "virgule",
+          "startFrame": 472,
+          "endFrame": 490
+        },
+        {
+          "text": "soixante-huit",
+          "startFrame": 490,
+          "endFrame": 532
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "À retenir : query, key, value, et une softmax. C'est le cœur de tous les Transformers. Quel sujet tu veux ensuite ? Dis-le en commentaire, et abonne-toi !",
+      "audioFile": "attention/audio/segment_08.mp3",
+      "startFrame": 3398,
+      "durationInFrames": 660,
+      "durationSeconds": 10.992,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "retenir",
+          "startFrame": 13,
+          "endFrame": 47
+        },
+        {
+          "text": "query",
+          "startFrame": 56,
+          "endFrame": 78
+        },
+        {
+          "text": "key",
+          "startFrame": 94,
+          "endFrame": 111
+        },
+        {
+          "text": "value",
+          "startFrame": 126,
+          "endFrame": 144
+        },
+        {
+          "text": "et",
+          "startFrame": 161,
+          "endFrame": 165
+        },
+        {
+          "text": "une",
+          "startFrame": 165,
+          "endFrame": 172
+        },
+        {
+          "text": "softmax",
+          "startFrame": 171,
+          "endFrame": 214
+        },
+        {
+          "text": "C'est",
+          "startFrame": 259,
+          "endFrame": 270
+        },
+        {
+          "text": "le",
+          "startFrame": 270,
+          "endFrame": 276
+        },
+        {
+          "text": "cœur",
+          "startFrame": 276,
+          "endFrame": 289
+        },
+        {
+          "text": "de",
+          "startFrame": 289,
+          "endFrame": 298
+        },
+        {
+          "text": "tous",
+          "startFrame": 298,
+          "endFrame": 308
+        },
+        {
+          "text": "les",
+          "startFrame": 308,
+          "endFrame": 314
+        },
+        {
+          "text": "Transformers",
+          "startFrame": 314,
+          "endFrame": 361
+        },
+        {
+          "text": "Quel",
+          "startFrame": 407,
+          "endFrame": 420
+        },
+        {
+          "text": "sujet",
+          "startFrame": 419,
+          "endFrame": 437
+        },
+        {
+          "text": "tu",
+          "startFrame": 437,
+          "endFrame": 446
+        },
+        {
+          "text": "veux",
+          "startFrame": 445,
+          "endFrame": 453
+        },
+        {
+          "text": "ensuite",
+          "startFrame": 453,
+          "endFrame": 483
+        },
+        {
+          "text": "Dis-le",
+          "startFrame": 529,
+          "endFrame": 550
+        },
+        {
+          "text": "en",
+          "startFrame": 549,
+          "endFrame": 555
+        },
+        {
+          "text": "commentaire",
+          "startFrame": 555,
+          "endFrame": 591
+        },
+        {
+          "text": "et",
+          "startFrame": 606,
+          "endFrame": 611
+        },
+        {
+          "text": "abonne-toi",
+          "startFrame": 611,
+          "endFrame": 643
+        }
+      ]
+    }
+  ]
+}

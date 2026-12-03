@@ -1,0 +1,910 @@
+{
+  "fps": 60,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+12%",
+  "gapFrames": 6,
+  "totalDurationInFrames": 3806,
+  "totalDurationSeconds": 63.433,
+  "segments": [
+    {
+      "id": 1,
+      "text": "Cent couches de neurones… qui ne font pas mieux qu'une simple droite. Aujourd'hui, on apprend les fonctions d'activation !",
+      "audioFile": "activations/audio/segment_01.mp3",
+      "startFrame": 0,
+      "durationInFrames": 375,
+      "durationSeconds": 6.24,
+      "words": [
+        {
+          "text": "Cent",
+          "startFrame": 5,
+          "endFrame": 20
+        },
+        {
+          "text": "couches",
+          "startFrame": 20,
+          "endFrame": 34
+        },
+        {
+          "text": "de",
+          "startFrame": 34,
+          "endFrame": 41
+        },
+        {
+          "text": "neurones",
+          "startFrame": 41,
+          "endFrame": 65
+        },
+        {
+          "text": "qui",
+          "startFrame": 74,
+          "endFrame": 82
+        },
+        {
+          "text": "ne",
+          "startFrame": 82,
+          "endFrame": 89
+        },
+        {
+          "text": "font",
+          "startFrame": 88,
+          "endFrame": 99
+        },
+        {
+          "text": "pas",
+          "startFrame": 98,
+          "endFrame": 109
+        },
+        {
+          "text": "mieux",
+          "startFrame": 108,
+          "endFrame": 120
+        },
+        {
+          "text": "qu'une",
+          "startFrame": 120,
+          "endFrame": 131
+        },
+        {
+          "text": "simple",
+          "startFrame": 131,
+          "endFrame": 147
+        },
+        {
+          "text": "droite",
+          "startFrame": 146,
+          "endFrame": 177
+        },
+        {
+          "text": "Aujourd'hui",
+          "startFrame": 222,
+          "endFrame": 256
+        },
+        {
+          "text": "on",
+          "startFrame": 272,
+          "endFrame": 276
+        },
+        {
+          "text": "apprend",
+          "startFrame": 275,
+          "endFrame": 293
+        },
+        {
+          "text": "les",
+          "startFrame": 293,
+          "endFrame": 299
+        },
+        {
+          "text": "fonctions",
+          "startFrame": 299,
+          "endFrame": 317
+        },
+        {
+          "text": "d'activation",
+          "startFrame": 317,
+          "endFrame": 357
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Sans activation, chaque couche calcule juste w x plus b. Or une droite appliquée à une droite… reste une droite. Empile cent couches : toujours une droite.",
+      "audioFile": "activations/audio/segment_02.mp3",
+      "startFrame": 381,
+      "durationInFrames": 594,
+      "durationSeconds": 9.888,
+      "words": [
+        {
+          "text": "Sans",
+          "startFrame": 5,
+          "endFrame": 19
+        },
+        {
+          "text": "activation",
+          "startFrame": 19,
+          "endFrame": 58
+        },
+        {
+          "text": "chaque",
+          "startFrame": 75,
+          "endFrame": 89
+        },
+        {
+          "text": "couche",
+          "startFrame": 89,
+          "endFrame": 102
+        },
+        {
+          "text": "calcule",
+          "startFrame": 102,
+          "endFrame": 125
+        },
+        {
+          "text": "juste",
+          "startFrame": 125,
+          "endFrame": 145
+        },
+        {
+          "text": "w",
+          "startFrame": 144,
+          "endFrame": 168
+        },
+        {
+          "text": "x",
+          "startFrame": 167,
+          "endFrame": 180
+        },
+        {
+          "text": "plus",
+          "startFrame": 179,
+          "endFrame": 194
+        },
+        {
+          "text": "b",
+          "startFrame": 193,
+          "endFrame": 208
+        },
+        {
+          "text": "Or",
+          "startFrame": 253,
+          "endFrame": 265
+        },
+        {
+          "text": "une",
+          "startFrame": 265,
+          "endFrame": 272
+        },
+        {
+          "text": "droite",
+          "startFrame": 272,
+          "endFrame": 290
+        },
+        {
+          "text": "appliquée",
+          "startFrame": 290,
+          "endFrame": 313
+        },
+        {
+          "text": "à",
+          "startFrame": 313,
+          "endFrame": 317
+        },
+        {
+          "text": "une",
+          "startFrame": 317,
+          "endFrame": 325
+        },
+        {
+          "text": "droite",
+          "startFrame": 325,
+          "endFrame": 349
+        },
+        {
+          "text": "reste",
+          "startFrame": 360,
+          "endFrame": 377
+        },
+        {
+          "text": "une",
+          "startFrame": 377,
+          "endFrame": 384
+        },
+        {
+          "text": "droite",
+          "startFrame": 383,
+          "endFrame": 413
+        },
+        {
+          "text": "Empile",
+          "startFrame": 459,
+          "endFrame": 481
+        },
+        {
+          "text": "cent",
+          "startFrame": 480,
+          "endFrame": 490
+        },
+        {
+          "text": "couches",
+          "startFrame": 490,
+          "endFrame": 512
+        },
+        {
+          "text": "toujours",
+          "startFrame": 525,
+          "endFrame": 543
+        },
+        {
+          "text": "une",
+          "startFrame": 543,
+          "endFrame": 549
+        },
+        {
+          "text": "droite",
+          "startFrame": 549,
+          "endFrame": 578
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Exemple : ces deux lunes. Un réseau sans activation trace une frontière droite… et se trompe sur les bords.",
+      "audioFile": "activations/audio/segment_03.mp3",
+      "startFrame": 981,
+      "durationInFrames": 366,
+      "durationSeconds": 6.096,
+      "words": [
+        {
+          "text": "Exemple",
+          "startFrame": 5,
+          "endFrame": 36
+        },
+        {
+          "text": "ces",
+          "startFrame": 51,
+          "endFrame": 62
+        },
+        {
+          "text": "deux",
+          "startFrame": 61,
+          "endFrame": 70
+        },
+        {
+          "text": "lunes",
+          "startFrame": 69,
+          "endFrame": 91
+        },
+        {
+          "text": "Un",
+          "startFrame": 135,
+          "endFrame": 145
+        },
+        {
+          "text": "réseau",
+          "startFrame": 145,
+          "endFrame": 163
+        },
+        {
+          "text": "sans",
+          "startFrame": 162,
+          "endFrame": 172
+        },
+        {
+          "text": "activation",
+          "startFrame": 172,
+          "endFrame": 205
+        },
+        {
+          "text": "trace",
+          "startFrame": 205,
+          "endFrame": 220
+        },
+        {
+          "text": "une",
+          "startFrame": 220,
+          "endFrame": 227
+        },
+        {
+          "text": "frontière",
+          "startFrame": 227,
+          "endFrame": 251
+        },
+        {
+          "text": "droite",
+          "startFrame": 251,
+          "endFrame": 275
+        },
+        {
+          "text": "et",
+          "startFrame": 286,
+          "endFrame": 290
+        },
+        {
+          "text": "se",
+          "startFrame": 289,
+          "endFrame": 298
+        },
+        {
+          "text": "trompe",
+          "startFrame": 297,
+          "endFrame": 313
+        },
+        {
+          "text": "sur",
+          "startFrame": 313,
+          "endFrame": 321
+        },
+        {
+          "text": "les",
+          "startFrame": 321,
+          "endFrame": 327
+        },
+        {
+          "text": "bords",
+          "startFrame": 326,
+          "endFrame": 351
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Ajoute une activation, comme ReLU : si c'est négatif, on met zéro, sinon on garde la valeur. Ce petit coude permet au réseau de plier l'espace.",
+      "audioFile": "activations/audio/segment_04.mp3",
+      "startFrame": 1353,
+      "durationInFrames": 490,
+      "durationSeconds": 8.16,
+      "words": [
+        {
+          "text": "Ajoute",
+          "startFrame": 5,
+          "endFrame": 26
+        },
+        {
+          "text": "une",
+          "startFrame": 26,
+          "endFrame": 33
+        },
+        {
+          "text": "activation",
+          "startFrame": 33,
+          "endFrame": 68
+        },
+        {
+          "text": "comme",
+          "startFrame": 84,
+          "endFrame": 96
+        },
+        {
+          "text": "ReLU",
+          "startFrame": 96,
+          "endFrame": 113
+        },
+        {
+          "text": "si",
+          "startFrame": 126,
+          "endFrame": 136
+        },
+        {
+          "text": "c'est",
+          "startFrame": 136,
+          "endFrame": 143
+        },
+        {
+          "text": "négatif",
+          "startFrame": 142,
+          "endFrame": 175
+        },
+        {
+          "text": "on",
+          "startFrame": 183,
+          "endFrame": 186
+        },
+        {
+          "text": "met",
+          "startFrame": 186,
+          "endFrame": 194
+        },
+        {
+          "text": "zéro",
+          "startFrame": 193,
+          "endFrame": 211
+        },
+        {
+          "text": "sinon",
+          "startFrame": 225,
+          "endFrame": 241
+        },
+        {
+          "text": "on",
+          "startFrame": 241,
+          "endFrame": 246
+        },
+        {
+          "text": "garde",
+          "startFrame": 246,
+          "endFrame": 261
+        },
+        {
+          "text": "la",
+          "startFrame": 261,
+          "endFrame": 267
+        },
+        {
+          "text": "valeur",
+          "startFrame": 266,
+          "endFrame": 295
+        },
+        {
+          "text": "Ce",
+          "startFrame": 340,
+          "endFrame": 351
+        },
+        {
+          "text": "petit",
+          "startFrame": 351,
+          "endFrame": 365
+        },
+        {
+          "text": "coude",
+          "startFrame": 365,
+          "endFrame": 378
+        },
+        {
+          "text": "permet",
+          "startFrame": 378,
+          "endFrame": 396
+        },
+        {
+          "text": "au",
+          "startFrame": 395,
+          "endFrame": 401
+        },
+        {
+          "text": "réseau",
+          "startFrame": 401,
+          "endFrame": 416
+        },
+        {
+          "text": "de",
+          "startFrame": 416,
+          "endFrame": 423
+        },
+        {
+          "text": "plier",
+          "startFrame": 423,
+          "endFrame": 437
+        },
+        {
+          "text": "l'espace",
+          "startFrame": 437,
+          "endFrame": 474
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Résultat : la frontière se courbe, et épouse les deux lunes.",
+      "audioFile": "activations/audio/segment_05.mp3",
+      "startFrame": 1849,
+      "durationInFrames": 206,
+      "durationSeconds": 3.432,
+      "words": [
+        {
+          "text": "Résultat",
+          "startFrame": 5,
+          "endFrame": 42
+        },
+        {
+          "text": "la",
+          "startFrame": 57,
+          "endFrame": 66
+        },
+        {
+          "text": "frontière",
+          "startFrame": 65,
+          "endFrame": 91
+        },
+        {
+          "text": "se",
+          "startFrame": 91,
+          "endFrame": 99
+        },
+        {
+          "text": "courbe",
+          "startFrame": 99,
+          "endFrame": 120
+        },
+        {
+          "text": "et",
+          "startFrame": 136,
+          "endFrame": 140
+        },
+        {
+          "text": "épouse",
+          "startFrame": 140,
+          "endFrame": 158
+        },
+        {
+          "text": "les",
+          "startFrame": 157,
+          "endFrame": 162
+        },
+        {
+          "text": "deux",
+          "startFrame": 162,
+          "endFrame": 170
+        },
+        {
+          "text": "lunes",
+          "startFrame": 170,
+          "endFrame": 191
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Et la sigmoïde ? Sa pente ne dépasse jamais zéro virgule vingt-cinq. Sur dix couches, ces pentes se multiplient : il reste moins d'un millionième du gradient. C'est le vanishing gradient. Voilà pourquoi ReLU est partout.",
+      "audioFile": "activations/audio/segment_06.mp3",
+      "startFrame": 2061,
+      "durationInFrames": 785,
+      "durationSeconds": 13.08,
+      "words": [
+        {
+          "text": "Et",
+          "startFrame": 5,
+          "endFrame": 13
+        },
+        {
+          "text": "la",
+          "startFrame": 13,
+          "endFrame": 20
+        },
+        {
+          "text": "sigmoïde",
+          "startFrame": 19,
+          "endFrame": 55
+        },
+        {
+          "text": "Sa",
+          "startFrame": 100,
+          "endFrame": 114
+        },
+        {
+          "text": "pente",
+          "startFrame": 113,
+          "endFrame": 128
+        },
+        {
+          "text": "ne",
+          "startFrame": 127,
+          "endFrame": 134
+        },
+        {
+          "text": "dépasse",
+          "startFrame": 133,
+          "endFrame": 155
+        },
+        {
+          "text": "jamais",
+          "startFrame": 155,
+          "endFrame": 173
+        },
+        {
+          "text": "zéro",
+          "startFrame": 172,
+          "endFrame": 187
+        },
+        {
+          "text": "virgule",
+          "startFrame": 187,
+          "endFrame": 205
+        },
+        {
+          "text": "vingt-cinq",
+          "startFrame": 204,
+          "endFrame": 238
+        },
+        {
+          "text": "Sur",
+          "startFrame": 283,
+          "endFrame": 299
+        },
+        {
+          "text": "dix",
+          "startFrame": 299,
+          "endFrame": 307
+        },
+        {
+          "text": "couches",
+          "startFrame": 307,
+          "endFrame": 329
+        },
+        {
+          "text": "ces",
+          "startFrame": 344,
+          "endFrame": 353
+        },
+        {
+          "text": "pentes",
+          "startFrame": 353,
+          "endFrame": 366
+        },
+        {
+          "text": "se",
+          "startFrame": 366,
+          "endFrame": 373
+        },
+        {
+          "text": "multiplient",
+          "startFrame": 373,
+          "endFrame": 408
+        },
+        {
+          "text": "il",
+          "startFrame": 422,
+          "endFrame": 430
+        },
+        {
+          "text": "reste",
+          "startFrame": 429,
+          "endFrame": 445
+        },
+        {
+          "text": "moins",
+          "startFrame": 445,
+          "endFrame": 457
+        },
+        {
+          "text": "d'un",
+          "startFrame": 456,
+          "endFrame": 465
+        },
+        {
+          "text": "millionième",
+          "startFrame": 465,
+          "endFrame": 491
+        },
+        {
+          "text": "du",
+          "startFrame": 490,
+          "endFrame": 497
+        },
+        {
+          "text": "gradient",
+          "startFrame": 497,
+          "endFrame": 522
+        },
+        {
+          "text": "C'est",
+          "startFrame": 568,
+          "endFrame": 581
+        },
+        {
+          "text": "le",
+          "startFrame": 581,
+          "endFrame": 587
+        },
+        {
+          "text": "vanishing",
+          "startFrame": 587,
+          "endFrame": 613
+        },
+        {
+          "text": "gradient",
+          "startFrame": 612,
+          "endFrame": 639
+        },
+        {
+          "text": "Voilà",
+          "startFrame": 685,
+          "endFrame": 704
+        },
+        {
+          "text": "pourquoi",
+          "startFrame": 703,
+          "endFrame": 724
+        },
+        {
+          "text": "ReLU",
+          "startFrame": 723,
+          "endFrame": 740
+        },
+        {
+          "text": "est",
+          "startFrame": 739,
+          "endFrame": 743
+        },
+        {
+          "text": "partout",
+          "startFrame": 743,
+          "endFrame": 769
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "En Python, même réseau, deux activations. Sans activation : quatre-vingt-huit virgule cinq pour cent. Avec ReLU : quatre-vingt-dix-neuf pour cent.",
+      "audioFile": "activations/audio/segment_07.mp3",
+      "startFrame": 2852,
+      "durationInFrames": 526,
+      "durationSeconds": 8.76,
+      "words": [
+        {
+          "text": "En",
+          "startFrame": 5,
+          "endFrame": 15
+        },
+        {
+          "text": "Python",
+          "startFrame": 15,
+          "endFrame": 37
+        },
+        {
+          "text": "même",
+          "startFrame": 49,
+          "endFrame": 61
+        },
+        {
+          "text": "réseau",
+          "startFrame": 61,
+          "endFrame": 83
+        },
+        {
+          "text": "deux",
+          "startFrame": 91,
+          "endFrame": 99
+        },
+        {
+          "text": "activations",
+          "startFrame": 99,
+          "endFrame": 140
+        },
+        {
+          "text": "Sans",
+          "startFrame": 185,
+          "endFrame": 199
+        },
+        {
+          "text": "activation",
+          "startFrame": 198,
+          "endFrame": 240
+        },
+        {
+          "text": "quatre-vingt-huit",
+          "startFrame": 255,
+          "endFrame": 288
+        },
+        {
+          "text": "virgule",
+          "startFrame": 288,
+          "endFrame": 306
+        },
+        {
+          "text": "cinq",
+          "startFrame": 306,
+          "endFrame": 318
+        },
+        {
+          "text": "pour",
+          "startFrame": 318,
+          "endFrame": 329
+        },
+        {
+          "text": "cent",
+          "startFrame": 329,
+          "endFrame": 343
+        },
+        {
+          "text": "Avec",
+          "startFrame": 389,
+          "endFrame": 408
+        },
+        {
+          "text": "ReLU",
+          "startFrame": 407,
+          "endFrame": 426
+        },
+        {
+          "text": "quatre-vingt-dix-neuf",
+          "startFrame": 442,
+          "endFrame": 484
+        },
+        {
+          "text": "pour",
+          "startFrame": 484,
+          "endFrame": 495
+        },
+        {
+          "text": "cent",
+          "startFrame": 494,
+          "endFrame": 508
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "À retenir : sans activation, pas de courbe. Demain : comment une IA voit une image. Abonne-toi !",
+      "audioFile": "activations/audio/segment_08.mp3",
+      "startFrame": 3384,
+      "durationInFrames": 422,
+      "durationSeconds": 7.032,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 13
+        },
+        {
+          "text": "retenir",
+          "startFrame": 13,
+          "endFrame": 46
+        },
+        {
+          "text": "sans",
+          "startFrame": 55,
+          "endFrame": 64
+        },
+        {
+          "text": "activation",
+          "startFrame": 64,
+          "endFrame": 104
+        },
+        {
+          "text": "pas",
+          "startFrame": 121,
+          "endFrame": 129
+        },
+        {
+          "text": "de",
+          "startFrame": 128,
+          "endFrame": 136
+        },
+        {
+          "text": "courbe",
+          "startFrame": 136,
+          "endFrame": 161
+        },
+        {
+          "text": "Demain",
+          "startFrame": 206,
+          "endFrame": 234
+        },
+        {
+          "text": "comment",
+          "startFrame": 247,
+          "endFrame": 263
+        },
+        {
+          "text": "une",
+          "startFrame": 263,
+          "endFrame": 270
+        },
+        {
+          "text": "IA",
+          "startFrame": 270,
+          "endFrame": 278
+        },
+        {
+          "text": "voit",
+          "startFrame": 278,
+          "endFrame": 288
+        },
+        {
+          "text": "une",
+          "startFrame": 287,
+          "endFrame": 296
+        },
+        {
+          "text": "image",
+          "startFrame": 295,
+          "endFrame": 322
+        },
+        {
+          "text": "Abonne-toi",
+          "startFrame": 367,
+          "endFrame": 406
+        }
+      ]
+    }
+  ]
+}

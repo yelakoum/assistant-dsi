@@ -48,7 +48,8 @@ export const CodeRun: React.FC<{
   terminal?: CodeRunTerminal;
   fontSize?: number;
   lineHeight?: number;
-}> = ({ lines, fileName, statusText = "Python 3.12   scikit-learn 1.9", terminal, fontSize = 34, lineHeight = 54 }) => {
+  terminalFontSize?: number;
+}> = ({ lines, fileName, statusText = "Python 3.12   scikit-learn 1.9", terminal, fontSize = 34, lineHeight = 54, terminalFontSize = 30 }) => {
   const frame = useCurrentFrame();
 
   const typed = (l: CodeRunLine) => {
@@ -95,7 +96,7 @@ export const CodeRun: React.FC<{
       <Terminal
         command={terminal.command}
         commandChars={cmdChars}
-        fontSize={30}
+        fontSize={terminalFontSize}
         output={terminal.outputs.map((o) => ({
           text: o.text,
           color: o.color,
