@@ -1,3 +1,5 @@
 edge-tts==7.3.1
 mutagen==1.48.1
 scikit-learn==1.9.1
+librosa==1.1.0
+tiktoken==0.14.0
