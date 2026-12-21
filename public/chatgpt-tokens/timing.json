@@ -1,0 +1,855 @@
+{
+  "fps": 60,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "gapFrames": 6,
+  "totalDurationInFrames": 3318,
+  "totalDurationSeconds": 55.3,
+  "segments": [
+    {
+      "id": 1,
+      "text": "Tu parles à ChatGPT tous les jours… mais il ne lit pas tes mots. Aujourd'hui, on découvre ce qu'il voit vraiment : les tokens.",
+      "audioFile": "chatgpt-tokens/audio/segment_01.mp3",
+      "startFrame": 0,
+      "durationInFrames": 428,
+      "durationSeconds": 7.128,
+      "words": [
+        {
+          "text": "Tu",
+          "startFrame": 5,
+          "endFrame": 16
+        },
+        {
+          "text": "parles",
+          "startFrame": 16,
+          "endFrame": 31
+        },
+        {
+          "text": "à",
+          "startFrame": 31,
+          "endFrame": 36
+        },
+        {
+          "text": "ChatGPT",
+          "startFrame": 35,
+          "endFrame": 73
+        },
+        {
+          "text": "tous",
+          "startFrame": 72,
+          "endFrame": 82
+        },
+        {
+          "text": "les",
+          "startFrame": 82,
+          "endFrame": 89
+        },
+        {
+          "text": "jours",
+          "startFrame": 89,
+          "endFrame": 108
+        },
+        {
+          "text": "mais",
+          "startFrame": 120,
+          "endFrame": 127
+        },
+        {
+          "text": "il",
+          "startFrame": 127,
+          "endFrame": 134
+        },
+        {
+          "text": "ne",
+          "startFrame": 134,
+          "endFrame": 139
+        },
+        {
+          "text": "lit",
+          "startFrame": 139,
+          "endFrame": 146
+        },
+        {
+          "text": "pas",
+          "startFrame": 146,
+          "endFrame": 155
+        },
+        {
+          "text": "tes",
+          "startFrame": 155,
+          "endFrame": 163
+        },
+        {
+          "text": "mots",
+          "startFrame": 163,
+          "endFrame": 180
+        },
+        {
+          "text": "Aujourd'hui",
+          "startFrame": 228,
+          "endFrame": 263
+        },
+        {
+          "text": "on",
+          "startFrame": 275,
+          "endFrame": 280
+        },
+        {
+          "text": "découvre",
+          "startFrame": 279,
+          "endFrame": 307
+        },
+        {
+          "text": "ce",
+          "startFrame": 307,
+          "endFrame": 314
+        },
+        {
+          "text": "qu'il",
+          "startFrame": 314,
+          "endFrame": 325
+        },
+        {
+          "text": "voit",
+          "startFrame": 324,
+          "endFrame": 334
+        },
+        {
+          "text": "vraiment",
+          "startFrame": 334,
+          "endFrame": 360
+        },
+        {
+          "text": "les",
+          "startFrame": 372,
+          "endFrame": 378
+        },
+        {
+          "text": "tokens",
+          "startFrame": 378,
+          "endFrame": 412
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "D'abord, ton texte est découpé en petits morceaux : des tokens. Un mot courant, c'est souvent un seul token. Mais « boit », par exemple, est coupé en deux : « bo » et « it ».",
+      "audioFile": "chatgpt-tokens/audio/segment_02.mp3",
+      "startFrame": 434,
+      "durationInFrames": 700,
+      "durationSeconds": 11.664,
+      "words": [
+        {
+          "text": "D'abord",
+          "startFrame": 5,
+          "endFrame": 41
+        },
+        {
+          "text": "ton",
+          "startFrame": 54,
+          "endFrame": 63
+        },
+        {
+          "text": "texte",
+          "startFrame": 63,
+          "endFrame": 83
+        },
+        {
+          "text": "est",
+          "startFrame": 82,
+          "endFrame": 86
+        },
+        {
+          "text": "découpé",
+          "startFrame": 85,
+          "endFrame": 111
+        },
+        {
+          "text": "en",
+          "startFrame": 111,
+          "endFrame": 118
+        },
+        {
+          "text": "petits",
+          "startFrame": 117,
+          "endFrame": 133
+        },
+        {
+          "text": "morceaux",
+          "startFrame": 132,
+          "endFrame": 160
+        },
+        {
+          "text": "des",
+          "startFrame": 172,
+          "endFrame": 179
+        },
+        {
+          "text": "tokens",
+          "startFrame": 179,
+          "endFrame": 213
+        },
+        {
+          "text": "Un",
+          "startFrame": 262,
+          "endFrame": 271
+        },
+        {
+          "text": "mot",
+          "startFrame": 271,
+          "endFrame": 280
+        },
+        {
+          "text": "courant",
+          "startFrame": 279,
+          "endFrame": 304
+        },
+        {
+          "text": "c'est",
+          "startFrame": 319,
+          "endFrame": 327
+        },
+        {
+          "text": "souvent",
+          "startFrame": 327,
+          "endFrame": 345
+        },
+        {
+          "text": "un",
+          "startFrame": 345,
+          "endFrame": 349
+        },
+        {
+          "text": "seul",
+          "startFrame": 349,
+          "endFrame": 360
+        },
+        {
+          "text": "token",
+          "startFrame": 360,
+          "endFrame": 394
+        },
+        {
+          "text": "Mais",
+          "startFrame": 443,
+          "endFrame": 460
+        },
+        {
+          "text": "boit",
+          "startFrame": 472,
+          "endFrame": 488
+        },
+        {
+          "text": "par",
+          "startFrame": 505,
+          "endFrame": 517
+        },
+        {
+          "text": "exemple",
+          "startFrame": 517,
+          "endFrame": 545
+        },
+        {
+          "text": "est",
+          "startFrame": 557,
+          "endFrame": 562
+        },
+        {
+          "text": "coupé",
+          "startFrame": 562,
+          "endFrame": 582
+        },
+        {
+          "text": "en",
+          "startFrame": 582,
+          "endFrame": 588
+        },
+        {
+          "text": "deux",
+          "startFrame": 588,
+          "endFrame": 603
+        },
+        {
+          "text": "bo",
+          "startFrame": 615,
+          "endFrame": 631
+        },
+        {
+          "text": "et",
+          "startFrame": 642,
+          "endFrame": 650
+        },
+        {
+          "text": "it",
+          "startFrame": 663,
+          "endFrame": 685
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Ensuite, chaque token devient un numéro. Pour l'IA, ta phrase n'est qu'une liste de nombres.",
+      "audioFile": "chatgpt-tokens/audio/segment_03.mp3",
+      "startFrame": 1140,
+      "durationInFrames": 346,
+      "durationSeconds": 5.76,
+      "words": [
+        {
+          "text": "Ensuite",
+          "startFrame": 5,
+          "endFrame": 33
+        },
+        {
+          "text": "chaque",
+          "startFrame": 49,
+          "endFrame": 63
+        },
+        {
+          "text": "token",
+          "startFrame": 63,
+          "endFrame": 86
+        },
+        {
+          "text": "devient",
+          "startFrame": 85,
+          "endFrame": 107
+        },
+        {
+          "text": "un",
+          "startFrame": 107,
+          "endFrame": 111
+        },
+        {
+          "text": "numéro",
+          "startFrame": 110,
+          "endFrame": 138
+        },
+        {
+          "text": "Pour",
+          "startFrame": 186,
+          "endFrame": 198
+        },
+        {
+          "text": "l'IA",
+          "startFrame": 198,
+          "endFrame": 218
+        },
+        {
+          "text": "ta",
+          "startFrame": 235,
+          "endFrame": 244
+        },
+        {
+          "text": "phrase",
+          "startFrame": 244,
+          "endFrame": 261
+        },
+        {
+          "text": "n'est",
+          "startFrame": 261,
+          "endFrame": 269
+        },
+        {
+          "text": "qu'une",
+          "startFrame": 269,
+          "endFrame": 280
+        },
+        {
+          "text": "liste",
+          "startFrame": 280,
+          "endFrame": 298
+        },
+        {
+          "text": "de",
+          "startFrame": 298,
+          "endFrame": 305
+        },
+        {
+          "text": "nombres",
+          "startFrame": 305,
+          "endFrame": 331
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "C'est pour ça qu'il galère parfois à compter les lettres d'un mot : il ne voit pas les lettres, il voit des morceaux. « Fraise », pour lui, c'est « f » et « raise ».",
+      "audioFile": "chatgpt-tokens/audio/segment_04.mp3",
+      "startFrame": 1492,
+      "durationInFrames": 545,
+      "durationSeconds": 9.072,
+      "words": [
+        {
+          "text": "C'est",
+          "startFrame": 5,
+          "endFrame": 18
+        },
+        {
+          "text": "pour",
+          "startFrame": 18,
+          "endFrame": 31
+        },
+        {
+          "text": "ça",
+          "startFrame": 30,
+          "endFrame": 39
+        },
+        {
+          "text": "qu'il",
+          "startFrame": 39,
+          "endFrame": 51
+        },
+        {
+          "text": "galère",
+          "startFrame": 50,
+          "endFrame": 70
+        },
+        {
+          "text": "parfois",
+          "startFrame": 70,
+          "endFrame": 93
+        },
+        {
+          "text": "à",
+          "startFrame": 93,
+          "endFrame": 97
+        },
+        {
+          "text": "compter",
+          "startFrame": 97,
+          "endFrame": 115
+        },
+        {
+          "text": "les",
+          "startFrame": 115,
+          "endFrame": 121
+        },
+        {
+          "text": "lettres",
+          "startFrame": 121,
+          "endFrame": 138
+        },
+        {
+          "text": "d'un",
+          "startFrame": 138,
+          "endFrame": 147
+        },
+        {
+          "text": "mot",
+          "startFrame": 147,
+          "endFrame": 161
+        },
+        {
+          "text": "il",
+          "startFrame": 177,
+          "endFrame": 182
+        },
+        {
+          "text": "ne",
+          "startFrame": 182,
+          "endFrame": 188
+        },
+        {
+          "text": "voit",
+          "startFrame": 188,
+          "endFrame": 198
+        },
+        {
+          "text": "pas",
+          "startFrame": 198,
+          "endFrame": 207
+        },
+        {
+          "text": "les",
+          "startFrame": 207,
+          "endFrame": 213
+        },
+        {
+          "text": "lettres",
+          "startFrame": 213,
+          "endFrame": 231
+        },
+        {
+          "text": "il",
+          "startFrame": 241,
+          "endFrame": 248
+        },
+        {
+          "text": "voit",
+          "startFrame": 247,
+          "endFrame": 257
+        },
+        {
+          "text": "des",
+          "startFrame": 257,
+          "endFrame": 263
+        },
+        {
+          "text": "morceaux",
+          "startFrame": 262,
+          "endFrame": 292
+        },
+        {
+          "text": "Fraise",
+          "startFrame": 340,
+          "endFrame": 370
+        },
+        {
+          "text": "pour",
+          "startFrame": 385,
+          "endFrame": 397
+        },
+        {
+          "text": "lui",
+          "startFrame": 397,
+          "endFrame": 411
+        },
+        {
+          "text": "c'est",
+          "startFrame": 427,
+          "endFrame": 443
+        },
+        {
+          "text": "f",
+          "startFrame": 450,
+          "endFrame": 472
+        },
+        {
+          "text": "et",
+          "startFrame": 480,
+          "endFrame": 490
+        },
+        {
+          "text": "raise",
+          "startFrame": 502,
+          "endFrame": 530
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Et c'est aussi pour ça que tout se compte en tokens, pas en mots : la longueur de la conversation, le prix, les limites.",
+      "audioFile": "chatgpt-tokens/audio/segment_05.mp3",
+      "startFrame": 2043,
+      "durationInFrames": 391,
+      "durationSeconds": 6.504,
+      "words": [
+        {
+          "text": "Et",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "c'est",
+          "startFrame": 14,
+          "endFrame": 22
+        },
+        {
+          "text": "aussi",
+          "startFrame": 22,
+          "endFrame": 41
+        },
+        {
+          "text": "pour",
+          "startFrame": 40,
+          "endFrame": 51
+        },
+        {
+          "text": "ça",
+          "startFrame": 51,
+          "endFrame": 59
+        },
+        {
+          "text": "que",
+          "startFrame": 59,
+          "endFrame": 69
+        },
+        {
+          "text": "tout",
+          "startFrame": 69,
+          "endFrame": 80
+        },
+        {
+          "text": "se",
+          "startFrame": 80,
+          "endFrame": 88
+        },
+        {
+          "text": "compte",
+          "startFrame": 87,
+          "endFrame": 102
+        },
+        {
+          "text": "en",
+          "startFrame": 102,
+          "endFrame": 106
+        },
+        {
+          "text": "tokens",
+          "startFrame": 106,
+          "endFrame": 135
+        },
+        {
+          "text": "pas",
+          "startFrame": 153,
+          "endFrame": 161
+        },
+        {
+          "text": "en",
+          "startFrame": 160,
+          "endFrame": 170
+        },
+        {
+          "text": "mots",
+          "startFrame": 170,
+          "endFrame": 184
+        },
+        {
+          "text": "la",
+          "startFrame": 200,
+          "endFrame": 207
+        },
+        {
+          "text": "longueur",
+          "startFrame": 207,
+          "endFrame": 228
+        },
+        {
+          "text": "de",
+          "startFrame": 228,
+          "endFrame": 233
+        },
+        {
+          "text": "la",
+          "startFrame": 233,
+          "endFrame": 238
+        },
+        {
+          "text": "conversation",
+          "startFrame": 238,
+          "endFrame": 282
+        },
+        {
+          "text": "le",
+          "startFrame": 295,
+          "endFrame": 304
+        },
+        {
+          "text": "prix",
+          "startFrame": 304,
+          "endFrame": 321
+        },
+        {
+          "text": "les",
+          "startFrame": 337,
+          "endFrame": 343
+        },
+        {
+          "text": "limites",
+          "startFrame": 342,
+          "endFrame": 375
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "En Python, la librairie tiktoken montre le vrai découpage de GPT-4o : sept tokens, et sept numéros.",
+      "audioFile": "chatgpt-tokens/audio/segment_06.mp3",
+      "startFrame": 2440,
+      "durationInFrames": 379,
+      "durationSeconds": 6.312,
+      "words": [
+        {
+          "text": "En",
+          "startFrame": 5,
+          "endFrame": 15
+        },
+        {
+          "text": "Python",
+          "startFrame": 15,
+          "endFrame": 40
+        },
+        {
+          "text": "la",
+          "startFrame": 58,
+          "endFrame": 66
+        },
+        {
+          "text": "librairie",
+          "startFrame": 65,
+          "endFrame": 90
+        },
+        {
+          "text": "tiktoken",
+          "startFrame": 90,
+          "endFrame": 123
+        },
+        {
+          "text": "montre",
+          "startFrame": 122,
+          "endFrame": 139
+        },
+        {
+          "text": "le",
+          "startFrame": 139,
+          "endFrame": 144
+        },
+        {
+          "text": "vrai",
+          "startFrame": 144,
+          "endFrame": 155
+        },
+        {
+          "text": "découpage",
+          "startFrame": 155,
+          "endFrame": 183
+        },
+        {
+          "text": "de",
+          "startFrame": 183,
+          "endFrame": 191
+        },
+        {
+          "text": "GPT-4o",
+          "startFrame": 191,
+          "endFrame": 249
+        },
+        {
+          "text": "sept",
+          "startFrame": 264,
+          "endFrame": 277
+        },
+        {
+          "text": "tokens",
+          "startFrame": 277,
+          "endFrame": 305
+        },
+        {
+          "text": "et",
+          "startFrame": 319,
+          "endFrame": 323
+        },
+        {
+          "text": "sept",
+          "startFrame": 323,
+          "endFrame": 336
+        },
+        {
+          "text": "numéros",
+          "startFrame": 335,
+          "endFrame": 366
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "À retenir : ChatGPT ne lit pas des mots, il lit des tokens. Demain : comment il choisit le mot suivant. Abonne-toi !",
+      "audioFile": "chatgpt-tokens/audio/segment_07.mp3",
+      "startFrame": 2825,
+      "durationInFrames": 493,
+      "durationSeconds": 8.208,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 13
+        },
+        {
+          "text": "retenir",
+          "startFrame": 13,
+          "endFrame": 47
+        },
+        {
+          "text": "ChatGPT",
+          "startFrame": 62,
+          "endFrame": 98
+        },
+        {
+          "text": "ne",
+          "startFrame": 97,
+          "endFrame": 104
+        },
+        {
+          "text": "lit",
+          "startFrame": 104,
+          "endFrame": 112
+        },
+        {
+          "text": "pas",
+          "startFrame": 112,
+          "endFrame": 121
+        },
+        {
+          "text": "des",
+          "startFrame": 121,
+          "endFrame": 129
+        },
+        {
+          "text": "mots",
+          "startFrame": 129,
+          "endFrame": 143
+        },
+        {
+          "text": "il",
+          "startFrame": 158,
+          "endFrame": 166
+        },
+        {
+          "text": "lit",
+          "startFrame": 165,
+          "endFrame": 172
+        },
+        {
+          "text": "des",
+          "startFrame": 172,
+          "endFrame": 179
+        },
+        {
+          "text": "tokens",
+          "startFrame": 179,
+          "endFrame": 211
+        },
+        {
+          "text": "Demain",
+          "startFrame": 260,
+          "endFrame": 289
+        },
+        {
+          "text": "comment",
+          "startFrame": 302,
+          "endFrame": 318
+        },
+        {
+          "text": "il",
+          "startFrame": 318,
+          "endFrame": 325
+        },
+        {
+          "text": "choisit",
+          "startFrame": 324,
+          "endFrame": 347
+        },
+        {
+          "text": "le",
+          "startFrame": 347,
+          "endFrame": 353
+        },
+        {
+          "text": "mot",
+          "startFrame": 352,
+          "endFrame": 361
+        },
+        {
+          "text": "suivant",
+          "startFrame": 361,
+          "endFrame": 387
+        },
+        {
+          "text": "Abonne-toi",
+          "startFrame": 435,
+          "endFrame": 476
+        }
+      ]
+    }
+  ]
+}

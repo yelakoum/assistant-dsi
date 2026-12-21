@@ -1,0 +1,775 @@
+{
+  "fps": 60,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "gapFrames": 6,
+  "totalDurationInFrames": 3522,
+  "totalDurationSeconds": 58.7,
+  "segments": [
+    {
+      "id": 1,
+      "text": "Comment une IA sait que « chat » et « chien » se ressemblent ? Aujourd'hui, on apprend les embeddings.",
+      "audioFile": "chatgpt-embeddings/audio/segment_01.mp3",
+      "startFrame": 0,
+      "durationInFrames": 379,
+      "durationSeconds": 6.312,
+      "words": [
+        {
+          "text": "Comment",
+          "startFrame": 5,
+          "endFrame": 25
+        },
+        {
+          "text": "une",
+          "startFrame": 25,
+          "endFrame": 33
+        },
+        {
+          "text": "IA",
+          "startFrame": 33,
+          "endFrame": 42
+        },
+        {
+          "text": "sait",
+          "startFrame": 42,
+          "endFrame": 51
+        },
+        {
+          "text": "que",
+          "startFrame": 50,
+          "endFrame": 62
+        },
+        {
+          "text": "chat",
+          "startFrame": 75,
+          "endFrame": 93
+        },
+        {
+          "text": "et",
+          "startFrame": 108,
+          "endFrame": 116
+        },
+        {
+          "text": "chien",
+          "startFrame": 127,
+          "endFrame": 146
+        },
+        {
+          "text": "se",
+          "startFrame": 157,
+          "endFrame": 165
+        },
+        {
+          "text": "ressemblent",
+          "startFrame": 165,
+          "endFrame": 196
+        },
+        {
+          "text": "Aujourd'hui",
+          "startFrame": 244,
+          "endFrame": 280
+        },
+        {
+          "text": "on",
+          "startFrame": 297,
+          "endFrame": 300
+        },
+        {
+          "text": "apprend",
+          "startFrame": 300,
+          "endFrame": 318
+        },
+        {
+          "text": "les",
+          "startFrame": 318,
+          "endFrame": 324
+        },
+        {
+          "text": "embeddings",
+          "startFrame": 324,
+          "endFrame": 363
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Chaque token devient un vecteur : une liste de nombres, comme une position sur une carte. ChatGPT en utilise des milliers par mot. Ici, on en garde deux.",
+      "audioFile": "chatgpt-embeddings/audio/segment_02.mp3",
+      "startFrame": 385,
+      "durationInFrames": 611,
+      "durationSeconds": 10.176,
+      "words": [
+        {
+          "text": "Chaque",
+          "startFrame": 5,
+          "endFrame": 24
+        },
+        {
+          "text": "token",
+          "startFrame": 24,
+          "endFrame": 46
+        },
+        {
+          "text": "devient",
+          "startFrame": 46,
+          "endFrame": 66
+        },
+        {
+          "text": "un",
+          "startFrame": 66,
+          "endFrame": 70
+        },
+        {
+          "text": "vecteur",
+          "startFrame": 70,
+          "endFrame": 101
+        },
+        {
+          "text": "une",
+          "startFrame": 116,
+          "endFrame": 123
+        },
+        {
+          "text": "liste",
+          "startFrame": 122,
+          "endFrame": 141
+        },
+        {
+          "text": "de",
+          "startFrame": 140,
+          "endFrame": 148
+        },
+        {
+          "text": "nombres",
+          "startFrame": 147,
+          "endFrame": 170
+        },
+        {
+          "text": "comme",
+          "startFrame": 184,
+          "endFrame": 194
+        },
+        {
+          "text": "une",
+          "startFrame": 194,
+          "endFrame": 202
+        },
+        {
+          "text": "position",
+          "startFrame": 202,
+          "endFrame": 232
+        },
+        {
+          "text": "sur",
+          "startFrame": 232,
+          "endFrame": 243
+        },
+        {
+          "text": "une",
+          "startFrame": 243,
+          "endFrame": 250
+        },
+        {
+          "text": "carte",
+          "startFrame": 250,
+          "endFrame": 279
+        },
+        {
+          "text": "ChatGPT",
+          "startFrame": 327,
+          "endFrame": 370
+        },
+        {
+          "text": "en",
+          "startFrame": 369,
+          "endFrame": 375
+        },
+        {
+          "text": "utilise",
+          "startFrame": 375,
+          "endFrame": 403
+        },
+        {
+          "text": "des",
+          "startFrame": 403,
+          "endFrame": 412
+        },
+        {
+          "text": "milliers",
+          "startFrame": 412,
+          "endFrame": 431
+        },
+        {
+          "text": "par",
+          "startFrame": 431,
+          "endFrame": 443
+        },
+        {
+          "text": "mot",
+          "startFrame": 442,
+          "endFrame": 459
+        },
+        {
+          "text": "Ici",
+          "startFrame": 507,
+          "endFrame": 535
+        },
+        {
+          "text": "on",
+          "startFrame": 552,
+          "endFrame": 556
+        },
+        {
+          "text": "en",
+          "startFrame": 556,
+          "endFrame": 563
+        },
+        {
+          "text": "garde",
+          "startFrame": 563,
+          "endFrame": 580
+        },
+        {
+          "text": "deux",
+          "startFrame": 579,
+          "endFrame": 596
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Sur cette carte, les mots de sens proche se retrouvent proches. Chat et chien, d'un côté. Roi et reine, de l'autre.",
+      "audioFile": "chatgpt-embeddings/audio/segment_03.mp3",
+      "startFrame": 1002,
+      "durationInFrames": 476,
+      "durationSeconds": 7.92,
+      "words": [
+        {
+          "text": "Sur",
+          "startFrame": 5,
+          "endFrame": 21
+        },
+        {
+          "text": "cette",
+          "startFrame": 20,
+          "endFrame": 33
+        },
+        {
+          "text": "carte",
+          "startFrame": 33,
+          "endFrame": 53
+        },
+        {
+          "text": "les",
+          "startFrame": 68,
+          "endFrame": 78
+        },
+        {
+          "text": "mots",
+          "startFrame": 78,
+          "endFrame": 86
+        },
+        {
+          "text": "de",
+          "startFrame": 86,
+          "endFrame": 95
+        },
+        {
+          "text": "sens",
+          "startFrame": 95,
+          "endFrame": 111
+        },
+        {
+          "text": "proche",
+          "startFrame": 110,
+          "endFrame": 129
+        },
+        {
+          "text": "se",
+          "startFrame": 129,
+          "endFrame": 137
+        },
+        {
+          "text": "retrouvent",
+          "startFrame": 137,
+          "endFrame": 156
+        },
+        {
+          "text": "proches",
+          "startFrame": 156,
+          "endFrame": 188
+        },
+        {
+          "text": "Chat",
+          "startFrame": 237,
+          "endFrame": 253
+        },
+        {
+          "text": "et",
+          "startFrame": 253,
+          "endFrame": 258
+        },
+        {
+          "text": "chien",
+          "startFrame": 258,
+          "endFrame": 277
+        },
+        {
+          "text": "d'un",
+          "startFrame": 289,
+          "endFrame": 298
+        },
+        {
+          "text": "côté",
+          "startFrame": 298,
+          "endFrame": 324
+        },
+        {
+          "text": "Roi",
+          "startFrame": 372,
+          "endFrame": 391
+        },
+        {
+          "text": "et",
+          "startFrame": 391,
+          "endFrame": 396
+        },
+        {
+          "text": "reine",
+          "startFrame": 396,
+          "endFrame": 416
+        },
+        {
+          "text": "de",
+          "startFrame": 427,
+          "endFrame": 435
+        },
+        {
+          "text": "l'autre",
+          "startFrame": 435,
+          "endFrame": 460
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Pour mesurer la ressemblance, on regarde l'angle entre deux vecteurs : c'est la similarité cosinus. Chat et chien : zéro virgule quatre-vingt-seize. Presque pareil !",
+      "audioFile": "chatgpt-embeddings/audio/segment_04.mp3",
+      "startFrame": 1484,
+      "durationInFrames": 620,
+      "durationSeconds": 10.32,
+      "words": [
+        {
+          "text": "Pour",
+          "startFrame": 5,
+          "endFrame": 18
+        },
+        {
+          "text": "mesurer",
+          "startFrame": 18,
+          "endFrame": 41
+        },
+        {
+          "text": "la",
+          "startFrame": 40,
+          "endFrame": 47
+        },
+        {
+          "text": "ressemblance",
+          "startFrame": 47,
+          "endFrame": 90
+        },
+        {
+          "text": "on",
+          "startFrame": 105,
+          "endFrame": 107
+        },
+        {
+          "text": "regarde",
+          "startFrame": 107,
+          "endFrame": 130
+        },
+        {
+          "text": "l'angle",
+          "startFrame": 130,
+          "endFrame": 147
+        },
+        {
+          "text": "entre",
+          "startFrame": 147,
+          "endFrame": 161
+        },
+        {
+          "text": "deux",
+          "startFrame": 160,
+          "endFrame": 168
+        },
+        {
+          "text": "vecteurs",
+          "startFrame": 168,
+          "endFrame": 200
+        },
+        {
+          "text": "c'est",
+          "startFrame": 213,
+          "endFrame": 221
+        },
+        {
+          "text": "la",
+          "startFrame": 221,
+          "endFrame": 228
+        },
+        {
+          "text": "similarité",
+          "startFrame": 228,
+          "endFrame": 266
+        },
+        {
+          "text": "cosinus",
+          "startFrame": 266,
+          "endFrame": 308
+        },
+        {
+          "text": "Chat",
+          "startFrame": 357,
+          "endFrame": 373
+        },
+        {
+          "text": "et",
+          "startFrame": 372,
+          "endFrame": 378
+        },
+        {
+          "text": "chien",
+          "startFrame": 377,
+          "endFrame": 397
+        },
+        {
+          "text": "zéro",
+          "startFrame": 409,
+          "endFrame": 428
+        },
+        {
+          "text": "virgule",
+          "startFrame": 427,
+          "endFrame": 447
+        },
+        {
+          "text": "quatre-vingt-seize",
+          "startFrame": 447,
+          "endFrame": 499
+        },
+        {
+          "text": "Presque",
+          "startFrame": 547,
+          "endFrame": 571
+        },
+        {
+          "text": "pareil",
+          "startFrame": 571,
+          "endFrame": 604
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Et le plus fou : les directions ont un sens. Roi, moins homme, plus femme… tombe pile sur reine !",
+      "audioFile": "chatgpt-embeddings/audio/segment_05.mp3",
+      "startFrame": 2110,
+      "durationInFrames": 404,
+      "durationSeconds": 6.72,
+      "words": [
+        {
+          "text": "Et",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "le",
+          "startFrame": 14,
+          "endFrame": 21
+        },
+        {
+          "text": "plus",
+          "startFrame": 21,
+          "endFrame": 32
+        },
+        {
+          "text": "fou",
+          "startFrame": 32,
+          "endFrame": 48
+        },
+        {
+          "text": "les",
+          "startFrame": 66,
+          "endFrame": 73
+        },
+        {
+          "text": "directions",
+          "startFrame": 73,
+          "endFrame": 103
+        },
+        {
+          "text": "ont",
+          "startFrame": 102,
+          "endFrame": 108
+        },
+        {
+          "text": "un",
+          "startFrame": 108,
+          "endFrame": 113
+        },
+        {
+          "text": "sens",
+          "startFrame": 113,
+          "endFrame": 145
+        },
+        {
+          "text": "Roi",
+          "startFrame": 193,
+          "endFrame": 215
+        },
+        {
+          "text": "moins",
+          "startFrame": 232,
+          "endFrame": 244
+        },
+        {
+          "text": "homme",
+          "startFrame": 244,
+          "endFrame": 265
+        },
+        {
+          "text": "plus",
+          "startFrame": 278,
+          "endFrame": 290
+        },
+        {
+          "text": "femme",
+          "startFrame": 289,
+          "endFrame": 313
+        },
+        {
+          "text": "tombe",
+          "startFrame": 324,
+          "endFrame": 338
+        },
+        {
+          "text": "pile",
+          "startFrame": 337,
+          "endFrame": 350
+        },
+        {
+          "text": "sur",
+          "startFrame": 350,
+          "endFrame": 362
+        },
+        {
+          "text": "reine",
+          "startFrame": 362,
+          "endFrame": 386
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "En Python, avec NumPy : la similarité cosinus, puis le calcul roi moins homme plus femme. Réponse : reine.",
+      "audioFile": "chatgpt-embeddings/audio/segment_06.mp3",
+      "startFrame": 2520,
+      "durationInFrames": 456,
+      "durationSeconds": 7.584,
+      "words": [
+        {
+          "text": "En",
+          "startFrame": 5,
+          "endFrame": 15
+        },
+        {
+          "text": "Python",
+          "startFrame": 15,
+          "endFrame": 39
+        },
+        {
+          "text": "avec",
+          "startFrame": 54,
+          "endFrame": 70
+        },
+        {
+          "text": "NumPy",
+          "startFrame": 70,
+          "endFrame": 96
+        },
+        {
+          "text": "la",
+          "startFrame": 109,
+          "endFrame": 119
+        },
+        {
+          "text": "similarité",
+          "startFrame": 119,
+          "endFrame": 156
+        },
+        {
+          "text": "cosinus",
+          "startFrame": 155,
+          "endFrame": 193
+        },
+        {
+          "text": "puis",
+          "startFrame": 206,
+          "endFrame": 215
+        },
+        {
+          "text": "le",
+          "startFrame": 215,
+          "endFrame": 221
+        },
+        {
+          "text": "calcul",
+          "startFrame": 221,
+          "endFrame": 246
+        },
+        {
+          "text": "roi",
+          "startFrame": 245,
+          "endFrame": 256
+        },
+        {
+          "text": "moins",
+          "startFrame": 255,
+          "endFrame": 268
+        },
+        {
+          "text": "homme",
+          "startFrame": 268,
+          "endFrame": 280
+        },
+        {
+          "text": "plus",
+          "startFrame": 280,
+          "endFrame": 291
+        },
+        {
+          "text": "femme",
+          "startFrame": 290,
+          "endFrame": 318
+        },
+        {
+          "text": "Réponse",
+          "startFrame": 366,
+          "endFrame": 402
+        },
+        {
+          "text": "reine",
+          "startFrame": 411,
+          "endFrame": 440
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "À retenir : un embedding, c'est le sens d'un mot transformé en position. Demain : comment ChatGPT a été entraîné. Abonne-toi !",
+      "audioFile": "chatgpt-embeddings/audio/segment_07.mp3",
+      "startFrame": 2982,
+      "durationInFrames": 540,
+      "durationSeconds": 9.0,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 13
+        },
+        {
+          "text": "retenir",
+          "startFrame": 13,
+          "endFrame": 46
+        },
+        {
+          "text": "un",
+          "startFrame": 57,
+          "endFrame": 63
+        },
+        {
+          "text": "embedding",
+          "startFrame": 63,
+          "endFrame": 98
+        },
+        {
+          "text": "c'est",
+          "startFrame": 112,
+          "endFrame": 120
+        },
+        {
+          "text": "le",
+          "startFrame": 120,
+          "endFrame": 128
+        },
+        {
+          "text": "sens",
+          "startFrame": 127,
+          "endFrame": 143
+        },
+        {
+          "text": "d'un",
+          "startFrame": 142,
+          "endFrame": 151
+        },
+        {
+          "text": "mot",
+          "startFrame": 151,
+          "endFrame": 159
+        },
+        {
+          "text": "transformé",
+          "startFrame": 159,
+          "endFrame": 191
+        },
+        {
+          "text": "en",
+          "startFrame": 191,
+          "endFrame": 196
+        },
+        {
+          "text": "position",
+          "startFrame": 196,
+          "endFrame": 232
+        },
+        {
+          "text": "Demain",
+          "startFrame": 280,
+          "endFrame": 310
+        },
+        {
+          "text": "comment",
+          "startFrame": 327,
+          "endFrame": 343
+        },
+        {
+          "text": "ChatGPT",
+          "startFrame": 342,
+          "endFrame": 386
+        },
+        {
+          "text": "a",
+          "startFrame": 386,
+          "endFrame": 392
+        },
+        {
+          "text": "été",
+          "startFrame": 392,
+          "endFrame": 406
+        },
+        {
+          "text": "entraîné",
+          "startFrame": 406,
+          "endFrame": 435
+        },
+        {
+          "text": "Abonne-toi",
+          "startFrame": 483,
+          "endFrame": 524
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,910 @@
+{
+  "fps": 60,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "gapFrames": 6,
+  "totalDurationInFrames": 3958,
+  "totalDurationSeconds": 65.967,
+  "segments": [
+    {
+      "id": 1,
+      "text": "Comment ChatGPT est-il devenu aussi fort ? En trois étapes. Aujourd'hui, on les découvre.",
+      "audioFile": "chatgpt-training/audio/segment_01.mp3",
+      "startFrame": 0,
+      "durationInFrames": 398,
+      "durationSeconds": 6.624,
+      "words": [
+        {
+          "text": "Comment",
+          "startFrame": 5,
+          "endFrame": 23
+        },
+        {
+          "text": "ChatGPT",
+          "startFrame": 23,
+          "endFrame": 60
+        },
+        {
+          "text": "est-il",
+          "startFrame": 60,
+          "endFrame": 77
+        },
+        {
+          "text": "devenu",
+          "startFrame": 77,
+          "endFrame": 96
+        },
+        {
+          "text": "aussi",
+          "startFrame": 96,
+          "endFrame": 110
+        },
+        {
+          "text": "fort",
+          "startFrame": 110,
+          "endFrame": 138
+        },
+        {
+          "text": "En",
+          "startFrame": 186,
+          "endFrame": 195
+        },
+        {
+          "text": "trois",
+          "startFrame": 195,
+          "endFrame": 210
+        },
+        {
+          "text": "étapes",
+          "startFrame": 210,
+          "endFrame": 243
+        },
+        {
+          "text": "Aujourd'hui",
+          "startFrame": 291,
+          "endFrame": 326
+        },
+        {
+          "text": "on",
+          "startFrame": 339,
+          "endFrame": 343
+        },
+        {
+          "text": "les",
+          "startFrame": 343,
+          "endFrame": 348
+        },
+        {
+          "text": "découvre",
+          "startFrame": 348,
+          "endFrame": 384
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Étape un : le pré-entraînement. Le modèle lit une quantité énorme de textes, et s'entraîne à deviner le mot suivant. Des milliards et des milliards de fois.",
+      "audioFile": "chatgpt-training/audio/segment_02.mp3",
+      "startFrame": 404,
+      "durationInFrames": 549,
+      "durationSeconds": 9.144,
+      "words": [
+        {
+          "text": "Étape",
+          "startFrame": 5,
+          "endFrame": 28
+        },
+        {
+          "text": "un",
+          "startFrame": 27,
+          "endFrame": 36
+        },
+        {
+          "text": "le",
+          "startFrame": 49,
+          "endFrame": 58
+        },
+        {
+          "text": "pré-entraînement",
+          "startFrame": 58,
+          "endFrame": 101
+        },
+        {
+          "text": "Le",
+          "startFrame": 150,
+          "endFrame": 163
+        },
+        {
+          "text": "modèle",
+          "startFrame": 162,
+          "endFrame": 182
+        },
+        {
+          "text": "lit",
+          "startFrame": 182,
+          "endFrame": 190
+        },
+        {
+          "text": "une",
+          "startFrame": 190,
+          "endFrame": 199
+        },
+        {
+          "text": "quantité",
+          "startFrame": 199,
+          "endFrame": 226
+        },
+        {
+          "text": "énorme",
+          "startFrame": 226,
+          "endFrame": 243
+        },
+        {
+          "text": "de",
+          "startFrame": 242,
+          "endFrame": 250
+        },
+        {
+          "text": "textes",
+          "startFrame": 250,
+          "endFrame": 275
+        },
+        {
+          "text": "et",
+          "startFrame": 291,
+          "endFrame": 295
+        },
+        {
+          "text": "s'entraîne",
+          "startFrame": 295,
+          "endFrame": 319
+        },
+        {
+          "text": "à",
+          "startFrame": 319,
+          "endFrame": 323
+        },
+        {
+          "text": "deviner",
+          "startFrame": 322,
+          "endFrame": 345
+        },
+        {
+          "text": "le",
+          "startFrame": 345,
+          "endFrame": 350
+        },
+        {
+          "text": "mot",
+          "startFrame": 350,
+          "endFrame": 359
+        },
+        {
+          "text": "suivant",
+          "startFrame": 359,
+          "endFrame": 386
+        },
+        {
+          "text": "Des",
+          "startFrame": 435,
+          "endFrame": 448
+        },
+        {
+          "text": "milliards",
+          "startFrame": 447,
+          "endFrame": 472
+        },
+        {
+          "text": "et",
+          "startFrame": 472,
+          "endFrame": 476
+        },
+        {
+          "text": "des",
+          "startFrame": 476,
+          "endFrame": 484
+        },
+        {
+          "text": "milliards",
+          "startFrame": 484,
+          "endFrame": 505
+        },
+        {
+          "text": "de",
+          "startFrame": 504,
+          "endFrame": 513
+        },
+        {
+          "text": "fois",
+          "startFrame": 512,
+          "endFrame": 536
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "À chaque erreur, ses poids sont corrigés, avec la rétropropagation qu'on a vue la semaine dernière. Petit à petit, il apprend la langue… et plein de connaissances.",
+      "audioFile": "chatgpt-training/audio/segment_03.mp3",
+      "startFrame": 959,
+      "durationInFrames": 564,
+      "durationSeconds": 9.384,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 16
+        },
+        {
+          "text": "chaque",
+          "startFrame": 15,
+          "endFrame": 30
+        },
+        {
+          "text": "erreur",
+          "startFrame": 30,
+          "endFrame": 53
+        },
+        {
+          "text": "ses",
+          "startFrame": 70,
+          "endFrame": 79
+        },
+        {
+          "text": "poids",
+          "startFrame": 79,
+          "endFrame": 93
+        },
+        {
+          "text": "sont",
+          "startFrame": 93,
+          "endFrame": 102
+        },
+        {
+          "text": "corrigés",
+          "startFrame": 102,
+          "endFrame": 132
+        },
+        {
+          "text": "avec",
+          "startFrame": 148,
+          "endFrame": 165
+        },
+        {
+          "text": "la",
+          "startFrame": 165,
+          "endFrame": 170
+        },
+        {
+          "text": "rétropropagation",
+          "startFrame": 170,
+          "endFrame": 225
+        },
+        {
+          "text": "qu'on",
+          "startFrame": 225,
+          "endFrame": 233
+        },
+        {
+          "text": "a",
+          "startFrame": 233,
+          "endFrame": 240
+        },
+        {
+          "text": "vue",
+          "startFrame": 240,
+          "endFrame": 247
+        },
+        {
+          "text": "la",
+          "startFrame": 247,
+          "endFrame": 255
+        },
+        {
+          "text": "semaine",
+          "startFrame": 255,
+          "endFrame": 271
+        },
+        {
+          "text": "dernière",
+          "startFrame": 270,
+          "endFrame": 304
+        },
+        {
+          "text": "Petit",
+          "startFrame": 352,
+          "endFrame": 370
+        },
+        {
+          "text": "à",
+          "startFrame": 370,
+          "endFrame": 378
+        },
+        {
+          "text": "petit",
+          "startFrame": 378,
+          "endFrame": 402
+        },
+        {
+          "text": "il",
+          "startFrame": 420,
+          "endFrame": 425
+        },
+        {
+          "text": "apprend",
+          "startFrame": 425,
+          "endFrame": 441
+        },
+        {
+          "text": "la",
+          "startFrame": 441,
+          "endFrame": 447
+        },
+        {
+          "text": "langue",
+          "startFrame": 447,
+          "endFrame": 465
+        },
+        {
+          "text": "et",
+          "startFrame": 477,
+          "endFrame": 482
+        },
+        {
+          "text": "plein",
+          "startFrame": 482,
+          "endFrame": 494
+        },
+        {
+          "text": "de",
+          "startFrame": 494,
+          "endFrame": 501
+        },
+        {
+          "text": "connaissances",
+          "startFrame": 501,
+          "endFrame": 546
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Étape deux : le fine-tuning. Des humains écrivent des exemples de questions et de bonnes réponses. Le modèle apprend à se comporter comme un assistant.",
+      "audioFile": "chatgpt-training/audio/segment_04.mp3",
+      "startFrame": 1529,
+      "durationInFrames": 558,
+      "durationSeconds": 9.288,
+      "words": [
+        {
+          "text": "Étape",
+          "startFrame": 5,
+          "endFrame": 28
+        },
+        {
+          "text": "deux",
+          "startFrame": 27,
+          "endFrame": 43
+        },
+        {
+          "text": "le",
+          "startFrame": 58,
+          "endFrame": 70
+        },
+        {
+          "text": "fine-tuning",
+          "startFrame": 70,
+          "endFrame": 113
+        },
+        {
+          "text": "Des",
+          "startFrame": 161,
+          "endFrame": 175
+        },
+        {
+          "text": "humains",
+          "startFrame": 174,
+          "endFrame": 192
+        },
+        {
+          "text": "écrivent",
+          "startFrame": 192,
+          "endFrame": 213
+        },
+        {
+          "text": "des",
+          "startFrame": 212,
+          "endFrame": 220
+        },
+        {
+          "text": "exemples",
+          "startFrame": 220,
+          "endFrame": 251
+        },
+        {
+          "text": "de",
+          "startFrame": 251,
+          "endFrame": 258
+        },
+        {
+          "text": "questions",
+          "startFrame": 258,
+          "endFrame": 285
+        },
+        {
+          "text": "et",
+          "startFrame": 285,
+          "endFrame": 290
+        },
+        {
+          "text": "de",
+          "startFrame": 290,
+          "endFrame": 299
+        },
+        {
+          "text": "bonnes",
+          "startFrame": 299,
+          "endFrame": 310
+        },
+        {
+          "text": "réponses",
+          "startFrame": 310,
+          "endFrame": 348
+        },
+        {
+          "text": "Le",
+          "startFrame": 397,
+          "endFrame": 409
+        },
+        {
+          "text": "modèle",
+          "startFrame": 409,
+          "endFrame": 427
+        },
+        {
+          "text": "apprend",
+          "startFrame": 427,
+          "endFrame": 445
+        },
+        {
+          "text": "à",
+          "startFrame": 445,
+          "endFrame": 450
+        },
+        {
+          "text": "se",
+          "startFrame": 450,
+          "endFrame": 458
+        },
+        {
+          "text": "comporter",
+          "startFrame": 457,
+          "endFrame": 488
+        },
+        {
+          "text": "comme",
+          "startFrame": 488,
+          "endFrame": 502
+        },
+        {
+          "text": "un",
+          "startFrame": 502,
+          "endFrame": 505
+        },
+        {
+          "text": "assistant",
+          "startFrame": 505,
+          "endFrame": 541
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Étape trois : des humains comparent plusieurs réponses du modèle, et choisissent la meilleure. Le modèle apprend leurs préférences : c'est le RLHF.",
+      "audioFile": "chatgpt-training/audio/segment_05.mp3",
+      "startFrame": 2093,
+      "durationInFrames": 516,
+      "durationSeconds": 8.592,
+      "words": [
+        {
+          "text": "Étape",
+          "startFrame": 5,
+          "endFrame": 27
+        },
+        {
+          "text": "trois",
+          "startFrame": 27,
+          "endFrame": 48
+        },
+        {
+          "text": "des",
+          "startFrame": 64,
+          "endFrame": 73
+        },
+        {
+          "text": "humains",
+          "startFrame": 72,
+          "endFrame": 89
+        },
+        {
+          "text": "comparent",
+          "startFrame": 89,
+          "endFrame": 112
+        },
+        {
+          "text": "plusieurs",
+          "startFrame": 112,
+          "endFrame": 136
+        },
+        {
+          "text": "réponses",
+          "startFrame": 136,
+          "endFrame": 159
+        },
+        {
+          "text": "du",
+          "startFrame": 159,
+          "endFrame": 166
+        },
+        {
+          "text": "modèle",
+          "startFrame": 166,
+          "endFrame": 193
+        },
+        {
+          "text": "et",
+          "startFrame": 206,
+          "endFrame": 211
+        },
+        {
+          "text": "choisissent",
+          "startFrame": 210,
+          "endFrame": 236
+        },
+        {
+          "text": "la",
+          "startFrame": 236,
+          "endFrame": 243
+        },
+        {
+          "text": "meilleure",
+          "startFrame": 243,
+          "endFrame": 278
+        },
+        {
+          "text": "Le",
+          "startFrame": 327,
+          "endFrame": 340
+        },
+        {
+          "text": "modèle",
+          "startFrame": 339,
+          "endFrame": 358
+        },
+        {
+          "text": "apprend",
+          "startFrame": 357,
+          "endFrame": 373
+        },
+        {
+          "text": "leurs",
+          "startFrame": 373,
+          "endFrame": 383
+        },
+        {
+          "text": "préférences",
+          "startFrame": 382,
+          "endFrame": 423
+        },
+        {
+          "text": "c'est",
+          "startFrame": 435,
+          "endFrame": 444
+        },
+        {
+          "text": "le",
+          "startFrame": 444,
+          "endFrame": 451
+        },
+        {
+          "text": "RLHF",
+          "startFrame": 451,
+          "endFrame": 500
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Pour sentir l'idée, voici un mini-modèle en Python : il lit quelques phrases et compte quel mot vient après chaque mot. Après « chat » : « boit », vu deux fois. ChatGPT apprend aussi le mot suivant… mais avec un réseau de neurones géant.",
+      "audioFile": "chatgpt-training/audio/segment_06.mp3",
+      "startFrame": 2615,
+      "durationInFrames": 794,
+      "durationSeconds": 13.224,
+      "words": [
+        {
+          "text": "Pour",
+          "startFrame": 5,
+          "endFrame": 19
+        },
+        {
+          "text": "sentir",
+          "startFrame": 19,
+          "endFrame": 38
+        },
+        {
+          "text": "l'idée",
+          "startFrame": 38,
+          "endFrame": 60
+        },
+        {
+          "text": "voici",
+          "startFrame": 78,
+          "endFrame": 98
+        },
+        {
+          "text": "un",
+          "startFrame": 98,
+          "endFrame": 103
+        },
+        {
+          "text": "mini-modèle",
+          "startFrame": 102,
+          "endFrame": 133
+        },
+        {
+          "text": "en",
+          "startFrame": 132,
+          "endFrame": 137
+        },
+        {
+          "text": "Python",
+          "startFrame": 137,
+          "endFrame": 161
+        },
+        {
+          "text": "il",
+          "startFrame": 176,
+          "endFrame": 181
+        },
+        {
+          "text": "lit",
+          "startFrame": 180,
+          "endFrame": 187
+        },
+        {
+          "text": "quelques",
+          "startFrame": 187,
+          "endFrame": 206
+        },
+        {
+          "text": "phrases",
+          "startFrame": 206,
+          "endFrame": 223
+        },
+        {
+          "text": "et",
+          "startFrame": 223,
+          "endFrame": 227
+        },
+        {
+          "text": "compte",
+          "startFrame": 227,
+          "endFrame": 242
+        },
+        {
+          "text": "quel",
+          "startFrame": 242,
+          "endFrame": 253
+        },
+        {
+          "text": "mot",
+          "startFrame": 253,
+          "endFrame": 261
+        },
+        {
+          "text": "vient",
+          "startFrame": 261,
+          "endFrame": 273
+        },
+        {
+          "text": "après",
+          "startFrame": 273,
+          "endFrame": 288
+        },
+        {
+          "text": "chaque",
+          "startFrame": 288,
+          "endFrame": 303
+        },
+        {
+          "text": "mot",
+          "startFrame": 303,
+          "endFrame": 321
+        },
+        {
+          "text": "Après",
+          "startFrame": 369,
+          "endFrame": 395
+        },
+        {
+          "text": "chat",
+          "startFrame": 405,
+          "endFrame": 431
+        },
+        {
+          "text": "boit",
+          "startFrame": 444,
+          "endFrame": 460
+        },
+        {
+          "text": "vu",
+          "startFrame": 475,
+          "endFrame": 483
+        },
+        {
+          "text": "deux",
+          "startFrame": 483,
+          "endFrame": 493
+        },
+        {
+          "text": "fois",
+          "startFrame": 492,
+          "endFrame": 513
+        },
+        {
+          "text": "ChatGPT",
+          "startFrame": 562,
+          "endFrame": 602
+        },
+        {
+          "text": "apprend",
+          "startFrame": 602,
+          "endFrame": 619
+        },
+        {
+          "text": "aussi",
+          "startFrame": 619,
+          "endFrame": 634
+        },
+        {
+          "text": "le",
+          "startFrame": 634,
+          "endFrame": 640
+        },
+        {
+          "text": "mot",
+          "startFrame": 639,
+          "endFrame": 648
+        },
+        {
+          "text": "suivant",
+          "startFrame": 648,
+          "endFrame": 673
+        },
+        {
+          "text": "mais",
+          "startFrame": 688,
+          "endFrame": 695
+        },
+        {
+          "text": "avec",
+          "startFrame": 695,
+          "endFrame": 710
+        },
+        {
+          "text": "un",
+          "startFrame": 710,
+          "endFrame": 715
+        },
+        {
+          "text": "réseau",
+          "startFrame": 714,
+          "endFrame": 732
+        },
+        {
+          "text": "de",
+          "startFrame": 732,
+          "endFrame": 738
+        },
+        {
+          "text": "neurones",
+          "startFrame": 737,
+          "endFrame": 754
+        },
+        {
+          "text": "géant",
+          "startFrame": 754,
+          "endFrame": 776
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "À retenir : pré-entraînement, fine-tuning, et RLHF. Quel sujet tu veux ensuite ? Dis-le en commentaire, et abonne-toi !",
+      "audioFile": "chatgpt-training/audio/segment_07.mp3",
+      "startFrame": 3415,
+      "durationInFrames": 543,
+      "durationSeconds": 9.048,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "retenir",
+          "startFrame": 14,
+          "endFrame": 51
+        },
+        {
+          "text": "pré-entraînement",
+          "startFrame": 62,
+          "endFrame": 103
+        },
+        {
+          "text": "fine-tuning",
+          "startFrame": 120,
+          "endFrame": 160
+        },
+        {
+          "text": "et",
+          "startFrame": 174,
+          "endFrame": 179
+        },
+        {
+          "text": "RLHF",
+          "startFrame": 179,
+          "endFrame": 226
+        },
+        {
+          "text": "Quel",
+          "startFrame": 274,
+          "endFrame": 288
+        },
+        {
+          "text": "sujet",
+          "startFrame": 288,
+          "endFrame": 307
+        },
+        {
+          "text": "tu",
+          "startFrame": 307,
+          "endFrame": 316
+        },
+        {
+          "text": "veux",
+          "startFrame": 316,
+          "endFrame": 324
+        },
+        {
+          "text": "ensuite",
+          "startFrame": 324,
+          "endFrame": 356
+        },
+        {
+          "text": "Dis-le",
+          "startFrame": 405,
+          "endFrame": 427
+        },
+        {
+          "text": "en",
+          "startFrame": 427,
+          "endFrame": 433
+        },
+        {
+          "text": "commentaire",
+          "startFrame": 432,
+          "endFrame": 471
+        },
+        {
+          "text": "et",
+          "startFrame": 487,
+          "endFrame": 493
+        },
+        {
+          "text": "abonne-toi",
+          "startFrame": 492,
+          "endFrame": 527
+        }
+      ]
+    }
+  ]
+}

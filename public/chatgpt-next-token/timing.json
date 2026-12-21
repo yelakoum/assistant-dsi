@@ -1,0 +1,815 @@
+{
+  "fps": 60,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "gapFrames": 6,
+  "totalDurationInFrames": 3829,
+  "totalDurationSeconds": 63.817,
+  "segments": [
+    {
+      "id": 1,
+      "text": "ChatGPT ne réfléchit pas comme toi. Il fait une seule chose, en boucle : deviner le mot suivant. Aujourd'hui, on regarde comment.",
+      "audioFile": "chatgpt-next-token/audio/segment_01.mp3",
+      "startFrame": 0,
+      "durationInFrames": 522,
+      "durationSeconds": 8.688,
+      "words": [
+        {
+          "text": "ChatGPT",
+          "startFrame": 5,
+          "endFrame": 48
+        },
+        {
+          "text": "ne",
+          "startFrame": 48,
+          "endFrame": 55
+        },
+        {
+          "text": "réfléchit",
+          "startFrame": 55,
+          "endFrame": 81
+        },
+        {
+          "text": "pas",
+          "startFrame": 80,
+          "endFrame": 90
+        },
+        {
+          "text": "comme",
+          "startFrame": 90,
+          "endFrame": 103
+        },
+        {
+          "text": "toi",
+          "startFrame": 102,
+          "endFrame": 124
+        },
+        {
+          "text": "Il",
+          "startFrame": 172,
+          "endFrame": 185
+        },
+        {
+          "text": "fait",
+          "startFrame": 184,
+          "endFrame": 195
+        },
+        {
+          "text": "une",
+          "startFrame": 195,
+          "endFrame": 203
+        },
+        {
+          "text": "seule",
+          "startFrame": 203,
+          "endFrame": 216
+        },
+        {
+          "text": "chose",
+          "startFrame": 216,
+          "endFrame": 240
+        },
+        {
+          "text": "en",
+          "startFrame": 257,
+          "endFrame": 261
+        },
+        {
+          "text": "boucle",
+          "startFrame": 261,
+          "endFrame": 288
+        },
+        {
+          "text": "deviner",
+          "startFrame": 300,
+          "endFrame": 322
+        },
+        {
+          "text": "le",
+          "startFrame": 322,
+          "endFrame": 327
+        },
+        {
+          "text": "mot",
+          "startFrame": 327,
+          "endFrame": 335
+        },
+        {
+          "text": "suivant",
+          "startFrame": 335,
+          "endFrame": 363
+        },
+        {
+          "text": "Aujourd'hui",
+          "startFrame": 411,
+          "endFrame": 444
+        },
+        {
+          "text": "on",
+          "startFrame": 457,
+          "endFrame": 460
+        },
+        {
+          "text": "regarde",
+          "startFrame": 459,
+          "endFrame": 483
+        },
+        {
+          "text": "comment",
+          "startFrame": 482,
+          "endFrame": 505
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Prends le début : « Le chat boit du… ». Le modèle donne un score à chaque mot possible, puis il transforme ces scores en probabilités.",
+      "audioFile": "chatgpt-next-token/audio/segment_02.mp3",
+      "startFrame": 528,
+      "durationInFrames": 430,
+      "durationSeconds": 7.152,
+      "words": [
+        {
+          "text": "Prends",
+          "startFrame": 5,
+          "endFrame": 18
+        },
+        {
+          "text": "le",
+          "startFrame": 18,
+          "endFrame": 25
+        },
+        {
+          "text": "début",
+          "startFrame": 25,
+          "endFrame": 44
+        },
+        {
+          "text": "Le",
+          "startFrame": 59,
+          "endFrame": 69
+        },
+        {
+          "text": "chat",
+          "startFrame": 69,
+          "endFrame": 78
+        },
+        {
+          "text": "boit",
+          "startFrame": 78,
+          "endFrame": 89
+        },
+        {
+          "text": "du",
+          "startFrame": 89,
+          "endFrame": 104
+        },
+        {
+          "text": "Le",
+          "startFrame": 153,
+          "endFrame": 165
+        },
+        {
+          "text": "modèle",
+          "startFrame": 165,
+          "endFrame": 183
+        },
+        {
+          "text": "donne",
+          "startFrame": 183,
+          "endFrame": 195
+        },
+        {
+          "text": "un",
+          "startFrame": 195,
+          "endFrame": 200
+        },
+        {
+          "text": "score",
+          "startFrame": 200,
+          "endFrame": 218
+        },
+        {
+          "text": "à",
+          "startFrame": 218,
+          "endFrame": 223
+        },
+        {
+          "text": "chaque",
+          "startFrame": 222,
+          "endFrame": 238
+        },
+        {
+          "text": "mot",
+          "startFrame": 238,
+          "endFrame": 246
+        },
+        {
+          "text": "possible",
+          "startFrame": 246,
+          "endFrame": 278
+        },
+        {
+          "text": "puis",
+          "startFrame": 292,
+          "endFrame": 302
+        },
+        {
+          "text": "il",
+          "startFrame": 302,
+          "endFrame": 308
+        },
+        {
+          "text": "transforme",
+          "startFrame": 308,
+          "endFrame": 338
+        },
+        {
+          "text": "ces",
+          "startFrame": 338,
+          "endFrame": 348
+        },
+        {
+          "text": "scores",
+          "startFrame": 347,
+          "endFrame": 365
+        },
+        {
+          "text": "en",
+          "startFrame": 364,
+          "endFrame": 369
+        },
+        {
+          "text": "probabilités",
+          "startFrame": 369,
+          "endFrame": 415
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Lait : soixante-quatorze pour cent. Café : douze. Jus : huit. Thé : six. Il tire un mot au hasard, en suivant ces probabilités.",
+      "audioFile": "chatgpt-next-token/audio/segment_03.mp3",
+      "startFrame": 964,
+      "durationInFrames": 660,
+      "durationSeconds": 10.992,
+      "words": [
+        {
+          "text": "Lait",
+          "startFrame": 5,
+          "endFrame": 22
+        },
+        {
+          "text": "soixante-quatorze",
+          "startFrame": 39,
+          "endFrame": 81
+        },
+        {
+          "text": "pour",
+          "startFrame": 81,
+          "endFrame": 93
+        },
+        {
+          "text": "cent",
+          "startFrame": 93,
+          "endFrame": 107
+        },
+        {
+          "text": "Café",
+          "startFrame": 156,
+          "endFrame": 181
+        },
+        {
+          "text": "douze",
+          "startFrame": 197,
+          "endFrame": 225
+        },
+        {
+          "text": "Jus",
+          "startFrame": 274,
+          "endFrame": 291
+        },
+        {
+          "text": "huit",
+          "startFrame": 302,
+          "endFrame": 329
+        },
+        {
+          "text": "Thé",
+          "startFrame": 377,
+          "endFrame": 393
+        },
+        {
+          "text": "six",
+          "startFrame": 403,
+          "endFrame": 432
+        },
+        {
+          "text": "Il",
+          "startFrame": 480,
+          "endFrame": 493
+        },
+        {
+          "text": "tire",
+          "startFrame": 492,
+          "endFrame": 506
+        },
+        {
+          "text": "un",
+          "startFrame": 506,
+          "endFrame": 511
+        },
+        {
+          "text": "mot",
+          "startFrame": 511,
+          "endFrame": 521
+        },
+        {
+          "text": "au",
+          "startFrame": 521,
+          "endFrame": 527
+        },
+        {
+          "text": "hasard",
+          "startFrame": 527,
+          "endFrame": 552
+        },
+        {
+          "text": "en",
+          "startFrame": 566,
+          "endFrame": 570
+        },
+        {
+          "text": "suivant",
+          "startFrame": 570,
+          "endFrame": 590
+        },
+        {
+          "text": "ces",
+          "startFrame": 589,
+          "endFrame": 599
+        },
+        {
+          "text": "probabilités",
+          "startFrame": 599,
+          "endFrame": 645
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Il ajoute ce mot au texte… et il recommence. Mot après mot, il écrit toute sa réponse. C'est ce qu'on appelle un modèle autorégressif.",
+      "audioFile": "chatgpt-next-token/audio/segment_04.mp3",
+      "startFrame": 1630,
+      "durationInFrames": 528,
+      "durationSeconds": 8.784,
+      "words": [
+        {
+          "text": "Il",
+          "startFrame": 5,
+          "endFrame": 18
+        },
+        {
+          "text": "ajoute",
+          "startFrame": 18,
+          "endFrame": 34
+        },
+        {
+          "text": "ce",
+          "startFrame": 34,
+          "endFrame": 43
+        },
+        {
+          "text": "mot",
+          "startFrame": 42,
+          "endFrame": 52
+        },
+        {
+          "text": "au",
+          "startFrame": 52,
+          "endFrame": 58
+        },
+        {
+          "text": "texte",
+          "startFrame": 57,
+          "endFrame": 82
+        },
+        {
+          "text": "et",
+          "startFrame": 93,
+          "endFrame": 97
+        },
+        {
+          "text": "il",
+          "startFrame": 97,
+          "endFrame": 103
+        },
+        {
+          "text": "recommence",
+          "startFrame": 103,
+          "endFrame": 146
+        },
+        {
+          "text": "Mot",
+          "startFrame": 194,
+          "endFrame": 206
+        },
+        {
+          "text": "après",
+          "startFrame": 206,
+          "endFrame": 222
+        },
+        {
+          "text": "mot",
+          "startFrame": 222,
+          "endFrame": 235
+        },
+        {
+          "text": "il",
+          "startFrame": 251,
+          "endFrame": 255
+        },
+        {
+          "text": "écrit",
+          "startFrame": 255,
+          "endFrame": 274
+        },
+        {
+          "text": "toute",
+          "startFrame": 274,
+          "endFrame": 287
+        },
+        {
+          "text": "sa",
+          "startFrame": 287,
+          "endFrame": 293
+        },
+        {
+          "text": "réponse",
+          "startFrame": 293,
+          "endFrame": 332
+        },
+        {
+          "text": "C'est",
+          "startFrame": 381,
+          "endFrame": 395
+        },
+        {
+          "text": "ce",
+          "startFrame": 394,
+          "endFrame": 403
+        },
+        {
+          "text": "qu'on",
+          "startFrame": 403,
+          "endFrame": 412
+        },
+        {
+          "text": "appelle",
+          "startFrame": 412,
+          "endFrame": 430
+        },
+        {
+          "text": "un",
+          "startFrame": 430,
+          "endFrame": 435
+        },
+        {
+          "text": "modèle",
+          "startFrame": 435,
+          "endFrame": 455
+        },
+        {
+          "text": "autorégressif",
+          "startFrame": 455,
+          "endFrame": 511
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Et la température ? Elle règle le hasard. Basse : « lait » monte à quatre-vingt-seize pour cent, il devient prévisible. Haute : « lait » descend à cinquante, il devient plus créatif.",
+      "audioFile": "chatgpt-next-token/audio/segment_05.mp3",
+      "startFrame": 2164,
+      "durationInFrames": 733,
+      "durationSeconds": 12.216,
+      "words": [
+        {
+          "text": "Et",
+          "startFrame": 5,
+          "endFrame": 13
+        },
+        {
+          "text": "la",
+          "startFrame": 12,
+          "endFrame": 20
+        },
+        {
+          "text": "température",
+          "startFrame": 20,
+          "endFrame": 66
+        },
+        {
+          "text": "Elle",
+          "startFrame": 114,
+          "endFrame": 128
+        },
+        {
+          "text": "règle",
+          "startFrame": 127,
+          "endFrame": 145
+        },
+        {
+          "text": "le",
+          "startFrame": 144,
+          "endFrame": 151
+        },
+        {
+          "text": "hasard",
+          "startFrame": 151,
+          "endFrame": 181
+        },
+        {
+          "text": "Basse",
+          "startFrame": 229,
+          "endFrame": 260
+        },
+        {
+          "text": "lait",
+          "startFrame": 274,
+          "endFrame": 291
+        },
+        {
+          "text": "monte",
+          "startFrame": 302,
+          "endFrame": 317
+        },
+        {
+          "text": "à",
+          "startFrame": 317,
+          "endFrame": 320
+        },
+        {
+          "text": "quatre-vingt-seize",
+          "startFrame": 320,
+          "endFrame": 358
+        },
+        {
+          "text": "pour",
+          "startFrame": 357,
+          "endFrame": 370
+        },
+        {
+          "text": "cent",
+          "startFrame": 369,
+          "endFrame": 383
+        },
+        {
+          "text": "il",
+          "startFrame": 399,
+          "endFrame": 405
+        },
+        {
+          "text": "devient",
+          "startFrame": 405,
+          "endFrame": 424
+        },
+        {
+          "text": "prévisible",
+          "startFrame": 424,
+          "endFrame": 463
+        },
+        {
+          "text": "Haute",
+          "startFrame": 512,
+          "endFrame": 532
+        },
+        {
+          "text": "lait",
+          "startFrame": 545,
+          "endFrame": 562
+        },
+        {
+          "text": "descend",
+          "startFrame": 570,
+          "endFrame": 591
+        },
+        {
+          "text": "à",
+          "startFrame": 591,
+          "endFrame": 595
+        },
+        {
+          "text": "cinquante",
+          "startFrame": 595,
+          "endFrame": 626
+        },
+        {
+          "text": "il",
+          "startFrame": 641,
+          "endFrame": 646
+        },
+        {
+          "text": "devient",
+          "startFrame": 646,
+          "endFrame": 665
+        },
+        {
+          "text": "plus",
+          "startFrame": 664,
+          "endFrame": 674
+        },
+        {
+          "text": "créatif",
+          "startFrame": 674,
+          "endFrame": 718
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "En Python : une softmax, divisée par la température. Trois températures, trois façons de choisir.",
+      "audioFile": "chatgpt-next-token/audio/segment_06.mp3",
+      "startFrame": 2903,
+      "durationInFrames": 407,
+      "durationSeconds": 6.768,
+      "words": [
+        {
+          "text": "En",
+          "startFrame": 5,
+          "endFrame": 16
+        },
+        {
+          "text": "Python",
+          "startFrame": 15,
+          "endFrame": 40
+        },
+        {
+          "text": "une",
+          "startFrame": 54,
+          "endFrame": 60
+        },
+        {
+          "text": "softmax",
+          "startFrame": 60,
+          "endFrame": 102
+        },
+        {
+          "text": "divisée",
+          "startFrame": 115,
+          "endFrame": 139
+        },
+        {
+          "text": "par",
+          "startFrame": 139,
+          "endFrame": 148
+        },
+        {
+          "text": "la",
+          "startFrame": 148,
+          "endFrame": 153
+        },
+        {
+          "text": "température",
+          "startFrame": 153,
+          "endFrame": 202
+        },
+        {
+          "text": "Trois",
+          "startFrame": 250,
+          "endFrame": 263
+        },
+        {
+          "text": "températures",
+          "startFrame": 263,
+          "endFrame": 307
+        },
+        {
+          "text": "trois",
+          "startFrame": 319,
+          "endFrame": 333
+        },
+        {
+          "text": "façons",
+          "startFrame": 332,
+          "endFrame": 350
+        },
+        {
+          "text": "de",
+          "startFrame": 350,
+          "endFrame": 358
+        },
+        {
+          "text": "choisir",
+          "startFrame": 357,
+          "endFrame": 393
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "À retenir : ChatGPT prédit le mot suivant, encore et encore. Demain : comment il comprend le sens des mots. Abonne-toi !",
+      "audioFile": "chatgpt-next-token/audio/segment_07.mp3",
+      "startFrame": 3316,
+      "durationInFrames": 513,
+      "durationSeconds": 8.544,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "retenir",
+          "startFrame": 14,
+          "endFrame": 47
+        },
+        {
+          "text": "ChatGPT",
+          "startFrame": 62,
+          "endFrame": 97
+        },
+        {
+          "text": "prédit",
+          "startFrame": 97,
+          "endFrame": 115
+        },
+        {
+          "text": "le",
+          "startFrame": 115,
+          "endFrame": 121
+        },
+        {
+          "text": "mot",
+          "startFrame": 121,
+          "endFrame": 130
+        },
+        {
+          "text": "suivant",
+          "startFrame": 130,
+          "endFrame": 154
+        },
+        {
+          "text": "encore",
+          "startFrame": 167,
+          "endFrame": 187
+        },
+        {
+          "text": "et",
+          "startFrame": 187,
+          "endFrame": 191
+        },
+        {
+          "text": "encore",
+          "startFrame": 190,
+          "endFrame": 223
+        },
+        {
+          "text": "Demain",
+          "startFrame": 272,
+          "endFrame": 301
+        },
+        {
+          "text": "comment",
+          "startFrame": 317,
+          "endFrame": 333
+        },
+        {
+          "text": "il",
+          "startFrame": 332,
+          "endFrame": 340
+        },
+        {
+          "text": "comprend",
+          "startFrame": 339,
+          "endFrame": 360
+        },
+        {
+          "text": "le",
+          "startFrame": 360,
+          "endFrame": 368
+        },
+        {
+          "text": "sens",
+          "startFrame": 367,
+          "endFrame": 383
+        },
+        {
+          "text": "des",
+          "startFrame": 383,
+          "endFrame": 391
+        },
+        {
+          "text": "mots",
+          "startFrame": 391,
+          "endFrame": 407
+        },
+        {
+          "text": "Abonne-toi",
+          "startFrame": 455,
+          "endFrame": 496
+        }
+      ]
+    }
+  ]
+}
