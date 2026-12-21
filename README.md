@@ -22,6 +22,7 @@ Format : 1080x1920, 60 fps, H.264, `yuv420p` (BT.709), CRF 18, audio 320k — vo
 | `NN2Activations` | Jour 2 : les fonctions d'activation (droite ∘ droite, lunes sans / avec ReLU, vanishing gradient) (~64 s) | français | `src/videos/activations/` |
 | `NN3Cnn` | Jour 3 : la convolution (image 8×8 de sklearn, filtre de bords, carte 6×6) (~64 s) | français | `src/videos/cnn/` |
 | `NN4Attention` | Jour 4 : l'attention (query / key / softmax / values sur une phrase) (~68 s) | français | `src/videos/attention/` |
+| `GPT1Tokens` … `GPT4Training` | Série « Comment marche ChatGPT » : tokens, mot suivant, embeddings, entraînement (voix du créateur) | français | `src/videos/chatgpt/` |
 
 ```bash
 npm install                      # dépendances Remotion
@@ -61,6 +62,9 @@ npm run build                    # toutes les vidéos
 - Intro standard « AUJOURD'HUI, ON APPREND : <SUJET> » : `src/components/TodayWeLearn.tsx`.
   Le code et la vraie sortie de chaque vidéo de la semaine sont dans `scripts/video/*_demo.py` ;
   les données exactes animées (points, ajustements, étapes du K-means) sont exportées en JSON à côté de chaque vidéo.
+- **Voix du créateur** : enregistre le texte de `docs/chatgpt-textes-a-lire.md` (un fichier par vidéo, ~1 s de pause
+  entre paragraphes), puis `.venv/bin/python import_voice.py chatgpt-tokens chatgpt-1.m4a`. Le script nettoie la voix,
+  retrouve chaque paragraphe (en écartant les prises ratées) et cale chaque mot ; les animations suivent alors la vraie voix.
 - Composants partagés dans `src/components/` (`TikTokSafeArea`, éditeur, terminal, sous-titres…).
   Les zones rouges de l'interface TikTok ne s'affichent que dans le Studio, jamais dans le rendu.
 - Durées : `.venv/bin/python scripts/video/audio_duration.py public/<video>/audio/*.mp3`
