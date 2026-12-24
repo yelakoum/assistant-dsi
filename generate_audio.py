@@ -362,6 +362,62 @@ VIDEOS: dict[str, dict] = {
         ],
     },
     # ---- "Comment marche ChatGPT" (texts from docs/chatgpt-textes-a-lire.md) ----
+    "recommendation": {
+        "voice": "fr-FR-RemyMultilingualNeural",
+        "rate": "+11%",
+        "segments": [
+            "Comment TikTok sait ce que tu vas aimer… avant même toi ? Aujourd'hui, on apprend le filtrage collaboratif !",
+            "Imagine un grand tableau. Chaque ligne, c'est une personne. Chaque colonne, un type de vidéo. Et chaque case : sa note, de zéro à cinq.",
+            "Toi, tu adores les chats et la cuisine. Mais les vidéos sur l'IA, tu ne les as jamais vues. Point d'interrogation.",
+            "L'idée : trouver les gens qui ont les mêmes goûts que toi. On compare vos lignes avec la similarité cosinus : un score entre zéro et un.",
+            "Sara : zéro virgule quatre-vingt-dix-huit. C'est presque ta jumelle ! Adam et Lina, eux, sont très différents.",
+            "Et Sara adore les vidéos sur l'IA : cinq sur cinq. Donc ta note prédite est haute… et on te les recommande ! Les autres choisissent pour toi.",
+            "En Python : le tableau de notes, une fonction cosinus, puis une moyenne pondérée par la similarité. Ta note prédite pour l'IA : trois virgule neuf sur cinq.",
+            "À retenir : des goûts proches, des recommandations proches. Demain : le modèle à quatre-vingt-dix-neuf pour cent… qui est complètement nul. Abonne-toi !",
+        ],
+    },
+    "accuracy-trap": {
+        "voice": "fr-FR-RemyMultilingualNeural",
+        "rate": "+8%",
+        "segments": [
+            "Mon modèle a quatre-vingt-dix-neuf pour cent de bonnes réponses… et il est complètement nul. Aujourd'hui, on apprend le piège de l'accuracy !",
+            "Exemple : détecter la fraude bancaire. Sur mille paiements, seulement dix sont des fraudes.",
+            "Mon modèle, lui, a trouvé une astuce : il répond toujours « pas de fraude ». À chaque fois.",
+            "Résultat : il a raison neuf cent quatre-vingt-dix fois sur mille. Ça fait quatre-vingt-dix-neuf pour cent d'accuracy !",
+            "Mais combien de fraudes a-t-il attrapées ? Zéro. Sur dix. Pour la banque, il ne sert à rien.",
+            "La bonne question, c'est le rappel : parmi les vraies fraudes, combien en trouve-t-on ? Ici : zéro pour cent.",
+            "En Python : mille paiements, dont dix fraudes. Un DummyClassifier, qui répond toujours pareil. L'accuracy : zéro virgule quatre-vingt-dix-neuf. Le rappel : zéro.",
+            "À retenir : quand une classe est rare, l'accuracy ment. Regarde aussi le rappel ! Demain : pourquoi cent arbres valent mieux qu'un seul. Abonne-toi !",
+        ],
+    },
+    "random-forest": {
+        "voice": "fr-FR-RemyMultilingualNeural",
+        "rate": "+8%",
+        "segments": [
+            "Un seul expert se trompe souvent. Mais cent experts qui votent ? Aujourd'hui, on apprend la forêt aléatoire !",
+            "Rappel : un arbre de décision découpe l'espace avec des questions oui ou non. Problème : il apprend tout par cœur, même le bruit.",
+            "L'astuce : on entraîne cent arbres. Chacun sur un tirage au hasard des données.",
+            "Et à chaque question, un arbre ne regarde qu'une partie des colonnes. Résultat : cent arbres, tous différents.",
+            "Pour un nouveau point, chaque arbre vote. Ici, l'arbre seul disait bleu… mais quatre-vingt-seize arbres disent orange. La majorité gagne : orange, la bonne réponse !",
+            "Les erreurs des arbres se compensent. La frontière devient plus lisse… et sur cet exemple, le score passe de quatre-vingt-cinq à quatre-vingt-dix pour cent.",
+            "En Python : un DecisionTreeClassifier, un RandomForestClassifier avec cent arbres, et on compare leurs scores sur des données jamais vues.",
+            "À retenir : plein de modèles moyens qui votent battent un seul modèle. Demain : comment voir des données à soixante-quatre dimensions. Abonne-toi !",
+        ],
+    },
+    "pca": {
+        "voice": "fr-FR-RemyMultilingualNeural",
+        "rate": "+8%",
+        "segments": [
+            "Comment dessiner des données à soixante-quatre dimensions ? Impossible… sauf si on triche. Aujourd'hui, on apprend l'ACP !",
+            "Exemple : des chiffres écrits à la main. Chaque image fait huit pixels sur huit. Ça fait soixante-quatre nombres.",
+            "Soixante-quatre nombres, c'est soixante-quatre dimensions. Notre cerveau, lui, en voit trois maximum.",
+            "L'ACP cherche la direction où les données s'étalent le plus. C'est le premier axe.",
+            "Puis une deuxième direction, perpendiculaire à la première. On projette chaque point sur ces axes : on garde l'essentiel, on jette le reste.",
+            "Résultat : mille sept cent quatre-vingt-dix-sept images, dessinées en deux dimensions. Et regarde : les chiffres se regroupent tout seuls !",
+            "En Python : PCA avec deux composantes, puis fit transform. Deux axes gardent vingt-neuf pour cent de l'information… et ça suffit pour voir les groupes.",
+            "À retenir : l'ACP résume plein de colonnes en quelques axes, en gardant le maximum d'information. Quel sujet tu veux la semaine prochaine ? Dis-le en commentaire, et abonne-toi !",
+        ],
+    },
     "chatgpt-tokens": {
         # Placeholder voice: replaced by the creator's own recording (import_voice.py).
         "voice": "fr-FR-HenriNeural",

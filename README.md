@@ -23,6 +23,7 @@ Format : 1080x1920, 60 fps, H.264, `yuv420p` (BT.709), CRF 18, audio 320k — vo
 | `NN3Cnn` | Jour 3 : la convolution (image 8×8 de sklearn, filtre de bords, carte 6×6) (~64 s) | français | `src/videos/cnn/` |
 | `NN4Attention` | Jour 4 : l'attention (query / key / softmax / values sur une phrase) (~68 s) | français | `src/videos/attention/` |
 | `GPT1Tokens` … `GPT4Training` | Série « Comment marche ChatGPT » : tokens, mot suivant, embeddings, entraînement (voix du créateur) | français | `src/videos/chatgpt/` |
+| `V1Recommandation` … `V4ACP` | Semaine 5 « viral » : recommandation (filtrage collaboratif), piège de l'accuracy, forêt aléatoire, ACP (voix Rémy) | français | `src/videos/{recommendation,accuracy-trap,random-forest,pca}/` |
 
 ```bash
 npm install                      # dépendances Remotion

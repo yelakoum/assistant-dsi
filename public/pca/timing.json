@@ -1,0 +1,845 @@
+{
+  "fps": 60,
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "rate": "+8%",
+  "gapFrames": 6,
+  "totalDurationInFrames": 3661,
+  "totalDurationSeconds": 61.017,
+  "segments": [
+    {
+      "id": 1,
+      "text": "Comment dessiner des données à soixante-quatre dimensions ? Impossible… sauf si on triche. Aujourd'hui, on apprend l'ACP !",
+      "audioFile": "pca/audio/segment_01.mp3",
+      "startFrame": 0,
+      "durationInFrames": 467,
+      "durationSeconds": 7.776,
+      "words": [
+        {
+          "text": "Comment",
+          "startFrame": 5,
+          "endFrame": 24
+        },
+        {
+          "text": "dessiner",
+          "startFrame": 23,
+          "endFrame": 47
+        },
+        {
+          "text": "des",
+          "startFrame": 46,
+          "endFrame": 53
+        },
+        {
+          "text": "données",
+          "startFrame": 52,
+          "endFrame": 72
+        },
+        {
+          "text": "à",
+          "startFrame": 71,
+          "endFrame": 76
+        },
+        {
+          "text": "soixante-quatre",
+          "startFrame": 76,
+          "endFrame": 113
+        },
+        {
+          "text": "dimensions",
+          "startFrame": 112,
+          "endFrame": 144
+        },
+        {
+          "text": "Impossible",
+          "startFrame": 191,
+          "endFrame": 230
+        },
+        {
+          "text": "sauf",
+          "startFrame": 240,
+          "endFrame": 255
+        },
+        {
+          "text": "si",
+          "startFrame": 255,
+          "endFrame": 264
+        },
+        {
+          "text": "on",
+          "startFrame": 264,
+          "endFrame": 269
+        },
+        {
+          "text": "triche",
+          "startFrame": 268,
+          "endFrame": 298
+        },
+        {
+          "text": "Aujourd'hui",
+          "startFrame": 345,
+          "endFrame": 378
+        },
+        {
+          "text": "on",
+          "startFrame": 394,
+          "endFrame": 398
+        },
+        {
+          "text": "apprend",
+          "startFrame": 398,
+          "endFrame": 418
+        },
+        {
+          "text": "l'ACP",
+          "startFrame": 418,
+          "endFrame": 450
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Exemple : des chiffres écrits à la main. Chaque image fait huit pixels sur huit. Ça fait soixante-quatre nombres.",
+      "audioFile": "pca/audio/segment_02.mp3",
+      "startFrame": 473,
+      "durationInFrames": 431,
+      "durationSeconds": 7.176,
+      "words": [
+        {
+          "text": "Exemple",
+          "startFrame": 5,
+          "endFrame": 39
+        },
+        {
+          "text": "des",
+          "startFrame": 53,
+          "endFrame": 63
+        },
+        {
+          "text": "chiffres",
+          "startFrame": 62,
+          "endFrame": 81
+        },
+        {
+          "text": "écrits",
+          "startFrame": 81,
+          "endFrame": 102
+        },
+        {
+          "text": "à",
+          "startFrame": 102,
+          "endFrame": 105
+        },
+        {
+          "text": "la",
+          "startFrame": 105,
+          "endFrame": 111
+        },
+        {
+          "text": "main",
+          "startFrame": 111,
+          "endFrame": 126
+        },
+        {
+          "text": "Chaque",
+          "startFrame": 172,
+          "endFrame": 191
+        },
+        {
+          "text": "image",
+          "startFrame": 190,
+          "endFrame": 209
+        },
+        {
+          "text": "fait",
+          "startFrame": 209,
+          "endFrame": 219
+        },
+        {
+          "text": "huit",
+          "startFrame": 219,
+          "endFrame": 229
+        },
+        {
+          "text": "pixels",
+          "startFrame": 229,
+          "endFrame": 253
+        },
+        {
+          "text": "sur",
+          "startFrame": 252,
+          "endFrame": 262
+        },
+        {
+          "text": "huit",
+          "startFrame": 262,
+          "endFrame": 286
+        },
+        {
+          "text": "Ça",
+          "startFrame": 333,
+          "endFrame": 346
+        },
+        {
+          "text": "fait",
+          "startFrame": 346,
+          "endFrame": 356
+        },
+        {
+          "text": "soixante-quatre",
+          "startFrame": 356,
+          "endFrame": 392
+        },
+        {
+          "text": "nombres",
+          "startFrame": 392,
+          "endFrame": 417
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Soixante-quatre nombres, c'est soixante-quatre dimensions. Notre cerveau, lui, en voit trois maximum.",
+      "audioFile": "pca/audio/segment_03.mp3",
+      "startFrame": 910,
+      "durationInFrames": 371,
+      "durationSeconds": 6.168,
+      "words": [
+        {
+          "text": "Soixante-quatre",
+          "startFrame": 5,
+          "endFrame": 49
+        },
+        {
+          "text": "nombres",
+          "startFrame": 49,
+          "endFrame": 69
+        },
+        {
+          "text": "c'est",
+          "startFrame": 84,
+          "endFrame": 92
+        },
+        {
+          "text": "soixante-quatre",
+          "startFrame": 91,
+          "endFrame": 128
+        },
+        {
+          "text": "dimensions",
+          "startFrame": 127,
+          "endFrame": 161
+        },
+        {
+          "text": "Notre",
+          "startFrame": 208,
+          "endFrame": 231
+        },
+        {
+          "text": "cerveau",
+          "startFrame": 231,
+          "endFrame": 257
+        },
+        {
+          "text": "lui",
+          "startFrame": 264,
+          "endFrame": 278
+        },
+        {
+          "text": "en",
+          "startFrame": 290,
+          "endFrame": 296
+        },
+        {
+          "text": "voit",
+          "startFrame": 295,
+          "endFrame": 306
+        },
+        {
+          "text": "trois",
+          "startFrame": 306,
+          "endFrame": 318
+        },
+        {
+          "text": "maximum",
+          "startFrame": 318,
+          "endFrame": 355
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "L'ACP cherche la direction où les données s'étalent le plus. C'est le premier axe.",
+      "audioFile": "pca/audio/segment_04.mp3",
+      "startFrame": 1287,
+      "durationInFrames": 299,
+      "durationSeconds": 4.968,
+      "words": [
+        {
+          "text": "L'ACP",
+          "startFrame": 5,
+          "endFrame": 37
+        },
+        {
+          "text": "cherche",
+          "startFrame": 37,
+          "endFrame": 55
+        },
+        {
+          "text": "la",
+          "startFrame": 55,
+          "endFrame": 61
+        },
+        {
+          "text": "direction",
+          "startFrame": 61,
+          "endFrame": 91
+        },
+        {
+          "text": "où",
+          "startFrame": 91,
+          "endFrame": 95
+        },
+        {
+          "text": "les",
+          "startFrame": 95,
+          "endFrame": 102
+        },
+        {
+          "text": "données",
+          "startFrame": 102,
+          "endFrame": 117
+        },
+        {
+          "text": "s'étalent",
+          "startFrame": 116,
+          "endFrame": 137
+        },
+        {
+          "text": "le",
+          "startFrame": 137,
+          "endFrame": 144
+        },
+        {
+          "text": "plus",
+          "startFrame": 143,
+          "endFrame": 174
+        },
+        {
+          "text": "C'est",
+          "startFrame": 220,
+          "endFrame": 232
+        },
+        {
+          "text": "le",
+          "startFrame": 232,
+          "endFrame": 239
+        },
+        {
+          "text": "premier",
+          "startFrame": 239,
+          "endFrame": 258
+        },
+        {
+          "text": "axe",
+          "startFrame": 258,
+          "endFrame": 283
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Puis une deuxième direction, perpendiculaire à la première. On projette chaque point sur ces axes : on garde l'essentiel, on jette le reste.",
+      "audioFile": "pca/audio/segment_05.mp3",
+      "startFrame": 1592,
+      "durationInFrames": 468,
+      "durationSeconds": 7.8,
+      "words": [
+        {
+          "text": "Puis",
+          "startFrame": 5,
+          "endFrame": 15
+        },
+        {
+          "text": "une",
+          "startFrame": 15,
+          "endFrame": 24
+        },
+        {
+          "text": "deuxième",
+          "startFrame": 24,
+          "endFrame": 44
+        },
+        {
+          "text": "direction",
+          "startFrame": 43,
+          "endFrame": 76
+        },
+        {
+          "text": "perpendiculaire",
+          "startFrame": 92,
+          "endFrame": 135
+        },
+        {
+          "text": "à",
+          "startFrame": 134,
+          "endFrame": 137
+        },
+        {
+          "text": "la",
+          "startFrame": 137,
+          "endFrame": 142
+        },
+        {
+          "text": "première",
+          "startFrame": 142,
+          "endFrame": 176
+        },
+        {
+          "text": "On",
+          "startFrame": 224,
+          "endFrame": 233
+        },
+        {
+          "text": "projette",
+          "startFrame": 233,
+          "endFrame": 257
+        },
+        {
+          "text": "chaque",
+          "startFrame": 257,
+          "endFrame": 273
+        },
+        {
+          "text": "point",
+          "startFrame": 272,
+          "endFrame": 287
+        },
+        {
+          "text": "sur",
+          "startFrame": 286,
+          "endFrame": 297
+        },
+        {
+          "text": "ces",
+          "startFrame": 297,
+          "endFrame": 305
+        },
+        {
+          "text": "axes",
+          "startFrame": 305,
+          "endFrame": 327
+        },
+        {
+          "text": "on",
+          "startFrame": 337,
+          "endFrame": 341
+        },
+        {
+          "text": "garde",
+          "startFrame": 341,
+          "endFrame": 357
+        },
+        {
+          "text": "l'essentiel",
+          "startFrame": 356,
+          "endFrame": 393
+        },
+        {
+          "text": "on",
+          "startFrame": 402,
+          "endFrame": 405
+        },
+        {
+          "text": "jette",
+          "startFrame": 404,
+          "endFrame": 420
+        },
+        {
+          "text": "le",
+          "startFrame": 420,
+          "endFrame": 425
+        },
+        {
+          "text": "reste",
+          "startFrame": 425,
+          "endFrame": 452
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Résultat : mille sept cent quatre-vingt-dix-sept images, dessinées en deux dimensions. Et regarde : les chiffres se regroupent tout seuls !",
+      "audioFile": "pca/audio/segment_06.mp3",
+      "startFrame": 2066,
+      "durationInFrames": 448,
+      "durationSeconds": 7.464,
+      "words": [
+        {
+          "text": "Résultat",
+          "startFrame": 5,
+          "endFrame": 44
+        },
+        {
+          "text": "mille",
+          "startFrame": 60,
+          "endFrame": 72
+        },
+        {
+          "text": "sept",
+          "startFrame": 72,
+          "endFrame": 85
+        },
+        {
+          "text": "cent",
+          "startFrame": 84,
+          "endFrame": 92
+        },
+        {
+          "text": "quatre-vingt-dix-sept",
+          "startFrame": 92,
+          "endFrame": 133
+        },
+        {
+          "text": "images",
+          "startFrame": 132,
+          "endFrame": 157
+        },
+        {
+          "text": "dessinées",
+          "startFrame": 171,
+          "endFrame": 195
+        },
+        {
+          "text": "en",
+          "startFrame": 195,
+          "endFrame": 201
+        },
+        {
+          "text": "deux",
+          "startFrame": 200,
+          "endFrame": 209
+        },
+        {
+          "text": "dimensions",
+          "startFrame": 209,
+          "endFrame": 243
+        },
+        {
+          "text": "Et",
+          "startFrame": 290,
+          "endFrame": 298
+        },
+        {
+          "text": "regarde",
+          "startFrame": 298,
+          "endFrame": 325
+        },
+        {
+          "text": "les",
+          "startFrame": 341,
+          "endFrame": 350
+        },
+        {
+          "text": "chiffres",
+          "startFrame": 350,
+          "endFrame": 371
+        },
+        {
+          "text": "se",
+          "startFrame": 370,
+          "endFrame": 378
+        },
+        {
+          "text": "regroupent",
+          "startFrame": 378,
+          "endFrame": 399
+        },
+        {
+          "text": "tout",
+          "startFrame": 399,
+          "endFrame": 407
+        },
+        {
+          "text": "seuls",
+          "startFrame": 406,
+          "endFrame": 432
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "En Python : PCA avec deux composantes, puis fit transform. Deux axes gardent vingt-neuf pour cent de l'information… et ça suffit pour voir les groupes.",
+      "audioFile": "pca/audio/segment_07.mp3",
+      "startFrame": 2520,
+      "durationInFrames": 504,
+      "durationSeconds": 8.4,
+      "words": [
+        {
+          "text": "En",
+          "startFrame": 5,
+          "endFrame": 15
+        },
+        {
+          "text": "Python",
+          "startFrame": 14,
+          "endFrame": 38
+        },
+        {
+          "text": "PCA",
+          "startFrame": 51,
+          "endFrame": 79
+        },
+        {
+          "text": "avec",
+          "startFrame": 79,
+          "endFrame": 92
+        },
+        {
+          "text": "deux",
+          "startFrame": 92,
+          "endFrame": 100
+        },
+        {
+          "text": "composantes",
+          "startFrame": 100,
+          "endFrame": 136
+        },
+        {
+          "text": "puis",
+          "startFrame": 148,
+          "endFrame": 160
+        },
+        {
+          "text": "fit",
+          "startFrame": 159,
+          "endFrame": 168
+        },
+        {
+          "text": "transform",
+          "startFrame": 168,
+          "endFrame": 210
+        },
+        {
+          "text": "Deux",
+          "startFrame": 257,
+          "endFrame": 272
+        },
+        {
+          "text": "axes",
+          "startFrame": 272,
+          "endFrame": 287
+        },
+        {
+          "text": "gardent",
+          "startFrame": 287,
+          "endFrame": 302
+        },
+        {
+          "text": "vingt-neuf",
+          "startFrame": 302,
+          "endFrame": 326
+        },
+        {
+          "text": "pour",
+          "startFrame": 326,
+          "endFrame": 336
+        },
+        {
+          "text": "cent",
+          "startFrame": 336,
+          "endFrame": 344
+        },
+        {
+          "text": "de",
+          "startFrame": 343,
+          "endFrame": 350
+        },
+        {
+          "text": "l'information",
+          "startFrame": 349,
+          "endFrame": 390
+        },
+        {
+          "text": "et",
+          "startFrame": 403,
+          "endFrame": 407
+        },
+        {
+          "text": "ça",
+          "startFrame": 407,
+          "endFrame": 416
+        },
+        {
+          "text": "suffit",
+          "startFrame": 415,
+          "endFrame": 436
+        },
+        {
+          "text": "pour",
+          "startFrame": 436,
+          "endFrame": 447
+        },
+        {
+          "text": "voir",
+          "startFrame": 447,
+          "endFrame": 457
+        },
+        {
+          "text": "les",
+          "startFrame": 456,
+          "endFrame": 462
+        },
+        {
+          "text": "groupes",
+          "startFrame": 461,
+          "endFrame": 485
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "À retenir : l'ACP résume plein de colonnes en quelques axes, en gardant le maximum d'information. Quel sujet tu veux la semaine prochaine ? Dis-le en commentaire, et abonne-toi !",
+      "audioFile": "pca/audio/segment_08.mp3",
+      "startFrame": 3030,
+      "durationInFrames": 631,
+      "durationSeconds": 10.512,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 13
+        },
+        {
+          "text": "retenir",
+          "startFrame": 13,
+          "endFrame": 46
+        },
+        {
+          "text": "l'ACP",
+          "startFrame": 63,
+          "endFrame": 90
+        },
+        {
+          "text": "résume",
+          "startFrame": 89,
+          "endFrame": 109
+        },
+        {
+          "text": "plein",
+          "startFrame": 109,
+          "endFrame": 121
+        },
+        {
+          "text": "de",
+          "startFrame": 121,
+          "endFrame": 128
+        },
+        {
+          "text": "colonnes",
+          "startFrame": 127,
+          "endFrame": 147
+        },
+        {
+          "text": "en",
+          "startFrame": 147,
+          "endFrame": 151
+        },
+        {
+          "text": "quelques",
+          "startFrame": 151,
+          "endFrame": 170
+        },
+        {
+          "text": "axes",
+          "startFrame": 170,
+          "endFrame": 192
+        },
+        {
+          "text": "en",
+          "startFrame": 205,
+          "endFrame": 208
+        },
+        {
+          "text": "gardant",
+          "startFrame": 208,
+          "endFrame": 226
+        },
+        {
+          "text": "le",
+          "startFrame": 225,
+          "endFrame": 230
+        },
+        {
+          "text": "maximum",
+          "startFrame": 230,
+          "endFrame": 258
+        },
+        {
+          "text": "d'information",
+          "startFrame": 257,
+          "endFrame": 300
+        },
+        {
+          "text": "Quel",
+          "startFrame": 347,
+          "endFrame": 360
+        },
+        {
+          "text": "sujet",
+          "startFrame": 360,
+          "endFrame": 377
+        },
+        {
+          "text": "tu",
+          "startFrame": 377,
+          "endFrame": 385
+        },
+        {
+          "text": "veux",
+          "startFrame": 385,
+          "endFrame": 393
+        },
+        {
+          "text": "la",
+          "startFrame": 393,
+          "endFrame": 400
+        },
+        {
+          "text": "semaine",
+          "startFrame": 399,
+          "endFrame": 416
+        },
+        {
+          "text": "prochaine",
+          "startFrame": 416,
+          "endFrame": 449
+        },
+        {
+          "text": "Dis-le",
+          "startFrame": 497,
+          "endFrame": 519
+        },
+        {
+          "text": "en",
+          "startFrame": 518,
+          "endFrame": 524
+        },
+        {
+          "text": "commentaire",
+          "startFrame": 524,
+          "endFrame": 562
+        },
+        {
+          "text": "et",
+          "startFrame": 577,
+          "endFrame": 582
+        },
+        {
+          "text": "abonne-toi",
+          "startFrame": 582,
+          "endFrame": 616
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,875 @@
+{
+  "fps": 60,
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "rate": "+8%",
+  "gapFrames": 6,
+  "totalDurationInFrames": 3658,
+  "totalDurationSeconds": 60.967,
+  "segments": [
+    {
+      "id": 1,
+      "text": "Un seul expert se trompe souvent. Mais cent experts qui votent ? Aujourd'hui, on apprend la forêt aléatoire !",
+      "audioFile": "random-forest/audio/segment_01.mp3",
+      "startFrame": 0,
+      "durationInFrames": 422,
+      "durationSeconds": 7.032,
+      "words": [
+        {
+          "text": "Un",
+          "startFrame": 5,
+          "endFrame": 16
+        },
+        {
+          "text": "seul",
+          "startFrame": 16,
+          "endFrame": 28
+        },
+        {
+          "text": "expert",
+          "startFrame": 27,
+          "endFrame": 51
+        },
+        {
+          "text": "se",
+          "startFrame": 50,
+          "endFrame": 58
+        },
+        {
+          "text": "trompe",
+          "startFrame": 58,
+          "endFrame": 74
+        },
+        {
+          "text": "souvent",
+          "startFrame": 74,
+          "endFrame": 98
+        },
+        {
+          "text": "Mais",
+          "startFrame": 145,
+          "endFrame": 157
+        },
+        {
+          "text": "cent",
+          "startFrame": 157,
+          "endFrame": 166
+        },
+        {
+          "text": "experts",
+          "startFrame": 166,
+          "endFrame": 192
+        },
+        {
+          "text": "qui",
+          "startFrame": 192,
+          "endFrame": 200
+        },
+        {
+          "text": "votent",
+          "startFrame": 199,
+          "endFrame": 222
+        },
+        {
+          "text": "Aujourd'hui",
+          "startFrame": 269,
+          "endFrame": 303
+        },
+        {
+          "text": "on",
+          "startFrame": 321,
+          "endFrame": 325
+        },
+        {
+          "text": "apprend",
+          "startFrame": 324,
+          "endFrame": 344
+        },
+        {
+          "text": "la",
+          "startFrame": 343,
+          "endFrame": 350
+        },
+        {
+          "text": "forêt",
+          "startFrame": 349,
+          "endFrame": 369
+        },
+        {
+          "text": "aléatoire",
+          "startFrame": 368,
+          "endFrame": 407
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Rappel : un arbre de décision découpe l'espace avec des questions oui ou non. Problème : il apprend tout par cœur, même le bruit.",
+      "audioFile": "random-forest/audio/segment_02.mp3",
+      "startFrame": 428,
+      "durationInFrames": 443,
+      "durationSeconds": 7.368,
+      "words": [
+        {
+          "text": "Rappel",
+          "startFrame": 5,
+          "endFrame": 38
+        },
+        {
+          "text": "un",
+          "startFrame": 50,
+          "endFrame": 56
+        },
+        {
+          "text": "arbre",
+          "startFrame": 55,
+          "endFrame": 74
+        },
+        {
+          "text": "de",
+          "startFrame": 73,
+          "endFrame": 80
+        },
+        {
+          "text": "décision",
+          "startFrame": 80,
+          "endFrame": 103
+        },
+        {
+          "text": "découpe",
+          "startFrame": 103,
+          "endFrame": 123
+        },
+        {
+          "text": "l'espace",
+          "startFrame": 123,
+          "endFrame": 149
+        },
+        {
+          "text": "avec",
+          "startFrame": 148,
+          "endFrame": 161
+        },
+        {
+          "text": "des",
+          "startFrame": 161,
+          "endFrame": 167
+        },
+        {
+          "text": "questions",
+          "startFrame": 167,
+          "endFrame": 191
+        },
+        {
+          "text": "oui",
+          "startFrame": 191,
+          "endFrame": 201
+        },
+        {
+          "text": "ou",
+          "startFrame": 200,
+          "endFrame": 206
+        },
+        {
+          "text": "non",
+          "startFrame": 205,
+          "endFrame": 220
+        },
+        {
+          "text": "Problème",
+          "startFrame": 267,
+          "endFrame": 295
+        },
+        {
+          "text": "il",
+          "startFrame": 311,
+          "endFrame": 316
+        },
+        {
+          "text": "apprend",
+          "startFrame": 315,
+          "endFrame": 332
+        },
+        {
+          "text": "tout",
+          "startFrame": 331,
+          "endFrame": 341
+        },
+        {
+          "text": "par",
+          "startFrame": 341,
+          "endFrame": 353
+        },
+        {
+          "text": "cœur",
+          "startFrame": 352,
+          "endFrame": 373
+        },
+        {
+          "text": "même",
+          "startFrame": 386,
+          "endFrame": 398
+        },
+        {
+          "text": "le",
+          "startFrame": 398,
+          "endFrame": 405
+        },
+        {
+          "text": "bruit",
+          "startFrame": 404,
+          "endFrame": 425
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "L'astuce : on entraîne cent arbres. Chacun sur un tirage au hasard des données.",
+      "audioFile": "random-forest/audio/segment_03.mp3",
+      "startFrame": 877,
+      "durationInFrames": 287,
+      "durationSeconds": 4.776,
+      "words": [
+        {
+          "text": "L'astuce",
+          "startFrame": 5,
+          "endFrame": 45
+        },
+        {
+          "text": "on",
+          "startFrame": 54,
+          "endFrame": 58
+        },
+        {
+          "text": "entraîne",
+          "startFrame": 57,
+          "endFrame": 79
+        },
+        {
+          "text": "cent",
+          "startFrame": 79,
+          "endFrame": 90
+        },
+        {
+          "text": "arbres",
+          "startFrame": 90,
+          "endFrame": 114
+        },
+        {
+          "text": "Chacun",
+          "startFrame": 161,
+          "endFrame": 187
+        },
+        {
+          "text": "sur",
+          "startFrame": 186,
+          "endFrame": 198
+        },
+        {
+          "text": "un",
+          "startFrame": 197,
+          "endFrame": 200
+        },
+        {
+          "text": "tirage",
+          "startFrame": 200,
+          "endFrame": 221
+        },
+        {
+          "text": "au",
+          "startFrame": 221,
+          "endFrame": 225
+        },
+        {
+          "text": "hasard",
+          "startFrame": 225,
+          "endFrame": 244
+        },
+        {
+          "text": "des",
+          "startFrame": 243,
+          "endFrame": 250
+        },
+        {
+          "text": "données",
+          "startFrame": 249,
+          "endFrame": 271
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Et à chaque question, un arbre ne regarde qu'une partie des colonnes. Résultat : cent arbres, tous différents.",
+      "audioFile": "random-forest/audio/segment_04.mp3",
+      "startFrame": 1170,
+      "durationInFrames": 391,
+      "durationSeconds": 6.504,
+      "words": [
+        {
+          "text": "Et",
+          "startFrame": 5,
+          "endFrame": 15
+        },
+        {
+          "text": "à",
+          "startFrame": 14,
+          "endFrame": 19
+        },
+        {
+          "text": "chaque",
+          "startFrame": 19,
+          "endFrame": 33
+        },
+        {
+          "text": "question",
+          "startFrame": 33,
+          "endFrame": 62
+        },
+        {
+          "text": "un",
+          "startFrame": 71,
+          "endFrame": 76
+        },
+        {
+          "text": "arbre",
+          "startFrame": 75,
+          "endFrame": 95
+        },
+        {
+          "text": "ne",
+          "startFrame": 95,
+          "endFrame": 101
+        },
+        {
+          "text": "regarde",
+          "startFrame": 100,
+          "endFrame": 123
+        },
+        {
+          "text": "qu'une",
+          "startFrame": 123,
+          "endFrame": 135
+        },
+        {
+          "text": "partie",
+          "startFrame": 134,
+          "endFrame": 154
+        },
+        {
+          "text": "des",
+          "startFrame": 154,
+          "endFrame": 160
+        },
+        {
+          "text": "colonnes",
+          "startFrame": 160,
+          "endFrame": 190
+        },
+        {
+          "text": "Résultat",
+          "startFrame": 237,
+          "endFrame": 275
+        },
+        {
+          "text": "cent",
+          "startFrame": 286,
+          "endFrame": 298
+        },
+        {
+          "text": "arbres",
+          "startFrame": 297,
+          "endFrame": 321
+        },
+        {
+          "text": "tous",
+          "startFrame": 334,
+          "endFrame": 346
+        },
+        {
+          "text": "différents",
+          "startFrame": 346,
+          "endFrame": 373
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Pour un nouveau point, chaque arbre vote. Ici, l'arbre seul disait bleu… mais quatre-vingt-seize arbres disent orange. La majorité gagne : orange, la bonne réponse !",
+      "audioFile": "random-forest/audio/segment_05.mp3",
+      "startFrame": 1567,
+      "durationInFrames": 637,
+      "durationSeconds": 10.608,
+      "words": [
+        {
+          "text": "Pour",
+          "startFrame": 5,
+          "endFrame": 19
+        },
+        {
+          "text": "un",
+          "startFrame": 18,
+          "endFrame": 22
+        },
+        {
+          "text": "nouveau",
+          "startFrame": 21,
+          "endFrame": 38
+        },
+        {
+          "text": "point",
+          "startFrame": 37,
+          "endFrame": 56
+        },
+        {
+          "text": "chaque",
+          "startFrame": 71,
+          "endFrame": 88
+        },
+        {
+          "text": "arbre",
+          "startFrame": 87,
+          "endFrame": 103
+        },
+        {
+          "text": "vote",
+          "startFrame": 103,
+          "endFrame": 128
+        },
+        {
+          "text": "Ici",
+          "startFrame": 175,
+          "endFrame": 202
+        },
+        {
+          "text": "l'arbre",
+          "startFrame": 219,
+          "endFrame": 241
+        },
+        {
+          "text": "seul",
+          "startFrame": 241,
+          "endFrame": 257
+        },
+        {
+          "text": "disait",
+          "startFrame": 256,
+          "endFrame": 273
+        },
+        {
+          "text": "bleu",
+          "startFrame": 273,
+          "endFrame": 291
+        },
+        {
+          "text": "mais",
+          "startFrame": 302,
+          "endFrame": 310
+        },
+        {
+          "text": "quatre-vingt-seize",
+          "startFrame": 310,
+          "endFrame": 349
+        },
+        {
+          "text": "arbres",
+          "startFrame": 349,
+          "endFrame": 364
+        },
+        {
+          "text": "disent",
+          "startFrame": 363,
+          "endFrame": 375
+        },
+        {
+          "text": "orange",
+          "startFrame": 375,
+          "endFrame": 405
+        },
+        {
+          "text": "La",
+          "startFrame": 452,
+          "endFrame": 463
+        },
+        {
+          "text": "majorité",
+          "startFrame": 463,
+          "endFrame": 493
+        },
+        {
+          "text": "gagne",
+          "startFrame": 493,
+          "endFrame": 513
+        },
+        {
+          "text": "orange",
+          "startFrame": 523,
+          "endFrame": 552
+        },
+        {
+          "text": "la",
+          "startFrame": 565,
+          "endFrame": 573
+        },
+        {
+          "text": "bonne",
+          "startFrame": 573,
+          "endFrame": 586
+        },
+        {
+          "text": "réponse",
+          "startFrame": 586,
+          "endFrame": 622
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Les erreurs des arbres se compensent. La frontière devient plus lisse… et sur cet exemple, le score passe de quatre-vingt-cinq à quatre-vingt-dix pour cent.",
+      "audioFile": "random-forest/audio/segment_06.mp3",
+      "startFrame": 2210,
+      "durationInFrames": 487,
+      "durationSeconds": 8.112,
+      "words": [
+        {
+          "text": "Les",
+          "startFrame": 5,
+          "endFrame": 17
+        },
+        {
+          "text": "erreurs",
+          "startFrame": 16,
+          "endFrame": 35
+        },
+        {
+          "text": "des",
+          "startFrame": 34,
+          "endFrame": 42
+        },
+        {
+          "text": "arbres",
+          "startFrame": 42,
+          "endFrame": 64
+        },
+        {
+          "text": "se",
+          "startFrame": 64,
+          "endFrame": 71
+        },
+        {
+          "text": "compensent",
+          "startFrame": 71,
+          "endFrame": 110
+        },
+        {
+          "text": "La",
+          "startFrame": 156,
+          "endFrame": 169
+        },
+        {
+          "text": "frontière",
+          "startFrame": 168,
+          "endFrame": 194
+        },
+        {
+          "text": "devient",
+          "startFrame": 194,
+          "endFrame": 213
+        },
+        {
+          "text": "plus",
+          "startFrame": 213,
+          "endFrame": 223
+        },
+        {
+          "text": "lisse",
+          "startFrame": 223,
+          "endFrame": 244
+        },
+        {
+          "text": "et",
+          "startFrame": 256,
+          "endFrame": 261
+        },
+        {
+          "text": "sur",
+          "startFrame": 261,
+          "endFrame": 271
+        },
+        {
+          "text": "cet",
+          "startFrame": 270,
+          "endFrame": 282
+        },
+        {
+          "text": "exemple",
+          "startFrame": 281,
+          "endFrame": 309
+        },
+        {
+          "text": "le",
+          "startFrame": 325,
+          "endFrame": 331
+        },
+        {
+          "text": "score",
+          "startFrame": 331,
+          "endFrame": 347
+        },
+        {
+          "text": "passe",
+          "startFrame": 347,
+          "endFrame": 361
+        },
+        {
+          "text": "de",
+          "startFrame": 361,
+          "endFrame": 369
+        },
+        {
+          "text": "quatre-vingt-cinq",
+          "startFrame": 368,
+          "endFrame": 407
+        },
+        {
+          "text": "à",
+          "startFrame": 407,
+          "endFrame": 411
+        },
+        {
+          "text": "quatre-vingt-dix",
+          "startFrame": 411,
+          "endFrame": 442
+        },
+        {
+          "text": "pour",
+          "startFrame": 442,
+          "endFrame": 455
+        },
+        {
+          "text": "cent",
+          "startFrame": 455,
+          "endFrame": 470
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "En Python : un DecisionTreeClassifier, un RandomForestClassifier avec cent arbres, et on compare leurs scores sur des données jamais vues.",
+      "audioFile": "random-forest/audio/segment_07.mp3",
+      "startFrame": 2703,
+      "durationInFrames": 421,
+      "durationSeconds": 7.008,
+      "words": [
+        {
+          "text": "En",
+          "startFrame": 5,
+          "endFrame": 15
+        },
+        {
+          "text": "Python",
+          "startFrame": 14,
+          "endFrame": 38
+        },
+        {
+          "text": "un",
+          "startFrame": 52,
+          "endFrame": 58
+        },
+        {
+          "text": "DecisionTreeClassifier",
+          "startFrame": 57,
+          "endFrame": 129
+        },
+        {
+          "text": "un",
+          "startFrame": 146,
+          "endFrame": 151
+        },
+        {
+          "text": "RandomForestClassifier",
+          "startFrame": 151,
+          "endFrame": 222
+        },
+        {
+          "text": "avec",
+          "startFrame": 222,
+          "endFrame": 235
+        },
+        {
+          "text": "cent",
+          "startFrame": 235,
+          "endFrame": 244
+        },
+        {
+          "text": "arbres",
+          "startFrame": 243,
+          "endFrame": 267
+        },
+        {
+          "text": "et",
+          "startFrame": 286,
+          "endFrame": 290
+        },
+        {
+          "text": "on",
+          "startFrame": 289,
+          "endFrame": 294
+        },
+        {
+          "text": "compare",
+          "startFrame": 294,
+          "endFrame": 315
+        },
+        {
+          "text": "leurs",
+          "startFrame": 314,
+          "endFrame": 322
+        },
+        {
+          "text": "scores",
+          "startFrame": 322,
+          "endFrame": 340
+        },
+        {
+          "text": "sur",
+          "startFrame": 340,
+          "endFrame": 351
+        },
+        {
+          "text": "des",
+          "startFrame": 350,
+          "endFrame": 358
+        },
+        {
+          "text": "données",
+          "startFrame": 357,
+          "endFrame": 372
+        },
+        {
+          "text": "jamais",
+          "startFrame": 372,
+          "endFrame": 390
+        },
+        {
+          "text": "vues",
+          "startFrame": 389,
+          "endFrame": 406
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "À retenir : plein de modèles moyens qui votent battent un seul modèle. Demain : comment voir des données à soixante-quatre dimensions. Abonne-toi !",
+      "audioFile": "random-forest/audio/segment_08.mp3",
+      "startFrame": 3130,
+      "durationInFrames": 528,
+      "durationSeconds": 8.784,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 13
+        },
+        {
+          "text": "retenir",
+          "startFrame": 13,
+          "endFrame": 47
+        },
+        {
+          "text": "plein",
+          "startFrame": 61,
+          "endFrame": 72
+        },
+        {
+          "text": "de",
+          "startFrame": 72,
+          "endFrame": 78
+        },
+        {
+          "text": "modèles",
+          "startFrame": 78,
+          "endFrame": 95
+        },
+        {
+          "text": "moyens",
+          "startFrame": 95,
+          "endFrame": 115
+        },
+        {
+          "text": "qui",
+          "startFrame": 114,
+          "endFrame": 124
+        },
+        {
+          "text": "votent",
+          "startFrame": 124,
+          "endFrame": 136
+        },
+        {
+          "text": "battent",
+          "startFrame": 136,
+          "endFrame": 149
+        },
+        {
+          "text": "un",
+          "startFrame": 149,
+          "endFrame": 155
+        },
+        {
+          "text": "seul",
+          "startFrame": 155,
+          "endFrame": 168
+        },
+        {
+          "text": "modèle",
+          "startFrame": 168,
+          "endFrame": 200
+        },
+        {
+          "text": "Demain",
+          "startFrame": 247,
+          "endFrame": 275
+        },
+        {
+          "text": "comment",
+          "startFrame": 292,
+          "endFrame": 308
+        },
+        {
+          "text": "voir",
+          "startFrame": 308,
+          "endFrame": 321
+        },
+        {
+          "text": "des",
+          "startFrame": 320,
+          "endFrame": 327
+        },
+        {
+          "text": "données",
+          "startFrame": 327,
+          "endFrame": 348
+        },
+        {
+          "text": "à",
+          "startFrame": 348,
+          "endFrame": 355
+        },
+        {
+          "text": "soixante-quatre",
+          "startFrame": 354,
+          "endFrame": 391
+        },
+        {
+          "text": "dimensions",
+          "startFrame": 390,
+          "endFrame": 424
+        },
+        {
+          "text": "Abonne-toi",
+          "startFrame": 471,
+          "endFrame": 511
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,800 @@
+{
+  "fps": 60,
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "rate": "+8%",
+  "gapFrames": 6,
+  "totalDurationInFrames": 3637,
+  "totalDurationSeconds": 60.617,
+  "segments": [
+    {
+      "id": 1,
+      "text": "Mon modèle a quatre-vingt-dix-neuf pour cent de bonnes réponses… et il est complètement nul. Aujourd'hui, on apprend le piège de l'accuracy !",
+      "audioFile": "accuracy-trap/audio/segment_01.mp3",
+      "startFrame": 0,
+      "durationInFrames": 435,
+      "durationSeconds": 7.248,
+      "words": [
+        {
+          "text": "Mon",
+          "startFrame": 5,
+          "endFrame": 18
+        },
+        {
+          "text": "modèle",
+          "startFrame": 18,
+          "endFrame": 38
+        },
+        {
+          "text": "a",
+          "startFrame": 37,
+          "endFrame": 41
+        },
+        {
+          "text": "quatre-vingt-dix-neuf",
+          "startFrame": 41,
+          "endFrame": 87
+        },
+        {
+          "text": "pour",
+          "startFrame": 87,
+          "endFrame": 97
+        },
+        {
+          "text": "cent",
+          "startFrame": 96,
+          "endFrame": 104
+        },
+        {
+          "text": "de",
+          "startFrame": 104,
+          "endFrame": 113
+        },
+        {
+          "text": "bonnes",
+          "startFrame": 112,
+          "endFrame": 125
+        },
+        {
+          "text": "réponses",
+          "startFrame": 125,
+          "endFrame": 156
+        },
+        {
+          "text": "et",
+          "startFrame": 169,
+          "endFrame": 173
+        },
+        {
+          "text": "il",
+          "startFrame": 173,
+          "endFrame": 178
+        },
+        {
+          "text": "est",
+          "startFrame": 178,
+          "endFrame": 181
+        },
+        {
+          "text": "complètement",
+          "startFrame": 181,
+          "endFrame": 211
+        },
+        {
+          "text": "nul",
+          "startFrame": 211,
+          "endFrame": 233
+        },
+        {
+          "text": "Aujourd'hui",
+          "startFrame": 279,
+          "endFrame": 313
+        },
+        {
+          "text": "on",
+          "startFrame": 331,
+          "endFrame": 335
+        },
+        {
+          "text": "apprend",
+          "startFrame": 334,
+          "endFrame": 353
+        },
+        {
+          "text": "le",
+          "startFrame": 353,
+          "endFrame": 360
+        },
+        {
+          "text": "piège",
+          "startFrame": 360,
+          "endFrame": 377
+        },
+        {
+          "text": "de",
+          "startFrame": 377,
+          "endFrame": 382
+        },
+        {
+          "text": "l'accuracy",
+          "startFrame": 382,
+          "endFrame": 420
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Exemple : détecter la fraude bancaire. Sur mille paiements, seulement dix sont des fraudes.",
+      "audioFile": "accuracy-trap/audio/segment_02.mp3",
+      "startFrame": 441,
+      "durationInFrames": 335,
+      "durationSeconds": 5.568,
+      "words": [
+        {
+          "text": "Exemple",
+          "startFrame": 5,
+          "endFrame": 39
+        },
+        {
+          "text": "détecter",
+          "startFrame": 50,
+          "endFrame": 76
+        },
+        {
+          "text": "la",
+          "startFrame": 76,
+          "endFrame": 84
+        },
+        {
+          "text": "fraude",
+          "startFrame": 84,
+          "endFrame": 99
+        },
+        {
+          "text": "bancaire",
+          "startFrame": 99,
+          "endFrame": 135
+        },
+        {
+          "text": "Sur",
+          "startFrame": 182,
+          "endFrame": 198
+        },
+        {
+          "text": "mille",
+          "startFrame": 197,
+          "endFrame": 207
+        },
+        {
+          "text": "paiements",
+          "startFrame": 207,
+          "endFrame": 228
+        },
+        {
+          "text": "seulement",
+          "startFrame": 243,
+          "endFrame": 262
+        },
+        {
+          "text": "dix",
+          "startFrame": 262,
+          "endFrame": 278
+        },
+        {
+          "text": "sont",
+          "startFrame": 277,
+          "endFrame": 286
+        },
+        {
+          "text": "des",
+          "startFrame": 286,
+          "endFrame": 293
+        },
+        {
+          "text": "fraudes",
+          "startFrame": 293,
+          "endFrame": 319
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Mon modèle, lui, a trouvé une astuce : il répond toujours « pas de fraude ». À chaque fois.",
+      "audioFile": "accuracy-trap/audio/segment_03.mp3",
+      "startFrame": 782,
+      "durationInFrames": 359,
+      "durationSeconds": 5.976,
+      "words": [
+        {
+          "text": "Mon",
+          "startFrame": 5,
+          "endFrame": 19
+        },
+        {
+          "text": "modèle",
+          "startFrame": 18,
+          "endFrame": 46
+        },
+        {
+          "text": "lui",
+          "startFrame": 52,
+          "endFrame": 67
+        },
+        {
+          "text": "a",
+          "startFrame": 77,
+          "endFrame": 83
+        },
+        {
+          "text": "trouvé",
+          "startFrame": 82,
+          "endFrame": 100
+        },
+        {
+          "text": "une",
+          "startFrame": 100,
+          "endFrame": 106
+        },
+        {
+          "text": "astuce",
+          "startFrame": 106,
+          "endFrame": 137
+        },
+        {
+          "text": "il",
+          "startFrame": 147,
+          "endFrame": 153
+        },
+        {
+          "text": "répond",
+          "startFrame": 153,
+          "endFrame": 169
+        },
+        {
+          "text": "toujours",
+          "startFrame": 169,
+          "endFrame": 198
+        },
+        {
+          "text": "pas",
+          "startFrame": 209,
+          "endFrame": 217
+        },
+        {
+          "text": "de",
+          "startFrame": 217,
+          "endFrame": 225
+        },
+        {
+          "text": "fraude",
+          "startFrame": 225,
+          "endFrame": 252
+        },
+        {
+          "text": "À",
+          "startFrame": 299,
+          "endFrame": 309
+        },
+        {
+          "text": "chaque",
+          "startFrame": 309,
+          "endFrame": 324
+        },
+        {
+          "text": "fois",
+          "startFrame": 324,
+          "endFrame": 343
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Résultat : il a raison neuf cent quatre-vingt-dix fois sur mille. Ça fait quatre-vingt-dix-neuf pour cent d'accuracy !",
+      "audioFile": "accuracy-trap/audio/segment_04.mp3",
+      "startFrame": 1147,
+      "durationInFrames": 365,
+      "durationSeconds": 6.072,
+      "words": [
+        {
+          "text": "Résultat",
+          "startFrame": 5,
+          "endFrame": 44
+        },
+        {
+          "text": "il",
+          "startFrame": 60,
+          "endFrame": 67
+        },
+        {
+          "text": "a",
+          "startFrame": 66,
+          "endFrame": 69
+        },
+        {
+          "text": "raison",
+          "startFrame": 69,
+          "endFrame": 85
+        },
+        {
+          "text": "neuf",
+          "startFrame": 84,
+          "endFrame": 96
+        },
+        {
+          "text": "cent",
+          "startFrame": 96,
+          "endFrame": 103
+        },
+        {
+          "text": "quatre-vingt-dix",
+          "startFrame": 102,
+          "endFrame": 130
+        },
+        {
+          "text": "fois",
+          "startFrame": 130,
+          "endFrame": 140
+        },
+        {
+          "text": "sur",
+          "startFrame": 140,
+          "endFrame": 152
+        },
+        {
+          "text": "mille",
+          "startFrame": 152,
+          "endFrame": 173
+        },
+        {
+          "text": "Ça",
+          "startFrame": 220,
+          "endFrame": 234
+        },
+        {
+          "text": "fait",
+          "startFrame": 234,
+          "endFrame": 244
+        },
+        {
+          "text": "quatre-vingt-dix-neuf",
+          "startFrame": 244,
+          "endFrame": 292
+        },
+        {
+          "text": "pour",
+          "startFrame": 292,
+          "endFrame": 303
+        },
+        {
+          "text": "cent",
+          "startFrame": 302,
+          "endFrame": 310
+        },
+        {
+          "text": "d'accuracy",
+          "startFrame": 310,
+          "endFrame": 348
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Mais combien de fraudes a-t-il attrapées ? Zéro. Sur dix. Pour la banque, il ne sert à rien.",
+      "audioFile": "accuracy-trap/audio/segment_05.mp3",
+      "startFrame": 1518,
+      "durationInFrames": 422,
+      "durationSeconds": 7.032,
+      "words": [
+        {
+          "text": "Mais",
+          "startFrame": 5,
+          "endFrame": 16
+        },
+        {
+          "text": "combien",
+          "startFrame": 16,
+          "endFrame": 34
+        },
+        {
+          "text": "de",
+          "startFrame": 34,
+          "endFrame": 41
+        },
+        {
+          "text": "fraudes",
+          "startFrame": 41,
+          "endFrame": 56
+        },
+        {
+          "text": "a-t-il",
+          "startFrame": 55,
+          "endFrame": 69
+        },
+        {
+          "text": "attrapées",
+          "startFrame": 69,
+          "endFrame": 97
+        },
+        {
+          "text": "Zéro",
+          "startFrame": 144,
+          "endFrame": 172
+        },
+        {
+          "text": "Sur",
+          "startFrame": 219,
+          "endFrame": 235
+        },
+        {
+          "text": "dix",
+          "startFrame": 234,
+          "endFrame": 262
+        },
+        {
+          "text": "Pour",
+          "startFrame": 309,
+          "endFrame": 320
+        },
+        {
+          "text": "la",
+          "startFrame": 320,
+          "endFrame": 326
+        },
+        {
+          "text": "banque",
+          "startFrame": 326,
+          "endFrame": 344
+        },
+        {
+          "text": "il",
+          "startFrame": 359,
+          "endFrame": 364
+        },
+        {
+          "text": "ne",
+          "startFrame": 364,
+          "endFrame": 371
+        },
+        {
+          "text": "sert",
+          "startFrame": 371,
+          "endFrame": 385
+        },
+        {
+          "text": "à",
+          "startFrame": 384,
+          "endFrame": 387
+        },
+        {
+          "text": "rien",
+          "startFrame": 387,
+          "endFrame": 407
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "La bonne question, c'est le rappel : parmi les vraies fraudes, combien en trouve-t-on ? Ici : zéro pour cent.",
+      "audioFile": "accuracy-trap/audio/segment_06.mp3",
+      "startFrame": 1946,
+      "durationInFrames": 398,
+      "durationSeconds": 6.624,
+      "words": [
+        {
+          "text": "La",
+          "startFrame": 5,
+          "endFrame": 18
+        },
+        {
+          "text": "bonne",
+          "startFrame": 18,
+          "endFrame": 30
+        },
+        {
+          "text": "question",
+          "startFrame": 30,
+          "endFrame": 58
+        },
+        {
+          "text": "c'est",
+          "startFrame": 71,
+          "endFrame": 78
+        },
+        {
+          "text": "le",
+          "startFrame": 78,
+          "endFrame": 84
+        },
+        {
+          "text": "rappel",
+          "startFrame": 84,
+          "endFrame": 112
+        },
+        {
+          "text": "parmi",
+          "startFrame": 127,
+          "endFrame": 143
+        },
+        {
+          "text": "les",
+          "startFrame": 143,
+          "endFrame": 149
+        },
+        {
+          "text": "vraies",
+          "startFrame": 148,
+          "endFrame": 160
+        },
+        {
+          "text": "fraudes",
+          "startFrame": 159,
+          "endFrame": 183
+        },
+        {
+          "text": "combien",
+          "startFrame": 199,
+          "endFrame": 219
+        },
+        {
+          "text": "en",
+          "startFrame": 218,
+          "endFrame": 223
+        },
+        {
+          "text": "trouve-t-on",
+          "startFrame": 223,
+          "endFrame": 252
+        },
+        {
+          "text": "Ici",
+          "startFrame": 299,
+          "endFrame": 325
+        },
+        {
+          "text": "zéro",
+          "startFrame": 336,
+          "endFrame": 354
+        },
+        {
+          "text": "pour",
+          "startFrame": 354,
+          "endFrame": 366
+        },
+        {
+          "text": "cent",
+          "startFrame": 365,
+          "endFrame": 380
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "En Python : mille paiements, dont dix fraudes. Un DummyClassifier, qui répond toujours pareil. L'accuracy : zéro virgule quatre-vingt-dix-neuf. Le rappel : zéro.",
+      "audioFile": "accuracy-trap/audio/segment_07.mp3",
+      "startFrame": 2350,
+      "durationInFrames": 674,
+      "durationSeconds": 11.232,
+      "words": [
+        {
+          "text": "En",
+          "startFrame": 5,
+          "endFrame": 15
+        },
+        {
+          "text": "Python",
+          "startFrame": 15,
+          "endFrame": 38
+        },
+        {
+          "text": "mille",
+          "startFrame": 50,
+          "endFrame": 61
+        },
+        {
+          "text": "paiements",
+          "startFrame": 61,
+          "endFrame": 81
+        },
+        {
+          "text": "dont",
+          "startFrame": 93,
+          "endFrame": 101
+        },
+        {
+          "text": "dix",
+          "startFrame": 101,
+          "endFrame": 110
+        },
+        {
+          "text": "fraudes",
+          "startFrame": 110,
+          "endFrame": 138
+        },
+        {
+          "text": "Un",
+          "startFrame": 185,
+          "endFrame": 195
+        },
+        {
+          "text": "DummyClassifier",
+          "startFrame": 195,
+          "endFrame": 247
+        },
+        {
+          "text": "qui",
+          "startFrame": 263,
+          "endFrame": 273
+        },
+        {
+          "text": "répond",
+          "startFrame": 272,
+          "endFrame": 289
+        },
+        {
+          "text": "toujours",
+          "startFrame": 288,
+          "endFrame": 309
+        },
+        {
+          "text": "pareil",
+          "startFrame": 309,
+          "endFrame": 338
+        },
+        {
+          "text": "L'accuracy",
+          "startFrame": 386,
+          "endFrame": 430
+        },
+        {
+          "text": "zéro",
+          "startFrame": 444,
+          "endFrame": 461
+        },
+        {
+          "text": "virgule",
+          "startFrame": 461,
+          "endFrame": 480
+        },
+        {
+          "text": "quatre-vingt-dix-neuf",
+          "startFrame": 480,
+          "endFrame": 537
+        },
+        {
+          "text": "Le",
+          "startFrame": 584,
+          "endFrame": 595
+        },
+        {
+          "text": "rappel",
+          "startFrame": 595,
+          "endFrame": 622
+        },
+        {
+          "text": "zéro",
+          "startFrame": 634,
+          "endFrame": 659
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "À retenir : quand une classe est rare, l'accuracy ment. Regarde aussi le rappel ! Demain : pourquoi cent arbres valent mieux qu'un seul. Abonne-toi !",
+      "audioFile": "accuracy-trap/audio/segment_08.mp3",
+      "startFrame": 3030,
+      "durationInFrames": 607,
+      "durationSeconds": 10.104,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 13
+        },
+        {
+          "text": "retenir",
+          "startFrame": 13,
+          "endFrame": 47
+        },
+        {
+          "text": "quand",
+          "startFrame": 60,
+          "endFrame": 68
+        },
+        {
+          "text": "une",
+          "startFrame": 68,
+          "endFrame": 79
+        },
+        {
+          "text": "classe",
+          "startFrame": 79,
+          "endFrame": 96
+        },
+        {
+          "text": "est",
+          "startFrame": 96,
+          "endFrame": 100
+        },
+        {
+          "text": "rare",
+          "startFrame": 100,
+          "endFrame": 119
+        },
+        {
+          "text": "l'accuracy",
+          "startFrame": 134,
+          "endFrame": 167
+        },
+        {
+          "text": "ment",
+          "startFrame": 167,
+          "endFrame": 181
+        },
+        {
+          "text": "Regarde",
+          "startFrame": 229,
+          "endFrame": 257
+        },
+        {
+          "text": "aussi",
+          "startFrame": 256,
+          "endFrame": 272
+        },
+        {
+          "text": "le",
+          "startFrame": 272,
+          "endFrame": 277
+        },
+        {
+          "text": "rappel",
+          "startFrame": 277,
+          "endFrame": 307
+        },
+        {
+          "text": "Demain",
+          "startFrame": 354,
+          "endFrame": 382
+        },
+        {
+          "text": "pourquoi",
+          "startFrame": 395,
+          "endFrame": 416
+        },
+        {
+          "text": "cent",
+          "startFrame": 415,
+          "endFrame": 425
+        },
+        {
+          "text": "arbres",
+          "startFrame": 424,
+          "endFrame": 446
+        },
+        {
+          "text": "valent",
+          "startFrame": 445,
+          "endFrame": 457
+        },
+        {
+          "text": "mieux",
+          "startFrame": 457,
+          "endFrame": 468
+        },
+        {
+          "text": "qu'un",
+          "startFrame": 468,
+          "endFrame": 478
+        },
+        {
+          "text": "seul",
+          "startFrame": 478,
+          "endFrame": 503
+        },
+        {
+          "text": "Abonne-toi",
+          "startFrame": 550,
+          "endFrame": 590
+        }
+      ]
+    }
+  ]
+}

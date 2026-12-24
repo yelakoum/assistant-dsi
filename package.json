@@ -16,7 +16,8 @@
     "build:reseaux": "remotion render NN1Backprop out/reseaux-1-retropropagation.mp4 && remotion render NN2Activations out/reseaux-2-activations.mp4 && remotion render NN3Cnn out/reseaux-3-cnn.mp4 && remotion render NN4Attention out/reseaux-4-attention.mp4",
     "build:chatgpt": "remotion render GPT1Tokens out/chatgpt-1-tokens.mp4 && remotion render GPT2NextToken out/chatgpt-2-mot-suivant.mp4 && remotion render GPT3Embeddings out/chatgpt-3-embeddings.mp4 && remotion render GPT4Training out/chatgpt-4-entrainement.mp4",
     "upgrade": "remotion upgrade",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "build:viral": "remotion render V1Recommandation out/viral-1-recommandation.mp4 && remotion render V2PiegeAccuracy out/viral-2-piege-99.mp4 && remotion render V3ForetAleatoire out/viral-3-foret-aleatoire.mp4 && remotion render V4ACP out/viral-4-acp.mp4"
   },
   "dependencies": {
     "@fontsource/jetbrains-mono": "^5.3.0",

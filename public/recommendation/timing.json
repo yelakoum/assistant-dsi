@@ -1,0 +1,960 @@
+{
+  "fps": 60,
+  "voice": "fr-FR-RemyMultilingualNeural",
+  "rate": "+11%",
+  "gapFrames": 6,
+  "totalDurationInFrames": 3912,
+  "totalDurationSeconds": 65.2,
+  "segments": [
+    {
+      "id": 1,
+      "text": "Comment TikTok sait ce que tu vas aimer… avant même toi ? Aujourd'hui, on apprend le filtrage collaboratif !",
+      "audioFile": "recommendation/audio/segment_01.mp3",
+      "startFrame": 0,
+      "durationInFrames": 373,
+      "durationSeconds": 6.216,
+      "words": [
+        {
+          "text": "Comment",
+          "startFrame": 5,
+          "endFrame": 22
+        },
+        {
+          "text": "TikTok",
+          "startFrame": 22,
+          "endFrame": 47
+        },
+        {
+          "text": "sait",
+          "startFrame": 46,
+          "endFrame": 55
+        },
+        {
+          "text": "ce",
+          "startFrame": 55,
+          "endFrame": 62
+        },
+        {
+          "text": "que",
+          "startFrame": 62,
+          "endFrame": 70
+        },
+        {
+          "text": "tu",
+          "startFrame": 69,
+          "endFrame": 78
+        },
+        {
+          "text": "vas",
+          "startFrame": 78,
+          "endFrame": 85
+        },
+        {
+          "text": "aimer",
+          "startFrame": 85,
+          "endFrame": 103
+        },
+        {
+          "text": "avant",
+          "startFrame": 113,
+          "endFrame": 126
+        },
+        {
+          "text": "même",
+          "startFrame": 125,
+          "endFrame": 136
+        },
+        {
+          "text": "toi",
+          "startFrame": 136,
+          "endFrame": 155
+        },
+        {
+          "text": "Aujourd'hui",
+          "startFrame": 200,
+          "endFrame": 234
+        },
+        {
+          "text": "on",
+          "startFrame": 251,
+          "endFrame": 255
+        },
+        {
+          "text": "apprend",
+          "startFrame": 254,
+          "endFrame": 273
+        },
+        {
+          "text": "le",
+          "startFrame": 272,
+          "endFrame": 280
+        },
+        {
+          "text": "filtrage",
+          "startFrame": 279,
+          "endFrame": 306
+        },
+        {
+          "text": "collaboratif",
+          "startFrame": 306,
+          "endFrame": 358
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Imagine un grand tableau. Chaque ligne, c'est une personne. Chaque colonne, un type de vidéo. Et chaque case : sa note, de zéro à cinq.",
+      "audioFile": "recommendation/audio/segment_02.mp3",
+      "startFrame": 379,
+      "durationInFrames": 591,
+      "durationSeconds": 9.84,
+      "words": [
+        {
+          "text": "Imagine",
+          "startFrame": 5,
+          "endFrame": 33
+        },
+        {
+          "text": "un",
+          "startFrame": 32,
+          "endFrame": 37
+        },
+        {
+          "text": "grand",
+          "startFrame": 37,
+          "endFrame": 50
+        },
+        {
+          "text": "tableau",
+          "startFrame": 50,
+          "endFrame": 76
+        },
+        {
+          "text": "Chaque",
+          "startFrame": 121,
+          "endFrame": 140
+        },
+        {
+          "text": "ligne",
+          "startFrame": 140,
+          "endFrame": 158
+        },
+        {
+          "text": "c'est",
+          "startFrame": 169,
+          "endFrame": 176
+        },
+        {
+          "text": "une",
+          "startFrame": 176,
+          "endFrame": 186
+        },
+        {
+          "text": "personne",
+          "startFrame": 186,
+          "endFrame": 219
+        },
+        {
+          "text": "Chaque",
+          "startFrame": 264,
+          "endFrame": 281
+        },
+        {
+          "text": "colonne",
+          "startFrame": 281,
+          "endFrame": 306
+        },
+        {
+          "text": "un",
+          "startFrame": 322,
+          "endFrame": 326
+        },
+        {
+          "text": "type",
+          "startFrame": 326,
+          "endFrame": 338
+        },
+        {
+          "text": "de",
+          "startFrame": 337,
+          "endFrame": 345
+        },
+        {
+          "text": "vidéo",
+          "startFrame": 345,
+          "endFrame": 373
+        },
+        {
+          "text": "Et",
+          "startFrame": 420,
+          "endFrame": 430
+        },
+        {
+          "text": "chaque",
+          "startFrame": 429,
+          "endFrame": 444
+        },
+        {
+          "text": "case",
+          "startFrame": 443,
+          "endFrame": 466
+        },
+        {
+          "text": "sa",
+          "startFrame": 478,
+          "endFrame": 488
+        },
+        {
+          "text": "note",
+          "startFrame": 487,
+          "endFrame": 507
+        },
+        {
+          "text": "de",
+          "startFrame": 519,
+          "endFrame": 527
+        },
+        {
+          "text": "zéro",
+          "startFrame": 527,
+          "endFrame": 543
+        },
+        {
+          "text": "à",
+          "startFrame": 543,
+          "endFrame": 547
+        },
+        {
+          "text": "cinq",
+          "startFrame": 547,
+          "endFrame": 574
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Toi, tu adores les chats et la cuisine. Mais les vidéos sur l'IA, tu ne les as jamais vues. Point d'interrogation.",
+      "audioFile": "recommendation/audio/segment_03.mp3",
+      "startFrame": 976,
+      "durationInFrames": 431,
+      "durationSeconds": 7.176,
+      "words": [
+        {
+          "text": "Toi",
+          "startFrame": 5,
+          "endFrame": 23
+        },
+        {
+          "text": "tu",
+          "startFrame": 40,
+          "endFrame": 49
+        },
+        {
+          "text": "adores",
+          "startFrame": 48,
+          "endFrame": 64
+        },
+        {
+          "text": "les",
+          "startFrame": 64,
+          "endFrame": 71
+        },
+        {
+          "text": "chats",
+          "startFrame": 71,
+          "endFrame": 83
+        },
+        {
+          "text": "et",
+          "startFrame": 82,
+          "endFrame": 85
+        },
+        {
+          "text": "la",
+          "startFrame": 85,
+          "endFrame": 91
+        },
+        {
+          "text": "cuisine",
+          "startFrame": 91,
+          "endFrame": 122
+        },
+        {
+          "text": "Mais",
+          "startFrame": 168,
+          "endFrame": 180
+        },
+        {
+          "text": "les",
+          "startFrame": 179,
+          "endFrame": 186
+        },
+        {
+          "text": "vidéos",
+          "startFrame": 185,
+          "endFrame": 207
+        },
+        {
+          "text": "sur",
+          "startFrame": 206,
+          "endFrame": 218
+        },
+        {
+          "text": "l'IA",
+          "startFrame": 218,
+          "endFrame": 236
+        },
+        {
+          "text": "tu",
+          "startFrame": 250,
+          "endFrame": 259
+        },
+        {
+          "text": "ne",
+          "startFrame": 258,
+          "endFrame": 265
+        },
+        {
+          "text": "les",
+          "startFrame": 264,
+          "endFrame": 270
+        },
+        {
+          "text": "as",
+          "startFrame": 270,
+          "endFrame": 278
+        },
+        {
+          "text": "jamais",
+          "startFrame": 277,
+          "endFrame": 294
+        },
+        {
+          "text": "vues",
+          "startFrame": 293,
+          "endFrame": 310
+        },
+        {
+          "text": "Point",
+          "startFrame": 356,
+          "endFrame": 369
+        },
+        {
+          "text": "d'interrogation",
+          "startFrame": 369,
+          "endFrame": 413
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "L'idée : trouver les gens qui ont les mêmes goûts que toi. On compare vos lignes avec la similarité cosinus : un score entre zéro et un.",
+      "audioFile": "recommendation/audio/segment_04.mp3",
+      "startFrame": 1413,
+      "durationInFrames": 430,
+      "durationSeconds": 7.152,
+      "words": [
+        {
+          "text": "L'idée",
+          "startFrame": 5,
+          "endFrame": 32
+        },
+        {
+          "text": "trouver",
+          "startFrame": 46,
+          "endFrame": 64
+        },
+        {
+          "text": "les",
+          "startFrame": 63,
+          "endFrame": 70
+        },
+        {
+          "text": "gens",
+          "startFrame": 70,
+          "endFrame": 82
+        },
+        {
+          "text": "qui",
+          "startFrame": 82,
+          "endFrame": 91
+        },
+        {
+          "text": "ont",
+          "startFrame": 91,
+          "endFrame": 95
+        },
+        {
+          "text": "les",
+          "startFrame": 94,
+          "endFrame": 102
+        },
+        {
+          "text": "mêmes",
+          "startFrame": 102,
+          "endFrame": 114
+        },
+        {
+          "text": "goûts",
+          "startFrame": 114,
+          "endFrame": 122
+        },
+        {
+          "text": "que",
+          "startFrame": 121,
+          "endFrame": 130
+        },
+        {
+          "text": "toi",
+          "startFrame": 130,
+          "endFrame": 149
+        },
+        {
+          "text": "On",
+          "startFrame": 195,
+          "endFrame": 203
+        },
+        {
+          "text": "compare",
+          "startFrame": 203,
+          "endFrame": 224
+        },
+        {
+          "text": "vos",
+          "startFrame": 224,
+          "endFrame": 231
+        },
+        {
+          "text": "lignes",
+          "startFrame": 231,
+          "endFrame": 244
+        },
+        {
+          "text": "avec",
+          "startFrame": 244,
+          "endFrame": 257
+        },
+        {
+          "text": "la",
+          "startFrame": 256,
+          "endFrame": 263
+        },
+        {
+          "text": "similarité",
+          "startFrame": 262,
+          "endFrame": 296
+        },
+        {
+          "text": "cosinus",
+          "startFrame": 296,
+          "endFrame": 332
+        },
+        {
+          "text": "un",
+          "startFrame": 343,
+          "endFrame": 349
+        },
+        {
+          "text": "score",
+          "startFrame": 349,
+          "endFrame": 365
+        },
+        {
+          "text": "entre",
+          "startFrame": 364,
+          "endFrame": 377
+        },
+        {
+          "text": "zéro",
+          "startFrame": 377,
+          "endFrame": 396
+        },
+        {
+          "text": "et",
+          "startFrame": 395,
+          "endFrame": 403
+        },
+        {
+          "text": "un",
+          "startFrame": 402,
+          "endFrame": 409
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Sara : zéro virgule quatre-vingt-dix-huit. C'est presque ta jumelle ! Adam et Lina, eux, sont très différents.",
+      "audioFile": "recommendation/audio/segment_05.mp3",
+      "startFrame": 1849,
+      "durationInFrames": 441,
+      "durationSeconds": 7.344,
+      "words": [
+        {
+          "text": "Sara",
+          "startFrame": 5,
+          "endFrame": 32
+        },
+        {
+          "text": "zéro",
+          "startFrame": 45,
+          "endFrame": 62
+        },
+        {
+          "text": "virgule",
+          "startFrame": 62,
+          "endFrame": 81
+        },
+        {
+          "text": "quatre-vingt-dix-huit",
+          "startFrame": 80,
+          "endFrame": 136
+        },
+        {
+          "text": "C'est",
+          "startFrame": 182,
+          "endFrame": 195
+        },
+        {
+          "text": "presque",
+          "startFrame": 195,
+          "endFrame": 216
+        },
+        {
+          "text": "ta",
+          "startFrame": 216,
+          "endFrame": 225
+        },
+        {
+          "text": "jumelle",
+          "startFrame": 225,
+          "endFrame": 253
+        },
+        {
+          "text": "Adam",
+          "startFrame": 299,
+          "endFrame": 321
+        },
+        {
+          "text": "et",
+          "startFrame": 321,
+          "endFrame": 324
+        },
+        {
+          "text": "Lina",
+          "startFrame": 324,
+          "endFrame": 343
+        },
+        {
+          "text": "eux",
+          "startFrame": 358,
+          "endFrame": 367
+        },
+        {
+          "text": "sont",
+          "startFrame": 378,
+          "endFrame": 386
+        },
+        {
+          "text": "très",
+          "startFrame": 386,
+          "endFrame": 397
+        },
+        {
+          "text": "différents",
+          "startFrame": 397,
+          "endFrame": 424
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Et Sara adore les vidéos sur l'IA : cinq sur cinq. Donc ta note prédite est haute… et on te les recommande ! Les autres choisissent pour toi.",
+      "audioFile": "recommendation/audio/segment_06.mp3",
+      "startFrame": 2296,
+      "durationInFrames": 510,
+      "durationSeconds": 8.496,
+      "words": [
+        {
+          "text": "Et",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "Sara",
+          "startFrame": 14,
+          "endFrame": 31
+        },
+        {
+          "text": "adore",
+          "startFrame": 31,
+          "endFrame": 47
+        },
+        {
+          "text": "les",
+          "startFrame": 46,
+          "endFrame": 53
+        },
+        {
+          "text": "vidéos",
+          "startFrame": 52,
+          "endFrame": 75
+        },
+        {
+          "text": "sur",
+          "startFrame": 75,
+          "endFrame": 87
+        },
+        {
+          "text": "l'IA",
+          "startFrame": 86,
+          "endFrame": 105
+        },
+        {
+          "text": "cinq",
+          "startFrame": 120,
+          "endFrame": 134
+        },
+        {
+          "text": "sur",
+          "startFrame": 134,
+          "endFrame": 145
+        },
+        {
+          "text": "cinq",
+          "startFrame": 144,
+          "endFrame": 172
+        },
+        {
+          "text": "Donc",
+          "startFrame": 217,
+          "endFrame": 235
+        },
+        {
+          "text": "ta",
+          "startFrame": 235,
+          "endFrame": 243
+        },
+        {
+          "text": "note",
+          "startFrame": 243,
+          "endFrame": 256
+        },
+        {
+          "text": "prédite",
+          "startFrame": 256,
+          "endFrame": 278
+        },
+        {
+          "text": "est",
+          "startFrame": 277,
+          "endFrame": 282
+        },
+        {
+          "text": "haute",
+          "startFrame": 281,
+          "endFrame": 295
+        },
+        {
+          "text": "et",
+          "startFrame": 308,
+          "endFrame": 312
+        },
+        {
+          "text": "on",
+          "startFrame": 312,
+          "endFrame": 317
+        },
+        {
+          "text": "te",
+          "startFrame": 316,
+          "endFrame": 324
+        },
+        {
+          "text": "les",
+          "startFrame": 324,
+          "endFrame": 330
+        },
+        {
+          "text": "recommande",
+          "startFrame": 329,
+          "endFrame": 365
+        },
+        {
+          "text": "Les",
+          "startFrame": 411,
+          "endFrame": 423
+        },
+        {
+          "text": "autres",
+          "startFrame": 423,
+          "endFrame": 441
+        },
+        {
+          "text": "choisissent",
+          "startFrame": 441,
+          "endFrame": 465
+        },
+        {
+          "text": "pour",
+          "startFrame": 464,
+          "endFrame": 475
+        },
+        {
+          "text": "toi",
+          "startFrame": 475,
+          "endFrame": 494
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "En Python : le tableau de notes, une fonction cosinus, puis une moyenne pondérée par la similarité. Ta note prédite pour l'IA : trois virgule neuf sur cinq.",
+      "audioFile": "recommendation/audio/segment_07.mp3",
+      "startFrame": 2812,
+      "durationInFrames": 545,
+      "durationSeconds": 9.072,
+      "words": [
+        {
+          "text": "En",
+          "startFrame": 5,
+          "endFrame": 14
+        },
+        {
+          "text": "Python",
+          "startFrame": 14,
+          "endFrame": 37
+        },
+        {
+          "text": "le",
+          "startFrame": 50,
+          "endFrame": 58
+        },
+        {
+          "text": "tableau",
+          "startFrame": 58,
+          "endFrame": 76
+        },
+        {
+          "text": "de",
+          "startFrame": 75,
+          "endFrame": 82
+        },
+        {
+          "text": "notes",
+          "startFrame": 82,
+          "endFrame": 97
+        },
+        {
+          "text": "une",
+          "startFrame": 115,
+          "endFrame": 121
+        },
+        {
+          "text": "fonction",
+          "startFrame": 121,
+          "endFrame": 142
+        },
+        {
+          "text": "cosinus",
+          "startFrame": 142,
+          "endFrame": 177
+        },
+        {
+          "text": "puis",
+          "startFrame": 191,
+          "endFrame": 199
+        },
+        {
+          "text": "une",
+          "startFrame": 199,
+          "endFrame": 206
+        },
+        {
+          "text": "moyenne",
+          "startFrame": 206,
+          "endFrame": 227
+        },
+        {
+          "text": "pondérée",
+          "startFrame": 227,
+          "endFrame": 251
+        },
+        {
+          "text": "par",
+          "startFrame": 250,
+          "endFrame": 260
+        },
+        {
+          "text": "la",
+          "startFrame": 260,
+          "endFrame": 266
+        },
+        {
+          "text": "similarité",
+          "startFrame": 265,
+          "endFrame": 311
+        },
+        {
+          "text": "Ta",
+          "startFrame": 357,
+          "endFrame": 367
+        },
+        {
+          "text": "note",
+          "startFrame": 366,
+          "endFrame": 380
+        },
+        {
+          "text": "prédite",
+          "startFrame": 379,
+          "endFrame": 400
+        },
+        {
+          "text": "pour",
+          "startFrame": 400,
+          "endFrame": 411
+        },
+        {
+          "text": "l'IA",
+          "startFrame": 411,
+          "endFrame": 430
+        },
+        {
+          "text": "trois",
+          "startFrame": 444,
+          "endFrame": 457
+        },
+        {
+          "text": "virgule",
+          "startFrame": 457,
+          "endFrame": 478
+        },
+        {
+          "text": "neuf",
+          "startFrame": 478,
+          "endFrame": 491
+        },
+        {
+          "text": "sur",
+          "startFrame": 491,
+          "endFrame": 502
+        },
+        {
+          "text": "cinq",
+          "startFrame": 502,
+          "endFrame": 528
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "À retenir : des goûts proches, des recommandations proches. Demain : le modèle à quatre-vingt-dix-neuf pour cent… qui est complètement nul. Abonne-toi !",
+      "audioFile": "recommendation/audio/segment_08.mp3",
+      "startFrame": 3363,
+      "durationInFrames": 549,
+      "durationSeconds": 9.144,
+      "words": [
+        {
+          "text": "À",
+          "startFrame": 5,
+          "endFrame": 13
+        },
+        {
+          "text": "retenir",
+          "startFrame": 13,
+          "endFrame": 45
+        },
+        {
+          "text": "des",
+          "startFrame": 56,
+          "endFrame": 64
+        },
+        {
+          "text": "goûts",
+          "startFrame": 64,
+          "endFrame": 73
+        },
+        {
+          "text": "proches",
+          "startFrame": 73,
+          "endFrame": 99
+        },
+        {
+          "text": "des",
+          "startFrame": 112,
+          "endFrame": 120
+        },
+        {
+          "text": "recommandations",
+          "startFrame": 119,
+          "endFrame": 159
+        },
+        {
+          "text": "proches",
+          "startFrame": 159,
+          "endFrame": 189
+        },
+        {
+          "text": "Demain",
+          "startFrame": 235,
+          "endFrame": 262
+        },
+        {
+          "text": "le",
+          "startFrame": 277,
+          "endFrame": 286
+        },
+        {
+          "text": "modèle",
+          "startFrame": 285,
+          "endFrame": 303
+        },
+        {
+          "text": "à",
+          "startFrame": 303,
+          "endFrame": 307
+        },
+        {
+          "text": "quatre-vingt-dix-neuf",
+          "startFrame": 306,
+          "endFrame": 350
+        },
+        {
+          "text": "pour",
+          "startFrame": 349,
+          "endFrame": 361
+        },
+        {
+          "text": "cent",
+          "startFrame": 361,
+          "endFrame": 374
+        },
+        {
+          "text": "qui",
+          "startFrame": 383,
+          "endFrame": 394
+        },
+        {
+          "text": "est",
+          "startFrame": 393,
+          "endFrame": 396
+        },
+        {
+          "text": "complètement",
+          "startFrame": 396,
+          "endFrame": 426
+        },
+        {
+          "text": "nul",
+          "startFrame": 426,
+          "endFrame": 447
+        },
+        {
+          "text": "Abonne-toi",
+          "startFrame": 493,
+          "endFrame": 532
+        }
+      ]
+    }
+  ]
+}
